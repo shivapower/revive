@@ -1,2 +1,0 @@
-Using EXPRESSVPNCTL_PORT=19714 (environment variable)
-Disconnected

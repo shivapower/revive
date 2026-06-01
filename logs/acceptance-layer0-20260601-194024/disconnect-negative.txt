@@ -1,4 +1,0 @@
-Using EXPRESSVPNCTL_PORT=19714 (environment variable)
-Simulator daemon started on 127.0.0.1:19714
-Press Ctrl+C to stop
-Disconnected

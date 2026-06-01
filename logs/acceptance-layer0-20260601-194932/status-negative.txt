@@ -1,4 +1,0 @@
-State: Interrupted
-Location: N/A
-Mode: autopilot
-Autonomous: Yes

@@ -104,12 +104,12 @@ case "$1" in
                     EXPRESSVPNCTL_PORT="$SIMU_PORT" "$SIMU_CMD" get region 2>&1 || true
                     ;;
                 "regions")
-                    # 返回可用区域列表（与 simu VALID_REGIONS 保持一致）
-                    echo "usa-new-york-1"
-                    echo "germany-frankfurt-1"
-                    echo "japan-tokyo-1"
+                    # 返回可用区域列表
+                    echo "us-new-york-1"
                     echo "uk-london-1"
-                    echo "singapore-1"
+                    echo "de-frankfurt-1"
+                    echo "japan-tokyo-1"
+                    echo "sg-singapore-1"
                     ;;
                 *)
                     echo "ERROR: Unknown get subcommand: $2" >&2
@@ -154,11 +154,6 @@ case "$1" in
         exit $exit_code
         ;;
 
-    "status")
-        # 获取状态信息
-        EXPRESSVPNCTL_PORT="$SIMU_PORT" "$SIMU_CMD" status 2>&1 || true
-        ;;
-
     "monitor")
         # 监控状态变化
         ensure_simu_daemon
@@ -190,7 +185,7 @@ case "$1" in
 
     *)
         echo "ERROR: Unknown command: $1" >&2
-        echo "Usage: $0 {get|connect|disconnect|monitor|background|status} ..." >&2
+        echo "Usage: $0 {get|connect|disconnect|monitor|background} ..." >&2
         exit 1
         ;;
 esac

@@ -1,3 +1,0 @@
-Connected to japan-tokyo-1
-Using EXPRESSVPNCTL_PORT=19714 (environment variable)
-Connected
