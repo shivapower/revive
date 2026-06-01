@@ -1,0 +1,19 @@
+[2026-05-01 10:49:43] [INFO] === Logging initialized ===
+[2026-05-01 10:49:43] [INFO] Log file: test-auto-reconnect/DEBUG-2026-05-01.log
+[2026-05-01 10:49:43] [INFO] Log level: /tmp/vpn-monitor-mock-test-153467
+[2026-05-01 10:49:43] [INFO] Date: 2026-05-01 10:49:43
+[2026-05-01 10:49:43] [INFO] Script: DEBUG
+[2026-05-01 10:49:43] [INFO] PID: 153467
+[2026-05-01 10:49:43] [INFO] User: gong
+[2026-05-01 10:49:43] [INFO] Host: gong-MacBookPro
+[2026-05-01 10:49:43] [INFO] 
+[2026-05-01 10:49:43] [INFO] Retry system initialized
+[2026-05-01 10:49:43] [INFO] State directory: /tmp/vpn-monitor-mock-test-153467
+[2026-05-01 10:49:43] [INFO] Max total failures: 3
+[2026-05-01 10:49:43] [INFO] Max failures wait time: 2s
+[2026-05-01 10:49:43] [INFO] Retry delay base: 1s
+[2026-05-01 10:49:43] [INFO] Retry delay max: 5s
+[2026-05-01 10:49:43] [INFO] Current total failures: 0
+[2026-05-01 10:49:43] [INFO] Initializing VPN monitoring system...
+[2026-05-01 10:49:43] [INFO] Enabling ExpressVPN background mode...
+[2026-05-01 10:49:43] [INFO] Monitoring initialized

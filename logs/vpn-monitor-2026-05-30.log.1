@@ -1,0 +1,165 @@
+[2026-05-30 05:47:16] [INFO] === Logging initialized ===
+[2026-05-30 05:47:16] [INFO] Log file: /home/gong/revive/logs/vpn-monitor-2026-05-30.log
+[2026-05-30 05:47:16] [INFO] Log level: INFO
+[2026-05-30 05:47:16] [INFO] Date: 2026-05-30 05:47:16
+[2026-05-30 05:47:16] [INFO] Script: vpn-monitor
+[2026-05-30 05:47:16] [INFO] PID: 1369
+[2026-05-30 05:47:16] [INFO] User: gong
+[2026-05-30 05:47:16] [INFO] Host: gong-MacBookPro
+[2026-05-30 05:47:16] [INFO] 
+[2026-05-30 05:47:16] [INFO] Enabling ExpressVPN background mode...
+[2026-05-30 05:47:21] [WARN] Failed to enable background mode: Timed out after 5 sec
+[2026-05-30 05:47:21] [INFO] ExpressVPN connection module initialized
+[2026-05-30 05:47:21] [INFO] Command: expressvpnctl
+[2026-05-30 05:47:21] [INFO] Background mode: true
+[2026-05-30 05:47:21] [INFO] Check timeout: 10s
+[2026-05-30 05:47:21] [INFO] Connection timeout: 30s
+[2026-05-30 05:47:22] [INFO] Loaded 208 regions from /home/gong/revive/etc/regions.list
+[2026-05-30 05:47:22] [INFO] Loaded 0 preferred regions
+[2026-05-30 05:47:22] [INFO] Region management initialized
+[2026-05-30 05:47:22] [INFO] Regions file: /home/gong/revive/etc/regions.list
+[2026-05-30 05:47:22] [INFO] Preferred file: /home/gong/revive/etc/preferred.list
+[2026-05-30 05:47:22] [INFO] Use preferred only: false
+[2026-05-30 05:47:22] [INFO] Randomize regions: true
+[2026-05-30 05:47:22] [INFO] Blacklist duration: 3600s
+[2026-05-30 05:47:22] [INFO] Max failures per region: 3
+[2026-05-30 05:47:22] [INFO] Total regions loaded: 208
+[2026-05-30 05:47:22] [INFO] Preferred regions loaded: 0
+[2026-05-30 05:47:22] [INFO] Retry system initialized
+[2026-05-30 05:47:22] [INFO] Max total failures: 15
+[2026-05-30 05:47:22] [INFO] Max failures wait time: 360s
+[2026-05-30 05:47:22] [INFO] Retry delay base: 5s
+[2026-05-30 05:47:22] [INFO] Retry delay max: 300s
+[2026-05-30 05:47:22] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-30 05:47:22] [INFO] Initializing network module...
+[2026-05-30 05:47:22] [WARN] Sudo access not available, network operations may fail
+[2026-05-30 05:47:22] [WARN] Run: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-30 05:47:22] [INFO] Detected active network adapter: wlp3s0
+[2026-05-30 05:47:22] [INFO] Network module initialized
+[2026-05-30 05:47:22] [INFO] Reset enabled: true
+[2026-05-30 05:47:22] [INFO] Timeout: 30s
+[2026-05-30 05:47:22] [INFO] Initializing VPN monitoring system...
+[2026-05-30 05:47:22] [INFO] Enabling ExpressVPN background mode...
+[2026-05-30 05:47:23] [INFO] Monitoring initialized
+[2026-05-30 05:47:23] [INFO] VPN Monitoring Daemon initialized successfully
+[2026-05-30 05:47:23] [INFO] Running in foreground mode
+[2026-05-30 05:47:23] [INFO] VPN Monitoring Daemon starting main loop...
+[2026-05-30 05:47:23] [INFO] [EVENT-DAEMON-START] Daemon started
+[2026-05-30 05:47:23] [INFO] Starting VPN monitoring...
+[2026-05-30 05:47:23] [INFO] Monitor state transition: stopped -> running
+[2026-05-30 05:47:23] [INFO] VPN monitoring started (PID: 4954)
+[2026-05-30 05:47:23] [INFO] Starting unified monitor loop...
+[2026-05-30 05:47:24] [INFO] VPN state changed: Unknown -> Disconnected
+[2026-05-30 05:47:24] [INFO] State change: Unknown -> Disconnected at 2026-05-30T05:47:24+08:00
+[2026-05-30 05:47:24] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"germany-frankfurt-3","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-30 05:47:24] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-30 05:47:24
+[2026-05-30 05:47:24] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-30 05:47:24
+[2026-05-30 05:47:24] [INFO] Connecting to region: new-zealand
+[2026-05-30 05:47:24] [INFO] Connection command executed successfully
+[2026-05-30 05:47:31] [INFO] Connected successfully to region: new-zealand (took 7s)
+[2026-05-30 05:47:31] [INFO] Successfully connected to new-zealand
+[2026-05-30 05:47:31] [INFO] Retry state reset
+[2026-05-30 05:48:13] [INFO] VPN state changed: Connected -> DisconnectingToReconnect
+[2026-05-30 05:48:13] [INFO] State change: Connected -> DisconnectingToReconnect at 2026-05-30T05:48:13+08:00
+[2026-05-30 05:48:13] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"japan-yokohama","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-30 05:49:43] [INFO] VPN connected
+[2026-05-30 05:49:43] [INFO] State change: DisconnectingToReconnect -> Connected at 2026-05-30T05:49:43+08:00
+[2026-05-30 05:49:44] [INFO] [EVENT-VPN-STATE] {"state":"Connected","region":"japan-yokohama","protocol":"LightwayTcp","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"183.195.77.245"}
+[2026-05-30 05:50:06] [INFO] VPN state changed: Connected -> Reconnecting
+[2026-05-30 05:50:06] [INFO] State change: Connected -> Reconnecting at 2026-05-30T05:50:06+08:00
+[2026-05-30 05:50:06] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"japan-yokohama","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-30 05:51:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-1 at 2026-05-30 05:51:37
+[2026-05-30 05:51:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-1 at 2026-05-30 05:51:37
+[2026-05-30 05:51:37] [INFO] Connecting to region: usa-los-angeles-1
+[2026-05-30 05:51:38] [INFO] Connection command executed successfully
+[2026-05-30 05:51:44] [INFO] Connected successfully to region: usa-los-angeles-1 (took 6s)
+[2026-05-30 05:51:44] [INFO] Successfully connected to usa-los-angeles-1
+[2026-05-30 05:51:44] [INFO] Retry state reset
+[2026-05-30 05:58:37] [INFO] VPN state changed: Connected -> Disconnected
+[2026-05-30 05:58:37] [INFO] State change: Connected -> Disconnected at 2026-05-30T05:58:37+08:00
+[2026-05-30 05:58:37] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"usa-los-angeles-1","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-30 06:00:10] [INFO] VPN state changed: Disconnected -> Reconnecting
+[2026-05-30 06:00:10] [INFO] State change: Disconnected -> Reconnecting at 2026-05-30T06:00:10+08:00
+[2026-05-30 06:00:11] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"japan-tokyo","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-30 06:00:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to ecuador at 2026-05-30 06:00:11
+[2026-05-30 06:00:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to ecuador at 2026-05-30 06:00:11
+[2026-05-30 06:00:11] [INFO] Connecting to region: ecuador
+[2026-05-30 06:00:12] [INFO] Connection command executed successfully
+[2026-05-30 06:00:22] [INFO] Connected successfully to region: ecuador (took 10s)
+[2026-05-30 06:00:22] [INFO] Successfully connected to ecuador
+[2026-05-30 06:00:22] [INFO] Retry state reset
+[2026-05-30 11:32:31] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-30 11:32:31] [INFO] VPN state changed: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected
+[2026-05-30 11:32:31] [INFO] State change: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected at 2026-05-30T11:32:31+08:00
+[2026-05-30 11:32:33] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"japan-yokohama","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-30 11:33:55] [INFO] Stopping VPN monitoring...
+[2026-05-30 11:33:55] [INFO] Monitor state transition: running -> stopped
+[2026-05-30 11:33:55] [INFO] Monitor loop exiting (signal)
+[2026-05-30 11:33:55] [INFO] VPN monitoring stopped
+[2026-05-30 12:52:50] [INFO] Received TERM signal, shutting down gracefully...
+[2026-05-30 12:52:50] [INFO] [EVENT-SIGNAL] Received TERM signal
+[2026-05-30 12:52:50] [INFO] VPN Monitoring Daemon shutting down...
+[2026-05-30 12:52:50] [INFO] Cleaning up daemon...
+[2026-05-30 12:52:50] [INFO] [EVENT-DAEMON-STOP] Daemon stopped (PID: 1369)
+[2026-05-30 12:52:50] [WARN] Monitoring is already stopped
+[2026-05-30 12:52:50] [INFO] Cleaning up logging system...
+[2026-05-30 12:52:50] [INFO] Logging cleanup completed
+[2026-05-30 12:52:50] [INFO] Daemon cleanup completed
+[2026-05-30 12:53:33] [INFO] === Logging initialized ===
+[2026-05-30 12:53:33] [INFO] Log file: /home/gong/revive/logs/vpn-monitor-2026-05-30.log
+[2026-05-30 12:53:33] [INFO] Log level: INFO
+[2026-05-30 12:53:33] [INFO] Date: 2026-05-30 12:53:33
+[2026-05-30 12:53:33] [INFO] Script: vpn-monitor
+[2026-05-30 12:53:33] [INFO] PID: 1349
+[2026-05-30 12:53:33] [INFO] User: gong
+[2026-05-30 12:53:33] [INFO] Host: gong-MacBookPro
+[2026-05-30 12:53:33] [INFO] 
+[2026-05-30 12:53:33] [INFO] Enabling ExpressVPN background mode...
+[2026-05-30 12:53:38] [WARN] Failed to enable background mode: Timed out after 5 sec
+[2026-05-30 12:53:38] [INFO] ExpressVPN connection module initialized
+[2026-05-30 12:53:38] [INFO] Command: expressvpnctl
+[2026-05-30 12:53:38] [INFO] Background mode: true
+[2026-05-30 12:53:38] [INFO] Check timeout: 10s
+[2026-05-30 12:53:38] [INFO] Connection timeout: 30s
+[2026-05-30 12:53:39] [INFO] Loaded 208 regions from /home/gong/revive/etc/regions.list
+[2026-05-30 12:53:39] [INFO] Loaded 0 preferred regions
+[2026-05-30 12:53:39] [INFO] Region management initialized
+[2026-05-30 12:53:39] [INFO] Regions file: /home/gong/revive/etc/regions.list
+[2026-05-30 12:53:39] [INFO] Preferred file: /home/gong/revive/etc/preferred.list
+[2026-05-30 12:53:39] [INFO] Use preferred only: false
+[2026-05-30 12:53:39] [INFO] Randomize regions: true
+[2026-05-30 12:53:39] [INFO] Blacklist duration: 3600s
+[2026-05-30 12:53:39] [INFO] Max failures per region: 3
+[2026-05-30 12:53:39] [INFO] Total regions loaded: 208
+[2026-05-30 12:53:39] [INFO] Preferred regions loaded: 0
+[2026-05-30 12:53:39] [INFO] Retry system initialized
+[2026-05-30 12:53:39] [INFO] Max total failures: 15
+[2026-05-30 12:53:39] [INFO] Max failures wait time: 360s
+[2026-05-30 12:53:39] [INFO] Retry delay base: 5s
+[2026-05-30 12:53:39] [INFO] Retry delay max: 300s
+[2026-05-30 12:53:39] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-30 12:53:39] [INFO] Initializing network module...
+[2026-05-30 12:53:39] [WARN] Sudo access not available, network operations may fail
+[2026-05-30 12:53:39] [WARN] Run: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-30 12:53:39] [INFO] Detected active network adapter: wlp3s0
+[2026-05-30 12:53:39] [INFO] Network module initialized
+[2026-05-30 12:53:39] [INFO] Reset enabled: true
+[2026-05-30 12:53:39] [INFO] Timeout: 30s
+[2026-05-30 12:53:39] [INFO] Initializing VPN monitoring system...
+[2026-05-30 12:53:39] [INFO] Enabling ExpressVPN background mode...
+[2026-05-30 12:53:40] [INFO] Monitoring initialized
+[2026-05-30 12:53:40] [INFO] VPN Monitoring Daemon initialized successfully
+[2026-05-30 12:53:40] [INFO] Running in foreground mode
+[2026-05-30 12:53:40] [INFO] VPN Monitoring Daemon starting main loop...
+[2026-05-30 12:53:40] [INFO] [EVENT-DAEMON-START] Daemon started
+[2026-05-30 20:46:15] [INFO] Received TERM signal, shutting down gracefully...
+[2026-05-30 20:46:15] [INFO] [EVENT-SIGNAL] Received TERM signal
+[2026-05-30 20:46:15] [INFO] VPN Monitoring Daemon shutting down...
+[2026-05-30 20:46:15] [INFO] Cleaning up daemon...
+[2026-05-30 20:46:15] [INFO] [EVENT-DAEMON-STOP] Daemon stopped (PID: 1349)
+[2026-05-30 20:46:15] [WARN] Monitoring is already stopped
+[2026-05-30 20:46:15] [INFO] Cleaning up logging system...
+[2026-05-30 20:46:15] [INFO] Logging cleanup completed
+[2026-05-30 20:46:15] [INFO] Daemon cleanup completed

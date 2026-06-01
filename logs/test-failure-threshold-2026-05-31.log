@@ -1,0 +1,82 @@
+[2026-05-31 20:15:04] [INFO] === Logging initialized ===
+[2026-05-31 20:15:04] [INFO] Log file: /home/gong/revive/logs/test-failure-threshold-2026-05-31.log
+[2026-05-31 20:15:04] [INFO] Log level: INFO
+[2026-05-31 20:15:04] [INFO] Date: 2026-05-31 20:15:04
+[2026-05-31 20:15:04] [INFO] Script: test-failure-threshold
+[2026-05-31 20:15:04] [INFO] PID: 2035770
+[2026-05-31 20:15:04] [INFO] User: gong
+[2026-05-31 20:15:04] [INFO] Host: gong-MacBookPro
+[2026-05-31 20:15:04] [INFO] 
+[2026-05-31 20:15:04] [INFO] Retry system initialized
+[2026-05-31 20:15:04] [INFO] Max total failures: 3
+[2026-05-31 20:15:04] [INFO] Max failures wait time: 10s
+[2026-05-31 20:15:04] [INFO] Retry delay base: 5s
+[2026-05-31 20:15:04] [INFO] Retry delay max: 300s
+[2026-05-31 20:15:04] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-31 20:15:04] [ERROR] Failure recorded for test-region-1: Failure 1
+[2026-05-31 20:15:04] [ERROR] Total failures: 1/3
+[2026-05-31 20:15:04] [ERROR] Region attempts: 1
+[2026-05-31 20:15:04] [ERROR] Failure recorded for test-region-2: Failure 2
+[2026-05-31 20:15:04] [ERROR] Total failures: 2/3
+[2026-05-31 20:15:04] [ERROR] Region attempts: 1
+[2026-05-31 20:15:04] [ERROR] Failure recorded for test-region-3: Failure 3
+[2026-05-31 20:15:04] [ERROR] Total failures: 3/3
+[2026-05-31 20:15:04] [ERROR] Region attempts: 1
+[2026-05-31 20:15:04] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:15:04] [WARN] Maximum total failures reached (3/3), wait required
+[2026-05-31 20:15:04] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:15:04] [INFO] Failures reset after wait at 2026-05-31 20:15:04
+[2026-05-31 20:15:05] [ERROR] Failure recorded for region-a: Failure 1
+[2026-05-31 20:15:05] [ERROR] Total failures: 1/3
+[2026-05-31 20:15:05] [ERROR] Region attempts: 1
+[2026-05-31 20:15:05] [ERROR] Failure recorded for region-b: Failure 2
+[2026-05-31 20:15:05] [ERROR] Total failures: 2/3
+[2026-05-31 20:15:05] [ERROR] Region attempts: 1
+[2026-05-31 20:15:05] [ERROR] Failure recorded for region-c: Failure 3
+[2026-05-31 20:15:05] [ERROR] Total failures: 3/3
+[2026-05-31 20:15:05] [ERROR] Region attempts: 1
+[2026-05-31 20:15:05] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:15:05] [WARN] Maximum total failures reached (3/3), wait required
+[2026-05-31 20:15:05] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:15:05] [INFO] Total failures reset to 0 after successful connection
+[2026-05-31 20:20:08] [INFO] === Logging initialized ===
+[2026-05-31 20:20:08] [INFO] Log file: /home/gong/revive/logs/test-failure-threshold-2026-05-31.log
+[2026-05-31 20:20:08] [INFO] Log level: INFO
+[2026-05-31 20:20:08] [INFO] Date: 2026-05-31 20:20:08
+[2026-05-31 20:20:08] [INFO] Script: test-failure-threshold
+[2026-05-31 20:20:08] [INFO] PID: 2064176
+[2026-05-31 20:20:08] [INFO] User: gong
+[2026-05-31 20:20:08] [INFO] Host: gong-MacBookPro
+[2026-05-31 20:20:08] [INFO] 
+[2026-05-31 20:20:08] [INFO] Retry system initialized
+[2026-05-31 20:20:08] [INFO] Max total failures: 3
+[2026-05-31 20:20:08] [INFO] Max failures wait time: 10s
+[2026-05-31 20:20:08] [INFO] Retry delay base: 5s
+[2026-05-31 20:20:08] [INFO] Retry delay max: 300s
+[2026-05-31 20:20:08] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-31 20:20:08] [ERROR] Failure recorded for test-region-1: Failure 1
+[2026-05-31 20:20:08] [ERROR] Total failures: 1/3
+[2026-05-31 20:20:08] [ERROR] Region attempts: 1
+[2026-05-31 20:20:08] [ERROR] Failure recorded for test-region-2: Failure 2
+[2026-05-31 20:20:08] [ERROR] Total failures: 2/3
+[2026-05-31 20:20:08] [ERROR] Region attempts: 1
+[2026-05-31 20:20:08] [ERROR] Failure recorded for test-region-3: Failure 3
+[2026-05-31 20:20:08] [ERROR] Total failures: 3/3
+[2026-05-31 20:20:08] [ERROR] Region attempts: 1
+[2026-05-31 20:20:08] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:20:08] [WARN] Maximum total failures reached (3/3), wait required
+[2026-05-31 20:20:08] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:20:08] [INFO] Failures reset after wait at 2026-05-31 20:20:08
+[2026-05-31 20:20:08] [ERROR] Failure recorded for region-a: Failure 1
+[2026-05-31 20:20:08] [ERROR] Total failures: 1/3
+[2026-05-31 20:20:08] [ERROR] Region attempts: 1
+[2026-05-31 20:20:08] [ERROR] Failure recorded for region-b: Failure 2
+[2026-05-31 20:20:08] [ERROR] Total failures: 2/3
+[2026-05-31 20:20:08] [ERROR] Region attempts: 1
+[2026-05-31 20:20:08] [ERROR] Failure recorded for region-c: Failure 3
+[2026-05-31 20:20:08] [ERROR] Total failures: 3/3
+[2026-05-31 20:20:08] [ERROR] Region attempts: 1
+[2026-05-31 20:20:08] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:20:08] [WARN] Maximum total failures reached (3/3), wait required
+[2026-05-31 20:20:08] [WARN] Wait condition met: 3 total failures
+[2026-05-31 20:20:08] [INFO] Total failures reset to 0 after successful connection

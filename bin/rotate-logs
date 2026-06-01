@@ -1,0 +1,404 @@
+#!/bin/bash
+#
+# Log Rotation Helper
+# Manages log rotation and cleanup for VPN monitoring system
+#
+
+# Source libraries
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+LIB_DIR="$SCRIPT_DIR/lib"
+
+# Check if libraries exist
+for lib in utils.sh config.sh logging.sh; do
+    if [[ ! -f "$LIB_DIR/$lib" ]]; then
+        echo "ERROR: Library not found: $LIB_DIR/$lib" >&2
+        exit 1
+    fi
+done
+
+source "$LIB_DIR/utils.sh"
+source "$LIB_DIR/config.sh"
+source "$LIB_DIR/logging.sh"
+
+# Print usage
+print_usage() {
+    cat << EOF
+Log Rotation Helper
+
+Usage: $0 [options]
+
+Options:
+  -h, --help           Show this help message
+  -r, --rotate         Rotate logs (create new log file)
+  -c, --cleanup        Clean up old logs (keep last N days)
+  -s, --stats          Show log statistics
+  -l, --list           List log files
+  -d, --days N         Number of days to keep (default: 30)
+  -v, --verbose        Verbose output
+  --test               Test mode
+
+Examples:
+  $0 --rotate          # Rotate current logs
+  $0 --cleanup         # Clean up logs older than 30 days
+  $0 --stats           # Show log statistics
+  $0 --list            # List all log files
+  $0 --cleanup --days 7 # Clean up logs older than 7 days
+EOF
+}
+
+# Parse command line arguments
+parse_args() {
+    local rotate=false
+    local cleanup=false
+    local stats=false
+    local list=false
+    local test_mode=false
+    local days=30
+    local verbose=false
+
+    while [[ $# -gt 0 ]]; do
+        case $1 in
+            -h|--help)
+                print_usage
+                exit 0
+                ;;
+            -r|--rotate)
+                rotate=true
+                shift
+                ;;
+            -c|--cleanup)
+                cleanup=true
+                shift
+                ;;
+            -s|--stats)
+                stats=true
+                shift
+                ;;
+            -l|--list)
+                list=true
+                shift
+                ;;
+            -d|--days)
+                days="$2"
+                shift 2
+                ;;
+            -v|--verbose)
+                verbose=true
+                shift
+                ;;
+            --test)
+                test_mode=true
+                shift
+                ;;
+            -*)
+                print_error "Unknown option: $1"
+                print_usage
+                exit 1
+                ;;
+            *)
+                print_error "Unexpected argument: $1"
+                print_usage
+                exit 1
+                ;;
+        esac
+    done
+
+    # Set global variables
+    ROTATE_LOGS="$rotate"
+    CLEANUP_LOGS="$cleanup"
+    SHOW_STATS="$stats"
+    LIST_LOGS="$list"
+    DAYS_TO_KEEP="$days"
+    VERBOSE="$verbose"
+    TEST_MODE="$test_mode"
+
+    # If no action specified, show help
+    if [[ "$ROTATE_LOGS" != "true" && "$CLEANUP_LOGS" != "true" && \
+          "$SHOW_STATS" != "true" && "$LIST_LOGS" != "true" && \
+          "$TEST_MODE" != "true" ]]; then
+        print_usage
+        exit 0
+    fi
+}
+
+# Initialize
+initialize() {
+    # Load configuration
+    if ! init_config; then
+        print_error "Failed to load configuration"
+        return 1
+    fi
+
+    # Check if log directory exists
+    if [[ ! -d "$LOG_DIR" ]]; then
+        print_error "Log directory does not exist: $LOG_DIR"
+        return 1
+    fi
+
+    return 0
+}
+
+# Rotate logs
+rotate_logs() {
+    log_info "Rotating logs..."
+
+    # Get current date for new log file
+    local current_date=$(date +%Y-%m-%d)
+    local rotated_count=0
+
+    # Find all log files that need rotation
+    find "$LOG_DIR" -name "*.log" -type f | while read -r log_file; do
+        # Skip if already rotated today
+        if [[ "$log_file" =~ \.${current_date}\.log$ ]]; then
+            continue
+        fi
+
+        # Get file age (days since modification)
+        local file_age=$(get_file_age_days "$log_file")
+
+        # Only rotate files that are at least 1 day old
+        if [[ $file_age -ge 1 ]]; then
+            local base_name="${log_file%.log}"
+            local rotated_name="${base_name}.${current_date}.log"
+
+            if [[ "$TEST_MODE" == "true" ]]; then
+                log_info "TEST: Would rotate $log_file -> $rotated_name"
+            else
+                if mv "$log_file" "$rotated_name"; then
+                    log_info "Rotated: $log_file -> $rotated_name"
+                    ((rotated_count++))
+                else
+                    log_error "Failed to rotate: $log_file"
+                fi
+            fi
+        fi
+    done
+
+    log_info "Log rotation completed: $rotated_count files rotated"
+    return 0
+}
+
+# Clean up old logs
+cleanup_logs() {
+    log_info "Cleaning up logs older than $DAYS_TO_KEEP days..."
+
+    local deleted_count=0
+    local kept_count=0
+
+    # Find all log files (including rotated ones)
+    find "$LOG_DIR" -name "*.log" -type f | while read -r log_file; do
+        local file_age=$(get_file_age_days "$log_file")
+
+        if [[ $file_age -gt $DAYS_TO_KEEP ]]; then
+            if [[ "$TEST_MODE" == "true" ]]; then
+                log_info "TEST: Would delete $log_file (age: ${file_age}d)"
+            else
+                if rm -f "$log_file"; then
+                    log_info "Deleted: $log_file (age: ${file_age}d)"
+                    ((deleted_count++))
+                else
+                    log_error "Failed to delete: $log_file"
+                fi
+            fi
+        else
+            ((kept_count++))
+        fi
+    done
+
+    log_info "Log cleanup completed: $deleted_count deleted, $kept_count kept"
+    return 0
+}
+
+# Show log statistics
+show_log_stats() {
+    echo "=== Log Statistics ==="
+    echo ""
+
+    # Count log files
+    local total_files=$(find "$LOG_DIR" -name "*.log" -type f | wc -l)
+    echo "Total log files: $total_files"
+
+    if [[ $total_files -eq 0 ]]; then
+        return 0
+    fi
+
+    # Calculate total size
+    local total_size=$(find "$LOG_DIR" -name "*.log" -type f -exec du -cb {} + | tail -1 | cut -f1)
+    echo "Total size: $(format_bytes "$total_size")"
+
+    # Show oldest and newest files
+    local oldest_file=$(find "$LOG_DIR" -name "*.log" -type f -printf "%T@ %p\n" | sort -n | head -1 | cut -d' ' -f2-)
+    local newest_file=$(find "$LOG_DIR" -name "*.log" -type f -printf "%T@ %p\n" | sort -nr | head -1 | cut -d' ' -f2-)
+
+    if [[ -n "$oldest_file" ]]; then
+        local oldest_age=$(get_file_age_days "$oldest_file")
+        echo "Oldest file: $(basename "$oldest_file") (${oldest_age}d old)"
+    fi
+
+    if [[ -n "$newest_file" ]]; then
+        local newest_age=$(get_file_age_days "$newest_file")
+        echo "Newest file: $(basename "$newest_file") (${newest_age}d old)"
+    fi
+
+    # Show size distribution by age
+    echo ""
+    echo "Size distribution by age:"
+
+    for age in 1 7 30 90; do
+        local age_files=$(find "$LOG_DIR" -name "*.log" -type f -mtime -$age | wc -l)
+        local age_size=$(find "$LOG_DIR" -name "*.log" -type f -mtime -$age -exec du -cb {} + 2>/dev/null | tail -1 | cut -f1)
+        [[ -z "$age_size" ]] && age_size=0
+
+        echo "  Last ${age}d: $age_files files ($(format_bytes "$age_size"))"
+    done
+
+    # Show largest files
+    echo ""
+    echo "Top 5 largest files:"
+    find "$LOG_DIR" -name "*.log" -type f -exec du -h {} + | sort -rh | head -5 | while read -r size file; do
+        local age=$(get_file_age_days "$file")
+        echo "  $(basename "$file"): $size (${age}d old)"
+    done
+}
+
+# List log files
+list_log_files() {
+    echo "=== Log Files ==="
+    echo ""
+
+    if [[ "$VERBOSE" == "true" ]]; then
+        printf "%-40s %-10s %-8s %s\n" "Filename" "Size" "Age" "Path"
+        printf "%-40s %-10s %-8s %s\n" "--------" "----" "---" "----"
+    fi
+
+    find "$LOG_DIR" -name "*.log" -type f | sort | while read -r log_file; do
+        local filename=$(basename "$log_file")
+        local size=$(du -h "$log_file" | cut -f1)
+        local age=$(get_file_age_days "$log_file")
+
+        if [[ "$VERBOSE" == "true" ]]; then
+            printf "%-40s %-10s %-8s %s\n" "$filename" "$size" "${age}d" "$log_file"
+        else
+            echo "$filename ($size, ${age}d old)"
+        fi
+    done
+
+    local count=$(find "$LOG_DIR" -name "*.log" -type f | wc -l)
+    echo ""
+    echo "Total: $count files"
+}
+
+# Get file age in days
+get_file_age_days() {
+    local file="$1"
+    if [[ ! -f "$file" ]]; then
+        echo "0"
+        return
+    fi
+
+    local file_mtime=$(stat -c %Y "$file")
+    local current_time=$(date +%s)
+    local age_seconds=$((current_time - file_mtime))
+    local age_days=$((age_seconds / 86400))
+
+    echo "$age_days"
+}
+
+# Format bytes to human readable
+format_bytes() {
+    local bytes="$1"
+    local units=("B" "KB" "MB" "GB" "TB")
+
+    local unit=0
+    while [[ $bytes -ge 1024 && $unit -lt ${#units[@]} ]]; do
+        bytes=$((bytes / 1024))
+        ((unit++))
+    done
+
+    echo "${bytes}${units[$unit]}"
+}
+
+# Test log rotation functions
+test_log_rotation() {
+    log_info "Testing log rotation functions..."
+
+    # Test 1: File age calculation
+    local test_file="/tmp/test-log-rotation-$$.log"
+    echo "Test content" > "$test_file"
+    local age=$(get_file_age_days "$test_file")
+    if [[ $age -eq 0 ]]; then
+        log_info "✓ File age calculation test passed"
+    else
+        log_error "✗ File age calculation test failed"
+        rm -f "$test_file"
+        return 1
+    fi
+    rm -f "$test_file"
+
+    # Test 2: Byte formatting
+    local formatted=$(format_bytes 1024)
+    if [[ "$formatted" == "1KB" ]]; then
+        log_info "✓ Byte formatting test passed"
+    else
+        log_error "✗ Byte formatting test failed: $formatted"
+        return 1
+    fi
+
+    # Test 3: Log directory check
+    if [[ -d "$LOG_DIR" ]]; then
+        log_info "✓ Log directory exists"
+    else
+        log_warn "⚠ Log directory does not exist: $LOG_DIR"
+    fi
+
+    log_info "All log rotation tests passed"
+    return 0
+}
+
+# Main function
+main() {
+    # Parse arguments
+    parse_args "$@"
+
+    # Initialize
+    if ! initialize; then
+        exit 1
+    fi
+
+    # Initialize logging (for this script)
+    if ! init_logging "$LOG_DIR" "$LOG_LEVEL" "rotate-logs"; then
+        print_error "Failed to initialize logging"
+        exit 1
+    fi
+
+    # Perform requested actions
+    if [[ "$TEST_MODE" == "true" ]]; then
+        test_log_rotation
+    fi
+
+    if [[ "$ROTATE_LOGS" == "true" ]]; then
+        rotate_logs
+    fi
+
+    if [[ "$CLEANUP_LOGS" == "true" ]]; then
+        cleanup_logs
+    fi
+
+    if [[ "$SHOW_STATS" == "true" ]]; then
+        show_log_stats
+    fi
+
+    if [[ "$LIST_LOGS" == "true" ]]; then
+        list_log_files
+    fi
+
+    # Cleanup logging
+    cleanup_logging
+
+    return 0
+}
+
+# Run main function if script is executed directly
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    main "$@"
+fi

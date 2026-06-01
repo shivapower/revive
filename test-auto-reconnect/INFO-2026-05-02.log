@@ -1,0 +1,144 @@
+[2026-05-02 19:29:36] [INFO] === Logging initialized ===
+[2026-05-02 19:29:36] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 19:29:36] [INFO] Log level: /tmp/vpn-monitor-mock-test-41857/logs
+[2026-05-02 19:29:36] [INFO] Date: 2026-05-02 19:29:36
+[2026-05-02 19:29:36] [INFO] Script: INFO
+[2026-05-02 19:29:36] [INFO] PID: 41857
+[2026-05-02 19:29:36] [INFO] User: gong
+[2026-05-02 19:29:36] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 19:29:36] [INFO] 
+[2026-05-02 19:29:36] [INFO] Retry system initialized
+[2026-05-02 19:29:36] [INFO] State directory: /tmp/vpn-monitor-mock-test-41857/state
+[2026-05-02 19:29:36] [INFO] Max total failures: 3
+[2026-05-02 19:29:36] [INFO] Max failures wait time: 1s
+[2026-05-02 19:29:36] [INFO] Retry delay base: 1s
+[2026-05-02 19:29:36] [INFO] Retry delay max: 3s
+[2026-05-02 19:29:36] [INFO] Current total failures: 0
+[2026-05-02 19:31:18] [INFO] === Logging initialized ===
+[2026-05-02 19:31:18] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 19:31:18] [INFO] Log level: /tmp/vpn-monitor-mock-test-49851/logs
+[2026-05-02 19:31:18] [INFO] Date: 2026-05-02 19:31:18
+[2026-05-02 19:31:18] [INFO] Script: INFO
+[2026-05-02 19:31:18] [INFO] PID: 49851
+[2026-05-02 19:31:18] [INFO] User: gong
+[2026-05-02 19:31:18] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 19:31:18] [INFO] 
+[2026-05-02 19:31:18] [INFO] Retry system initialized
+[2026-05-02 19:31:18] [INFO] State directory: /tmp/vpn-monitor-mock-test-49851/state
+[2026-05-02 19:31:18] [INFO] Max total failures: 3
+[2026-05-02 19:31:18] [INFO] Max failures wait time: 1s
+[2026-05-02 19:31:18] [INFO] Retry delay base: 1s
+[2026-05-02 19:31:18] [INFO] Retry delay max: 3s
+[2026-05-02 19:31:18] [INFO] Current total failures: 0
+[2026-05-02 19:32:13] [INFO] === Logging initialized ===
+[2026-05-02 19:32:13] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 19:32:13] [INFO] Log level: /tmp/vpn-monitor-mock-test-56600/logs
+[2026-05-02 19:32:13] [INFO] Date: 2026-05-02 19:32:13
+[2026-05-02 19:32:13] [INFO] Script: INFO
+[2026-05-02 19:32:13] [INFO] PID: 56600
+[2026-05-02 19:32:13] [INFO] User: gong
+[2026-05-02 19:32:13] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 19:32:13] [INFO] 
+[2026-05-02 19:32:13] [INFO] Retry system initialized
+[2026-05-02 19:32:13] [INFO] State directory: /tmp/vpn-monitor-mock-test-56600/state
+[2026-05-02 19:32:13] [INFO] Max total failures: 3
+[2026-05-02 19:32:13] [INFO] Max failures wait time: 1s
+[2026-05-02 19:32:13] [INFO] Retry delay base: 1s
+[2026-05-02 19:32:13] [INFO] Retry delay max: 3s
+[2026-05-02 19:32:13] [INFO] Current total failures: 0
+[2026-05-02 19:41:45] [INFO] === Logging initialized ===
+[2026-05-02 19:41:45] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 19:41:45] [INFO] Log level: /tmp/vpn-monitor-mock-test-78962/logs
+[2026-05-02 19:41:45] [INFO] Date: 2026-05-02 19:41:45
+[2026-05-02 19:41:45] [INFO] Script: INFO
+[2026-05-02 19:41:45] [INFO] PID: 78962
+[2026-05-02 19:41:45] [INFO] User: gong
+[2026-05-02 19:41:45] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 19:41:45] [INFO] 
+[2026-05-02 19:41:45] [INFO] Retry system initialized
+[2026-05-02 19:41:45] [INFO] State directory: /tmp/vpn-monitor-mock-test-78962/state
+[2026-05-02 19:41:45] [INFO] Max total failures: 3
+[2026-05-02 19:41:45] [INFO] Max failures wait time: 1s
+[2026-05-02 19:41:45] [INFO] Retry delay base: 1s
+[2026-05-02 19:41:45] [INFO] Retry delay max: 3s
+[2026-05-02 19:41:45] [INFO] Current total failures: 0
+[2026-05-02 19:55:00] [INFO] === Logging initialized ===
+[2026-05-02 19:55:00] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 19:55:00] [INFO] Log level: /tmp/vpn-monitor-mock-test-102511/logs
+[2026-05-02 19:55:00] [INFO] Date: 2026-05-02 19:55:00
+[2026-05-02 19:55:00] [INFO] Script: INFO
+[2026-05-02 19:55:00] [INFO] PID: 102511
+[2026-05-02 19:55:00] [INFO] User: gong
+[2026-05-02 19:55:00] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 19:55:00] [INFO] 
+[2026-05-02 19:55:00] [INFO] Retry system initialized
+[2026-05-02 19:55:00] [INFO] State directory: /tmp/vpn-monitor-mock-test-102511/state
+[2026-05-02 19:55:00] [INFO] Max total failures: 3
+[2026-05-02 19:55:00] [INFO] Max failures wait time: 1s
+[2026-05-02 19:55:00] [INFO] Retry delay base: 1s
+[2026-05-02 19:55:00] [INFO] Retry delay max: 3s
+[2026-05-02 19:55:00] [INFO] Current total failures: 0
+[2026-05-02 20:09:27] [INFO] === Logging initialized ===
+[2026-05-02 20:09:27] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 20:09:27] [INFO] Log level: /tmp/vpn-monitor-mock-test-127935/logs
+[2026-05-02 20:09:27] [INFO] Date: 2026-05-02 20:09:27
+[2026-05-02 20:09:27] [INFO] Script: INFO
+[2026-05-02 20:09:27] [INFO] PID: 127935
+[2026-05-02 20:09:27] [INFO] User: gong
+[2026-05-02 20:09:27] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 20:09:27] [INFO] 
+[2026-05-02 20:09:27] [INFO] Retry system initialized
+[2026-05-02 20:09:27] [INFO] State directory: /tmp/vpn-monitor-mock-test-127935/state
+[2026-05-02 20:09:27] [INFO] Max total failures: 3
+[2026-05-02 20:09:27] [INFO] Max failures wait time: 1s
+[2026-05-02 20:09:27] [INFO] Retry delay base: 1s
+[2026-05-02 20:09:27] [INFO] Retry delay max: 3s
+[2026-05-02 20:09:27] [INFO] Current total failures: 0
+[2026-05-02 20:11:28] [INFO] === Logging initialized ===
+[2026-05-02 20:11:28] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 20:11:28] [INFO] Log level: /tmp/vpn-monitor-mock-test-142962/logs
+[2026-05-02 20:11:28] [INFO] Date: 2026-05-02 20:11:28
+[2026-05-02 20:11:28] [INFO] Script: INFO
+[2026-05-02 20:11:28] [INFO] PID: 142962
+[2026-05-02 20:11:28] [INFO] User: gong
+[2026-05-02 20:11:28] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 20:11:28] [INFO] 
+[2026-05-02 20:11:28] [INFO] Retry system initialized
+[2026-05-02 20:11:28] [INFO] State directory: /tmp/vpn-monitor-mock-test-142962/state
+[2026-05-02 20:11:28] [INFO] Max total failures: 3
+[2026-05-02 20:11:28] [INFO] Max failures wait time: 1s
+[2026-05-02 20:11:28] [INFO] Retry delay base: 1s
+[2026-05-02 20:11:28] [INFO] Retry delay max: 3s
+[2026-05-02 20:11:28] [INFO] Current total failures: 0
+[2026-05-02 20:13:58] [INFO] === Logging initialized ===
+[2026-05-02 20:13:58] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 20:13:58] [INFO] Log level: /tmp/vpn-monitor-mock-test-159170/logs
+[2026-05-02 20:13:58] [INFO] Date: 2026-05-02 20:13:58
+[2026-05-02 20:13:58] [INFO] Script: INFO
+[2026-05-02 20:13:58] [INFO] PID: 159170
+[2026-05-02 20:13:58] [INFO] User: gong
+[2026-05-02 20:13:58] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 20:13:58] [INFO] 
+[2026-05-02 20:13:58] [INFO] Retry system initialized
+[2026-05-02 20:13:58] [INFO] State directory: /tmp/vpn-monitor-mock-test-159170/state
+[2026-05-02 20:13:58] [INFO] Max total failures: 3
+[2026-05-02 20:13:58] [INFO] Max failures wait time: 1s
+[2026-05-02 20:13:58] [INFO] Retry delay base: 1s
+[2026-05-02 20:13:58] [INFO] Retry delay max: 3s
+[2026-05-02 20:13:58] [INFO] Current total failures: 0
+[2026-05-02 20:31:29] [INFO] === Logging initialized ===
+[2026-05-02 20:31:29] [INFO] Log file: test-auto-reconnect/INFO-2026-05-02.log
+[2026-05-02 20:31:29] [INFO] Log level: /tmp/vpn-monitor-mock-test-186212/logs
+[2026-05-02 20:31:29] [INFO] Date: 2026-05-02 20:31:29
+[2026-05-02 20:31:29] [INFO] Script: INFO
+[2026-05-02 20:31:29] [INFO] PID: 186212
+[2026-05-02 20:31:29] [INFO] User: gong
+[2026-05-02 20:31:29] [INFO] Host: shivapower-Alienware-m15
+[2026-05-02 20:31:29] [INFO] 
+[2026-05-02 20:31:29] [INFO] Retry system initialized
+[2026-05-02 20:31:29] [INFO] State directory: /tmp/vpn-monitor-mock-test-186212/state
+[2026-05-02 20:31:29] [INFO] Max total failures: 3
+[2026-05-02 20:31:29] [INFO] Max failures wait time: 1s
+[2026-05-02 20:31:29] [INFO] Retry delay base: 1s
+[2026-05-02 20:31:29] [INFO] Retry delay max: 3s
+[2026-05-02 20:31:29] [INFO] Current total failures: 0

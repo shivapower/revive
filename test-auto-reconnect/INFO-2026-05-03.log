@@ -1,0 +1,64 @@
+[2026-05-03 21:05:35] [INFO] === Logging initialized ===
+[2026-05-03 21:05:35] [INFO] Log file: test-auto-reconnect/INFO-2026-05-03.log
+[2026-05-03 21:05:35] [INFO] Log level: /tmp/vpn-monitor-mock-test-316113/logs
+[2026-05-03 21:05:35] [INFO] Date: 2026-05-03 21:05:35
+[2026-05-03 21:05:35] [INFO] Script: INFO
+[2026-05-03 21:05:35] [INFO] PID: 316113
+[2026-05-03 21:05:35] [INFO] User: gong
+[2026-05-03 21:05:35] [INFO] Host: gong-MacBookPro
+[2026-05-03 21:05:35] [INFO] 
+[2026-05-03 21:05:35] [INFO] Retry system initialized
+[2026-05-03 21:05:35] [INFO] State directory: /tmp/vpn-monitor-mock-test-316113/state
+[2026-05-03 21:05:35] [INFO] Max total failures: 3
+[2026-05-03 21:05:35] [INFO] Max failures wait time: 1s
+[2026-05-03 21:05:35] [INFO] Retry delay base: 1s
+[2026-05-03 21:05:35] [INFO] Retry delay max: 3s
+[2026-05-03 21:05:35] [INFO] Current total failures: 0
+[2026-05-03 21:07:27] [INFO] === Logging initialized ===
+[2026-05-03 21:07:27] [INFO] Log file: test-auto-reconnect/INFO-2026-05-03.log
+[2026-05-03 21:07:27] [INFO] Log level: /tmp/vpn-monitor-mock-test-336322/logs
+[2026-05-03 21:07:27] [INFO] Date: 2026-05-03 21:07:27
+[2026-05-03 21:07:27] [INFO] Script: INFO
+[2026-05-03 21:07:27] [INFO] PID: 336322
+[2026-05-03 21:07:27] [INFO] User: gong
+[2026-05-03 21:07:27] [INFO] Host: gong-MacBookPro
+[2026-05-03 21:07:27] [INFO] 
+[2026-05-03 21:07:27] [INFO] Retry system initialized
+[2026-05-03 21:07:27] [INFO] State directory: /tmp/vpn-monitor-mock-test-336322/state
+[2026-05-03 21:07:27] [INFO] Max total failures: 3
+[2026-05-03 21:07:27] [INFO] Max failures wait time: 1s
+[2026-05-03 21:07:27] [INFO] Retry delay base: 1s
+[2026-05-03 21:07:27] [INFO] Retry delay max: 3s
+[2026-05-03 21:07:27] [INFO] Current total failures: 0
+[2026-05-03 21:14:14] [INFO] === Logging initialized ===
+[2026-05-03 21:14:14] [INFO] Log file: test-auto-reconnect/INFO-2026-05-03.log
+[2026-05-03 21:14:14] [INFO] Log level: /tmp/vpn-monitor-mock-test-382570/logs
+[2026-05-03 21:14:14] [INFO] Date: 2026-05-03 21:14:14
+[2026-05-03 21:14:14] [INFO] Script: INFO
+[2026-05-03 21:14:14] [INFO] PID: 382570
+[2026-05-03 21:14:14] [INFO] User: gong
+[2026-05-03 21:14:14] [INFO] Host: gong-MacBookPro
+[2026-05-03 21:14:14] [INFO] 
+[2026-05-03 21:14:14] [INFO] Retry system initialized
+[2026-05-03 21:14:14] [INFO] State directory: /tmp/vpn-monitor-mock-test-382570/state
+[2026-05-03 21:14:14] [INFO] Max total failures: 3
+[2026-05-03 21:14:14] [INFO] Max failures wait time: 1s
+[2026-05-03 21:14:14] [INFO] Retry delay base: 1s
+[2026-05-03 21:14:14] [INFO] Retry delay max: 3s
+[2026-05-03 21:14:14] [INFO] Current total failures: 0
+[2026-05-03 21:19:51] [INFO] === Logging initialized ===
+[2026-05-03 21:19:51] [INFO] Log file: test-auto-reconnect/INFO-2026-05-03.log
+[2026-05-03 21:19:51] [INFO] Log level: /tmp/vpn-monitor-mock-test-410690/logs
+[2026-05-03 21:19:51] [INFO] Date: 2026-05-03 21:19:51
+[2026-05-03 21:19:51] [INFO] Script: INFO
+[2026-05-03 21:19:51] [INFO] PID: 410690
+[2026-05-03 21:19:51] [INFO] User: gong
+[2026-05-03 21:19:51] [INFO] Host: gong-MacBookPro
+[2026-05-03 21:19:51] [INFO] 
+[2026-05-03 21:19:51] [INFO] Retry system initialized
+[2026-05-03 21:19:51] [INFO] State directory: /tmp/vpn-monitor-mock-test-410690/state
+[2026-05-03 21:19:51] [INFO] Max total failures: 3
+[2026-05-03 21:19:51] [INFO] Max failures wait time: 1s
+[2026-05-03 21:19:51] [INFO] Retry delay base: 1s
+[2026-05-03 21:19:51] [INFO] Retry delay max: 3s
+[2026-05-03 21:19:51] [INFO] Current total failures: 0

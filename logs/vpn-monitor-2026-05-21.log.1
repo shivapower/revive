@@ -1,0 +1,471 @@
+[2026-05-21 18:03:23] [INFO] === Logging initialized ===
+[2026-05-21 18:03:23] [INFO] Log file: /home/gong/revive/logs/vpn-monitor-2026-05-21.log
+[2026-05-21 18:03:23] [INFO] Log level: INFO
+[2026-05-21 18:03:23] [INFO] Date: 2026-05-21 18:03:23
+[2026-05-21 18:03:23] [INFO] Script: vpn-monitor
+[2026-05-21 18:03:23] [INFO] PID: 1338
+[2026-05-21 18:03:23] [INFO] User: gong
+[2026-05-21 18:03:23] [INFO] Host: gong-MacBookPro
+[2026-05-21 18:03:23] [INFO] 
+[2026-05-21 18:03:23] [INFO] Enabling ExpressVPN background mode...
+[2026-05-21 18:03:28] [WARN] Failed to enable background mode: Timed out after 5 sec
+[2026-05-21 18:03:28] [INFO] ExpressVPN connection module initialized
+[2026-05-21 18:03:28] [INFO] Command: expressvpnctl
+[2026-05-21 18:03:28] [INFO] Background mode: true
+[2026-05-21 18:03:28] [INFO] Check timeout: 10s
+[2026-05-21 18:03:28] [INFO] Connection timeout: 30s
+[2026-05-21 18:03:29] [INFO] Loaded 208 regions from /home/gong/revive/etc/regions.list
+[2026-05-21 18:03:29] [INFO] Loaded 0 preferred regions
+[2026-05-21 18:03:29] [INFO] Region management initialized
+[2026-05-21 18:03:29] [INFO] Regions file: /home/gong/revive/etc/regions.list
+[2026-05-21 18:03:29] [INFO] Preferred file: /home/gong/revive/etc/preferred.list
+[2026-05-21 18:03:29] [INFO] Use preferred only: false
+[2026-05-21 18:03:29] [INFO] Randomize regions: true
+[2026-05-21 18:03:29] [INFO] Blacklist duration: 3600s
+[2026-05-21 18:03:29] [INFO] Max failures per region: 3
+[2026-05-21 18:03:29] [INFO] Total regions loaded: 208
+[2026-05-21 18:03:29] [INFO] Preferred regions loaded: 0
+[2026-05-21 18:03:29] [INFO] Retry system initialized
+[2026-05-21 18:03:29] [INFO] Max total failures: 15
+[2026-05-21 18:03:29] [INFO] Max failures wait time: 360s
+[2026-05-21 18:03:29] [INFO] Retry delay base: 5s
+[2026-05-21 18:03:29] [INFO] Retry delay max: 300s
+[2026-05-21 18:03:29] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-21 18:03:29] [INFO] Initializing network module...
+[2026-05-21 18:03:29] [WARN] Sudo access not available, network operations may fail
+[2026-05-21 18:03:29] [WARN] Run: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-21 18:03:30] [INFO] Detected active network adapter: wlp3s0
+[2026-05-21 18:03:30] [INFO] Network module initialized
+[2026-05-21 18:03:30] [INFO] Reset enabled: true
+[2026-05-21 18:03:30] [INFO] Timeout: 30s
+[2026-05-21 18:03:30] [INFO] Initializing VPN monitoring system...
+[2026-05-21 18:03:30] [INFO] Enabling ExpressVPN background mode...
+[2026-05-21 18:03:30] [INFO] Monitoring initialized
+[2026-05-21 18:03:30] [INFO] VPN Monitoring Daemon initialized successfully
+[2026-05-21 18:03:30] [INFO] Running in foreground mode
+[2026-05-21 18:03:30] [INFO] VPN Monitoring Daemon starting main loop...
+[2026-05-21 18:03:30] [INFO] [EVENT-DAEMON-START] Daemon started
+[2026-05-21 18:04:59] [INFO] Starting VPN monitoring...
+[2026-05-21 18:04:59] [INFO] Monitor state transition: stopped -> running
+[2026-05-21 18:04:59] [INFO] VPN monitoring started (PID: 7754)
+[2026-05-21 18:04:59] [INFO] Starting unified monitor loop...
+[2026-05-21 18:04:59] [INFO] VPN state changed: Unknown -> Connecting
+[2026-05-21 18:04:59] [INFO] State change: Unknown -> Connecting at 2026-05-21T18:04:59+08:00
+[2026-05-21 18:04:59] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"taiwan-3","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 18:04:59] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-baltimore at 2026-05-21 18:04:59
+[2026-05-21 18:04:59] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-baltimore at 2026-05-21 18:04:59
+[2026-05-21 18:04:59] [INFO] Connecting to region: usa-baltimore
+[2026-05-21 18:05:00] [INFO] Connection command executed successfully
+[2026-05-21 18:05:30] [ERROR] Connection to usa-baltimore did not establish within 30s
+[2026-05-21 18:05:30] [ERROR] Failed to connect to usa-baltimore
+[2026-05-21 18:05:30] [ERROR] Failure recorded for usa-baltimore: connection failed
+[2026-05-21 18:05:30] [ERROR] Total failures: 1/15
+[2026-05-21 18:05:30] [ERROR] Region attempts: 1
+[2026-05-21 18:05:30] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:05:35] [INFO] [VPN-MONITOR-INIT] Initiating connection to myanmar at 2026-05-21 18:05:35
+[2026-05-21 18:05:35] [INFO] [VPN-MONITOR-INIT] Initiating connection to myanmar at 2026-05-21 18:05:35
+[2026-05-21 18:05:35] [INFO] Connecting to region: myanmar
+[2026-05-21 18:05:35] [INFO] Connection command executed successfully
+[2026-05-21 18:06:05] [ERROR] Connection to myanmar did not establish within 30s
+[2026-05-21 18:06:05] [ERROR] Failed to connect to myanmar
+[2026-05-21 18:06:05] [ERROR] Failure recorded for myanmar: connection failed
+[2026-05-21 18:06:05] [ERROR] Total failures: 2/15
+[2026-05-21 18:06:05] [ERROR] Region attempts: 1
+[2026-05-21 18:06:05] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:06:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-milwaukee at 2026-05-21 18:06:10
+[2026-05-21 18:06:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-milwaukee at 2026-05-21 18:06:10
+[2026-05-21 18:06:10] [INFO] Connecting to region: usa-milwaukee
+[2026-05-21 18:06:11] [INFO] Connection command executed successfully
+[2026-05-21 18:06:42] [ERROR] Connection to usa-milwaukee did not establish within 30s
+[2026-05-21 18:06:42] [ERROR] Failed to connect to usa-milwaukee
+[2026-05-21 18:06:42] [ERROR] Failure recorded for usa-milwaukee: connection failed
+[2026-05-21 18:06:42] [ERROR] Total failures: 3/15
+[2026-05-21 18:06:42] [ERROR] Region attempts: 1
+[2026-05-21 18:06:42] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:06:48] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-louisville at 2026-05-21 18:06:48
+[2026-05-21 18:06:48] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-louisville at 2026-05-21 18:06:48
+[2026-05-21 18:06:48] [INFO] Connecting to region: usa-louisville
+[2026-05-21 18:06:49] [INFO] Connection command executed successfully
+[2026-05-21 18:07:19] [ERROR] Connection to usa-louisville did not establish within 30s
+[2026-05-21 18:07:19] [ERROR] Failed to connect to usa-louisville
+[2026-05-21 18:07:19] [ERROR] Failure recorded for usa-louisville: connection failed
+[2026-05-21 18:07:19] [ERROR] Total failures: 4/15
+[2026-05-21 18:07:19] [ERROR] Region attempts: 1
+[2026-05-21 18:07:19] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:07:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-21 18:07:25
+[2026-05-21 18:07:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-21 18:07:25
+[2026-05-21 18:07:25] [INFO] Connecting to region: usa-indianapolis
+[2026-05-21 18:07:25] [INFO] Connection command executed successfully
+[2026-05-21 18:07:55] [ERROR] Connection to usa-indianapolis did not establish within 30s
+[2026-05-21 18:07:55] [ERROR] Failed to connect to usa-indianapolis
+[2026-05-21 18:07:55] [ERROR] Failure recorded for usa-indianapolis: connection failed
+[2026-05-21 18:07:55] [ERROR] Total failures: 5/15
+[2026-05-21 18:07:55] [ERROR] Region attempts: 1
+[2026-05-21 18:07:55] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:08:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-1 at 2026-05-21 18:08:01
+[2026-05-21 18:08:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-1 at 2026-05-21 18:08:01
+[2026-05-21 18:08:01] [INFO] Connecting to region: usa-los-angeles-1
+[2026-05-21 18:08:01] [INFO] Connection command executed successfully
+[2026-05-21 18:08:33] [ERROR] Connection to usa-los-angeles-1 did not establish within 30s
+[2026-05-21 18:08:33] [ERROR] Failed to connect to usa-los-angeles-1
+[2026-05-21 18:08:33] [ERROR] Failure recorded for usa-los-angeles-1: connection failed
+[2026-05-21 18:08:33] [ERROR] Total failures: 6/15
+[2026-05-21 18:08:33] [ERROR] Region attempts: 1
+[2026-05-21 18:08:33] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:08:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-seattle at 2026-05-21 18:08:38
+[2026-05-21 18:08:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-seattle at 2026-05-21 18:08:38
+[2026-05-21 18:08:38] [INFO] Connecting to region: usa-seattle
+[2026-05-21 18:08:39] [INFO] Connection command executed successfully
+[2026-05-21 18:09:09] [ERROR] Connection to usa-seattle did not establish within 30s
+[2026-05-21 18:09:09] [ERROR] Failed to connect to usa-seattle
+[2026-05-21 18:09:09] [ERROR] Failure recorded for usa-seattle: connection failed
+[2026-05-21 18:09:09] [ERROR] Total failures: 7/15
+[2026-05-21 18:09:09] [ERROR] Region attempts: 1
+[2026-05-21 18:09:09] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:09:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-vancouver at 2026-05-21 18:09:14
+[2026-05-21 18:09:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-vancouver at 2026-05-21 18:09:14
+[2026-05-21 18:09:14] [INFO] Connecting to region: canada-vancouver
+[2026-05-21 18:09:15] [INFO] Connection command executed successfully
+[2026-05-21 18:09:46] [ERROR] Connection to canada-vancouver did not establish within 30s
+[2026-05-21 18:09:46] [ERROR] Failed to connect to canada-vancouver
+[2026-05-21 18:09:46] [ERROR] Failure recorded for canada-vancouver: connection failed
+[2026-05-21 18:09:46] [ERROR] Total failures: 8/15
+[2026-05-21 18:09:46] [ERROR] Region attempts: 1
+[2026-05-21 18:09:46] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:09:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-2 at 2026-05-21 18:09:51
+[2026-05-21 18:09:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-2 at 2026-05-21 18:09:51
+[2026-05-21 18:09:51] [INFO] Connecting to region: usa-los-angeles-2
+[2026-05-21 18:09:52] [INFO] Connection command executed successfully
+[2026-05-21 18:10:22] [ERROR] Connection to usa-los-angeles-2 did not establish within 30s
+[2026-05-21 18:10:22] [ERROR] Failed to connect to usa-los-angeles-2
+[2026-05-21 18:10:22] [ERROR] Failure recorded for usa-los-angeles-2: connection failed
+[2026-05-21 18:10:22] [ERROR] Total failures: 9/15
+[2026-05-21 18:10:22] [ERROR] Region attempts: 1
+[2026-05-21 18:10:22] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:10:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-omaha at 2026-05-21 18:10:27
+[2026-05-21 18:10:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-omaha at 2026-05-21 18:10:27
+[2026-05-21 18:10:27] [INFO] Connecting to region: usa-omaha
+[2026-05-21 18:10:28] [INFO] Connection command executed successfully
+[2026-05-21 18:10:58] [ERROR] Connection to usa-omaha did not establish within 30s
+[2026-05-21 18:10:58] [ERROR] Failed to connect to usa-omaha
+[2026-05-21 18:10:58] [ERROR] Failure recorded for usa-omaha: connection failed
+[2026-05-21 18:10:58] [ERROR] Total failures: 10/15
+[2026-05-21 18:10:58] [ERROR] Region attempts: 1
+[2026-05-21 18:10:58] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:11:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-omaha at 2026-05-21 18:11:03
+[2026-05-21 18:11:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-omaha at 2026-05-21 18:11:03
+[2026-05-21 18:11:03] [INFO] Connecting to region: usa-omaha
+[2026-05-21 18:11:03] [INFO] Connection command executed successfully
+[2026-05-21 18:11:33] [ERROR] Connection to usa-omaha did not establish within 30s
+[2026-05-21 18:11:33] [ERROR] Failed to connect to usa-omaha
+[2026-05-21 18:11:33] [ERROR] Failure recorded for usa-omaha: connection failed
+[2026-05-21 18:11:33] [ERROR] Total failures: 11/15
+[2026-05-21 18:11:33] [ERROR] Region attempts: 2
+[2026-05-21 18:11:33] [INFO] Waiting 12s before next reconnection attempt...
+[2026-05-21 18:11:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami-2 at 2026-05-21 18:11:45
+[2026-05-21 18:11:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami-2 at 2026-05-21 18:11:45
+[2026-05-21 18:11:45] [INFO] Connecting to region: usa-miami-2
+[2026-05-21 18:11:46] [INFO] Connection command executed successfully
+[2026-05-21 18:12:16] [ERROR] Connection to usa-miami-2 did not establish within 30s
+[2026-05-21 18:12:16] [ERROR] Failed to connect to usa-miami-2
+[2026-05-21 18:12:16] [ERROR] Failure recorded for usa-miami-2: connection failed
+[2026-05-21 18:12:16] [ERROR] Total failures: 12/15
+[2026-05-21 18:12:16] [ERROR] Region attempts: 1
+[2026-05-21 18:12:16] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:12:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to bolivia at 2026-05-21 18:12:22
+[2026-05-21 18:12:23] [INFO] [VPN-MONITOR-INIT] Initiating connection to bolivia at 2026-05-21 18:12:22
+[2026-05-21 18:12:23] [INFO] Connecting to region: bolivia
+[2026-05-21 18:12:23] [INFO] Connection command executed successfully
+[2026-05-21 18:12:53] [ERROR] Connection to bolivia did not establish within 30s
+[2026-05-21 18:12:53] [ERROR] Failed to connect to bolivia
+[2026-05-21 18:12:53] [ERROR] Failure recorded for bolivia: connection failed
+[2026-05-21 18:12:53] [ERROR] Total failures: 13/15
+[2026-05-21 18:12:53] [ERROR] Region attempts: 1
+[2026-05-21 18:12:53] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:12:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-singapore) at 2026-05-21 18:12:58
+[2026-05-21 18:12:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-singapore) at 2026-05-21 18:12:58
+[2026-05-21 18:12:58] [INFO] Connecting to region: india-(via-singapore)
+[2026-05-21 18:12:58] [INFO] Connection command executed successfully
+[2026-05-21 18:13:04] [INFO] Connected successfully to region: india-(via-singapore) (took 6s)
+[2026-05-21 18:13:04] [INFO] Successfully connected to india-(via-singapore)
+[2026-05-21 18:13:04] [INFO] Retry state reset
+[2026-05-21 18:14:20] [INFO] VPN state changed: Connected -> Reconnecting
+[2026-05-21 18:14:20] [INFO] State change: Connected -> Reconnecting at 2026-05-21T18:14:20+08:00
+[2026-05-21 18:14:20] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"india-(via-singapore)","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 18:15:50] [INFO] [VPN-MONITOR-INIT] Initiating connection to austria at 2026-05-21 18:15:50
+[2026-05-21 18:15:50] [INFO] [VPN-MONITOR-INIT] Initiating connection to austria at 2026-05-21 18:15:50
+[2026-05-21 18:15:50] [INFO] Connecting to region: austria
+[2026-05-21 18:15:51] [INFO] Connection command executed successfully
+[2026-05-21 18:16:21] [ERROR] Connection to austria did not establish within 30s
+[2026-05-21 18:16:21] [ERROR] Failed to connect to austria
+[2026-05-21 18:16:21] [ERROR] Failure recorded for austria: connection failed
+[2026-05-21 18:16:21] [ERROR] Total failures: 1/15
+[2026-05-21 18:16:21] [ERROR] Region attempts: 1
+[2026-05-21 18:16:21] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:16:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to ghana at 2026-05-21 18:16:27
+[2026-05-21 18:16:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to ghana at 2026-05-21 18:16:27
+[2026-05-21 18:16:27] [INFO] Connecting to region: ghana
+[2026-05-21 18:16:27] [INFO] Connection command executed successfully
+[2026-05-21 18:16:58] [ERROR] Connection to ghana did not establish within 30s
+[2026-05-21 18:16:58] [ERROR] Failed to connect to ghana
+[2026-05-21 18:16:58] [ERROR] Failure recorded for ghana: connection failed
+[2026-05-21 18:16:58] [ERROR] Total failures: 2/15
+[2026-05-21 18:16:58] [ERROR] Region attempts: 1
+[2026-05-21 18:16:58] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:17:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to guam at 2026-05-21 18:17:03
+[2026-05-21 18:17:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to guam at 2026-05-21 18:17:03
+[2026-05-21 18:17:03] [INFO] Connecting to region: guam
+[2026-05-21 18:17:03] [INFO] Connection command executed successfully
+[2026-05-21 18:17:34] [ERROR] Connection to guam did not establish within 30s
+[2026-05-21 18:17:34] [ERROR] Failed to connect to guam
+[2026-05-21 18:17:34] [ERROR] Failure recorded for guam: connection failed
+[2026-05-21 18:17:34] [ERROR] Total failures: 3/15
+[2026-05-21 18:17:34] [ERROR] Region attempts: 1
+[2026-05-21 18:17:34] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:17:40] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-charleston-west-virginia at 2026-05-21 18:17:40
+[2026-05-21 18:17:40] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-charleston-west-virginia at 2026-05-21 18:17:40
+[2026-05-21 18:17:40] [INFO] Connecting to region: usa-charleston-west-virginia
+[2026-05-21 18:17:40] [INFO] Connection command executed successfully
+[2026-05-21 18:18:10] [ERROR] Connection to usa-charleston-west-virginia did not establish within 30s
+[2026-05-21 18:18:10] [ERROR] Failed to connect to usa-charleston-west-virginia
+[2026-05-21 18:18:10] [ERROR] Failure recorded for usa-charleston-west-virginia: connection failed
+[2026-05-21 18:18:10] [ERROR] Total failures: 4/15
+[2026-05-21 18:18:10] [ERROR] Region attempts: 1
+[2026-05-21 18:18:10] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:18:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil-2 at 2026-05-21 18:18:16
+[2026-05-21 18:18:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil-2 at 2026-05-21 18:18:16
+[2026-05-21 18:18:16] [INFO] Connecting to region: brazil-2
+[2026-05-21 18:18:16] [INFO] Connection command executed successfully
+[2026-05-21 18:18:46] [ERROR] Connection to brazil-2 did not establish within 30s
+[2026-05-21 18:18:46] [ERROR] Failed to connect to brazil-2
+[2026-05-21 18:18:46] [ERROR] Failure recorded for brazil-2: connection failed
+[2026-05-21 18:18:46] [ERROR] Total failures: 5/15
+[2026-05-21 18:18:46] [ERROR] Region attempts: 1
+[2026-05-21 18:18:46] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:18:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-columbus at 2026-05-21 18:18:52
+[2026-05-21 18:18:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-columbus at 2026-05-21 18:18:52
+[2026-05-21 18:18:52] [INFO] Connecting to region: usa-columbus
+[2026-05-21 18:18:52] [INFO] Connection command executed successfully
+[2026-05-21 18:19:22] [ERROR] Connection to usa-columbus did not establish within 30s
+[2026-05-21 18:19:22] [ERROR] Failed to connect to usa-columbus
+[2026-05-21 18:19:22] [ERROR] Failure recorded for usa-columbus: connection failed
+[2026-05-21 18:19:22] [ERROR] Total failures: 6/15
+[2026-05-21 18:19:22] [ERROR] Region attempts: 1
+[2026-05-21 18:19:22] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:19:28] [INFO] [VPN-MONITOR-INIT] Initiating connection to isle-of-man at 2026-05-21 18:19:28
+[2026-05-21 18:19:28] [INFO] [VPN-MONITOR-INIT] Initiating connection to isle-of-man at 2026-05-21 18:19:28
+[2026-05-21 18:19:28] [INFO] Connecting to region: isle-of-man
+[2026-05-21 18:19:28] [INFO] Connection command executed successfully
+[2026-05-21 18:19:58] [ERROR] Connection to isle-of-man did not establish within 30s
+[2026-05-21 18:19:58] [ERROR] Failed to connect to isle-of-man
+[2026-05-21 18:19:58] [ERROR] Failure recorded for isle-of-man: connection failed
+[2026-05-21 18:19:58] [ERROR] Total failures: 7/15
+[2026-05-21 18:19:58] [ERROR] Region attempts: 1
+[2026-05-21 18:19:58] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:20:05] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-3 at 2026-05-21 18:20:05
+[2026-05-21 18:20:05] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-3 at 2026-05-21 18:20:05
+[2026-05-21 18:20:05] [INFO] Connecting to region: usa-new-jersey-3
+[2026-05-21 18:20:05] [INFO] Connection command executed successfully
+[2026-05-21 18:20:35] [ERROR] Connection to usa-new-jersey-3 did not establish within 30s
+[2026-05-21 18:20:35] [ERROR] Failed to connect to usa-new-jersey-3
+[2026-05-21 18:20:35] [ERROR] Failure recorded for usa-new-jersey-3: connection failed
+[2026-05-21 18:20:35] [ERROR] Total failures: 8/15
+[2026-05-21 18:20:35] [ERROR] Region attempts: 1
+[2026-05-21 18:20:35] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:20:40] [INFO] [VPN-MONITOR-INIT] Initiating connection to bolivia at 2026-05-21 18:20:40
+[2026-05-21 18:20:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to bolivia at 2026-05-21 18:20:41
+[2026-05-21 18:20:41] [INFO] Connecting to region: bolivia
+[2026-05-21 18:20:41] [INFO] Connection command executed successfully
+[2026-05-21 18:21:11] [ERROR] Connection to bolivia did not establish within 30s
+[2026-05-21 18:21:11] [ERROR] Failed to connect to bolivia
+[2026-05-21 18:21:11] [ERROR] Failure recorded for bolivia: connection failed
+[2026-05-21 18:21:11] [ERROR] Total failures: 9/15
+[2026-05-21 18:21:11] [ERROR] Region attempts: 1
+[2026-05-21 18:21:11] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:21:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to georgia at 2026-05-21 18:21:16
+[2026-05-21 18:21:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to georgia at 2026-05-21 18:21:16
+[2026-05-21 18:21:16] [INFO] Connecting to region: georgia
+[2026-05-21 18:21:16] [INFO] Connection command executed successfully
+[2026-05-21 18:21:46] [ERROR] Connection to georgia did not establish within 30s
+[2026-05-21 18:21:46] [ERROR] Failed to connect to georgia
+[2026-05-21 18:21:46] [ERROR] Failure recorded for georgia: connection failed
+[2026-05-21 18:21:46] [ERROR] Total failures: 10/15
+[2026-05-21 18:21:46] [ERROR] Region attempts: 1
+[2026-05-21 18:21:46] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:21:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to ecuador at 2026-05-21 18:21:51
+[2026-05-21 18:21:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to ecuador at 2026-05-21 18:21:51
+[2026-05-21 18:21:51] [INFO] Connecting to region: ecuador
+[2026-05-21 18:21:51] [INFO] Connection command executed successfully
+[2026-05-21 18:22:21] [ERROR] Connection to ecuador did not establish within 30s
+[2026-05-21 18:22:21] [ERROR] Failed to connect to ecuador
+[2026-05-21 18:22:21] [ERROR] Failure recorded for ecuador: connection failed
+[2026-05-21 18:22:21] [ERROR] Total failures: 11/15
+[2026-05-21 18:22:21] [ERROR] Region attempts: 1
+[2026-05-21 18:22:21] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:22:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-tottenham at 2026-05-21 18:22:27
+[2026-05-21 18:22:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-tottenham at 2026-05-21 18:22:27
+[2026-05-21 18:22:27] [INFO] Connecting to region: uk-tottenham
+[2026-05-21 18:22:27] [INFO] Connection command executed successfully
+[2026-05-21 18:22:58] [ERROR] Connection to uk-tottenham did not establish within 30s
+[2026-05-21 18:22:58] [ERROR] Failed to connect to uk-tottenham
+[2026-05-21 18:22:58] [ERROR] Failure recorded for uk-tottenham: connection failed
+[2026-05-21 18:22:58] [ERROR] Total failures: 12/15
+[2026-05-21 18:22:58] [ERROR] Region attempts: 1
+[2026-05-21 18:22:58] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:23:04] [INFO] [VPN-MONITOR-INIT] Initiating connection to turkey at 2026-05-21 18:23:04
+[2026-05-21 18:23:04] [INFO] [VPN-MONITOR-INIT] Initiating connection to turkey at 2026-05-21 18:23:04
+[2026-05-21 18:23:04] [INFO] Connecting to region: turkey
+[2026-05-21 18:23:04] [INFO] Connection command executed successfully
+[2026-05-21 18:23:35] [ERROR] Connection to turkey did not establish within 30s
+[2026-05-21 18:23:35] [ERROR] Failed to connect to turkey
+[2026-05-21 18:23:35] [ERROR] Failure recorded for turkey: connection failed
+[2026-05-21 18:23:35] [ERROR] Total failures: 13/15
+[2026-05-21 18:23:35] [ERROR] Region attempts: 1
+[2026-05-21 18:23:35] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-21 18:23:40] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland at 2026-05-21 18:23:40
+[2026-05-21 18:23:40] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland at 2026-05-21 18:23:40
+[2026-05-21 18:23:40] [INFO] Connecting to region: switzerland
+[2026-05-21 18:23:40] [INFO] Connection command executed successfully
+[2026-05-21 18:24:10] [ERROR] Connection to switzerland did not establish within 30s
+[2026-05-21 18:24:10] [ERROR] Failed to connect to switzerland
+[2026-05-21 18:24:10] [ERROR] Failure recorded for switzerland: connection failed
+[2026-05-21 18:24:10] [ERROR] Total failures: 14/15
+[2026-05-21 18:24:10] [ERROR] Region attempts: 1
+[2026-05-21 18:24:10] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:24:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-21 18:24:16
+[2026-05-21 18:24:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-21 18:24:16
+[2026-05-21 18:24:16] [INFO] Connecting to region: ukraine
+[2026-05-21 18:24:16] [INFO] Connection command executed successfully
+[2026-05-21 18:24:47] [ERROR] Connection to ukraine did not establish within 30s
+[2026-05-21 18:24:47] [ERROR] Failed to connect to ukraine
+[2026-05-21 18:24:47] [ERROR] Failure recorded for ukraine: connection failed
+[2026-05-21 18:24:47] [ERROR] Total failures: 15/15
+[2026-05-21 18:24:47] [ERROR] Region attempts: 1
+[2026-05-21 18:24:47] [WARN] Wait condition met: 15 total failures
+[2026-05-21 18:24:47] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-21 18:24:47] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:24:53] [WARN] Wait condition met: 15 total failures
+[2026-05-21 18:24:53] [INFO] Starting max failures recovery...
+[2026-05-21 18:24:53] [INFO] Action: reset, Failures: 15/15
+[2026-05-21 18:24:53] [INFO] Resetting network adapters...
+[2026-05-21 18:24:53] [INFO] Starting network adapter reset...
+[2026-05-21 18:24:53] [ERROR] Root privileges required for network reset
+[2026-05-21 18:24:53] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-21 18:24:53] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-21 18:24:53] [INFO] Max failures recovery completed
+[2026-05-21 18:24:53] [INFO] Failures reset after wait at 2026-05-21 18:24:53
+[2026-05-21 18:24:53] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-3 at 2026-05-21 18:24:53
+[2026-05-21 18:24:53] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-3 at 2026-05-21 18:24:53
+[2026-05-21 18:24:53] [INFO] Connecting to region: usa-new-jersey-3
+[2026-05-21 18:24:53] [INFO] Connection command executed successfully
+[2026-05-21 18:25:18] [ERROR] Connection to usa-new-jersey-3 did not establish within 30s
+[2026-05-21 18:25:18] [ERROR] Failed to connect to usa-new-jersey-3
+[2026-05-21 18:25:18] [ERROR] Failure recorded for usa-new-jersey-3: connection failed
+[2026-05-21 18:25:18] [ERROR] Total failures: 1/15
+[2026-05-21 18:25:19] [ERROR] Region attempts: 1
+[2026-05-21 18:25:19] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-21 18:25:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to egypt at 2026-05-21 18:25:25
+[2026-05-21 18:25:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to egypt at 2026-05-21 18:25:25
+[2026-05-21 18:25:25] [INFO] Connecting to region: egypt
+[2026-05-21 18:25:25] [INFO] Connection command executed successfully
+[2026-05-21 18:25:29] [INFO] Connected successfully to region: egypt (took 4s)
+[2026-05-21 18:25:29] [INFO] Successfully connected to egypt
+[2026-05-21 18:25:29] [INFO] Retry state reset
+[2026-05-21 18:26:44] [INFO] VPN state changed: Connected -> Reconnecting
+[2026-05-21 18:26:44] [INFO] State change: Connected -> Reconnecting at 2026-05-21T18:26:44+08:00
+[2026-05-21 18:26:44] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"egypt","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 18:27:29] [INFO] Stopping VPN monitoring...
+[2026-05-21 18:27:29] [INFO] Monitor state transition: running -> stopped
+[2026-05-21 18:27:29] [INFO] Monitor loop exiting (signal)
+[2026-05-21 18:27:29] [INFO] VPN monitoring stopped
+[2026-05-21 19:22:59] [INFO] Starting VPN monitoring...
+[2026-05-21 19:22:59] [INFO] Monitor state transition: stopped -> running
+[2026-05-21 19:22:59] [INFO] Starting unified monitor loop...
+[2026-05-21 19:22:59] [INFO] VPN monitoring started (PID: 89404)
+[2026-05-21 19:22:59] [INFO] VPN state changed: Unknown -> Disconnected
+[2026-05-21 19:22:59] [INFO] State change: Unknown -> Disconnected at 2026-05-21T19:22:59+08:00
+[2026-05-21 19:23:00] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"egypt","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 19:23:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-docklands at 2026-05-21 19:23:00
+[2026-05-21 19:23:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-docklands at 2026-05-21 19:23:00
+[2026-05-21 19:23:00] [INFO] Connecting to region: uk-docklands
+[2026-05-21 19:23:00] [INFO] Connection command executed successfully
+[2026-05-21 19:23:04] [INFO] Connected successfully to region: uk-docklands (took 4s)
+[2026-05-21 19:23:04] [INFO] Successfully connected to uk-docklands
+[2026-05-21 19:23:04] [INFO] Retry state reset
+[2026-05-21 19:24:21] [INFO] VPN state changed: Connected -> Reconnecting
+[2026-05-21 19:24:21] [INFO] State change: Connected -> Reconnecting at 2026-05-21T19:24:21+08:00
+[2026-05-21 19:24:22] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"uk-docklands","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 19:25:52] [INFO] VPN connected
+[2026-05-21 19:25:52] [INFO] State change: Reconnecting -> Connected at 2026-05-21T19:25:52+08:00
+[2026-05-21 19:25:52] [INFO] [EVENT-VPN-STATE] {"state":"Connected","region":"uk-docklands","protocol":"LightwayTcp","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"183.195.78.194"}
+[2026-05-21 21:08:24] [ERROR] Failed to get connection state: Timed out after 5.002 sec
+[2026-05-21 21:08:24] [INFO] VPN state changed: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.002 sec[0m
+Disconnected
+[2026-05-21 21:08:24] [INFO] State change: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.002 sec[0m
+Disconnected at 2026-05-21T21:08:24+08:00
+[2026-05-21 21:08:26] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"uk-docklands","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 21:09:57] [INFO] VPN state changed: [0;31m[ERROR] Failed to get connection state: Timed out after 5.002 sec[0m
+Disconnected -> Disconnected
+[2026-05-21 21:09:57] [INFO] State change: [0;31m[ERROR] Failed to get connection state: Timed out after 5.002 sec[0m
+Disconnected -> Disconnected at 2026-05-21T21:09:57+08:00
+[2026-05-21 21:09:57] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"uk-docklands","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 21:09:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to georgia at 2026-05-21 21:09:57
+[2026-05-21 21:09:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to georgia at 2026-05-21 21:09:57
+[2026-05-21 21:09:57] [INFO] Connecting to region: georgia
+[2026-05-21 21:09:57] [INFO] Connection command executed successfully
+[2026-05-21 21:10:07] [INFO] Connected successfully to region: georgia (took 10s)
+[2026-05-21 21:10:07] [INFO] Successfully connected to georgia
+[2026-05-21 21:10:07] [INFO] Retry state reset
+[2026-05-21 21:16:54] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-21 21:16:54] [INFO] VPN state changed: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected
+[2026-05-21 21:16:54] [INFO] State change: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected at 2026-05-21T21:16:54+08:00
+[2026-05-21 21:16:56] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"georgia","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 21:18:26] [INFO] VPN state changed: [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected -> Disconnected
+[2026-05-21 21:18:26] [INFO] State change: [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected -> Disconnected at 2026-05-21T21:18:26+08:00
+[2026-05-21 21:18:26] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"georgia","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 21:18:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland-2 at 2026-05-21 21:18:26
+[2026-05-21 21:18:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland-2 at 2026-05-21 21:18:26
+[2026-05-21 21:18:26] [INFO] Connecting to region: switzerland-2
+[2026-05-21 21:18:27] [INFO] Connection command executed successfully
+[2026-05-21 21:18:40] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-21 21:18:41] [INFO] Connected successfully to region: switzerland-2 (took 14s)
+[2026-05-21 21:18:41] [INFO] Successfully connected to switzerland-2
+[2026-05-21 21:18:41] [INFO] Retry state reset
+[2026-05-21 21:19:28] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-21 21:19:28] [INFO] VPN state changed: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5 sec[0m
+Disconnected
+[2026-05-21 21:19:28] [INFO] State change: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5 sec[0m
+Disconnected at 2026-05-21T21:19:28+08:00
+[2026-05-21 21:19:29] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"switzerland-2","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 21:20:59] [INFO] VPN state changed: [0;31m[ERROR] Failed to get connection state: Timed out after 5 sec[0m
+Disconnected -> Disconnected
+[2026-05-21 21:20:59] [INFO] State change: [0;31m[ERROR] Failed to get connection state: Timed out after 5 sec[0m
+Disconnected -> Disconnected at 2026-05-21T21:20:59+08:00
+[2026-05-21 21:20:59] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"switzerland-2","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 21:21:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to turkey at 2026-05-21 21:21:00
+[2026-05-21 21:21:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to turkey at 2026-05-21 21:21:00
+[2026-05-21 21:21:00] [INFO] Connecting to region: turkey
+[2026-05-21 21:21:00] [INFO] Connection command executed successfully
+[2026-05-21 21:21:21] [INFO] Connected successfully to region: turkey (took 21s)
+[2026-05-21 21:21:21] [INFO] Successfully connected to turkey
+[2026-05-21 21:21:21] [INFO] Retry state reset
+[2026-05-21 21:21:56] [INFO] VPN state changed: Connected -> Disconnected
+[2026-05-21 21:21:56] [INFO] State change: Connected -> Disconnected at 2026-05-21T21:21:56+08:00
+[2026-05-21 21:21:56] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"turkey","protocol":"N/A","network_lock":"enabled when connected","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-21 21:23:00] [INFO] Stopping VPN monitoring...
+[2026-05-21 21:23:00] [INFO] Monitor state transition: running -> stopped
+[2026-05-21 21:23:00] [INFO] Monitor loop exiting (signal)
+[2026-05-21 21:23:00] [INFO] VPN monitoring stopped
+[2026-05-21 21:23:10] [INFO] Received TERM signal, shutting down gracefully...
+[2026-05-21 21:23:10] [INFO] [EVENT-SIGNAL] Received TERM signal
+[2026-05-21 21:23:10] [INFO] VPN Monitoring Daemon shutting down...
+[2026-05-21 21:23:10] [INFO] Cleaning up daemon...
+[2026-05-21 21:23:10] [INFO] [EVENT-DAEMON-STOP] Daemon stopped (PID: 1338)
+[2026-05-21 21:23:10] [WARN] Monitoring is already stopped
+[2026-05-21 21:23:10] [INFO] Cleaning up logging system...
+[2026-05-21 21:23:10] [INFO] Logging cleanup completed
+[2026-05-21 21:23:10] [INFO] Daemon cleanup completed

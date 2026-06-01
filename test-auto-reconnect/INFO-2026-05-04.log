@@ -1,0 +1,45 @@
+[2026-05-04 10:37:20] [INFO] === Logging initialized ===
+[2026-05-04 10:37:20] [INFO] Log file: test-auto-reconnect/INFO-2026-05-04.log
+[2026-05-04 10:37:20] [INFO] Log level: /tmp/vpn-monitor-mock-test-662638/logs
+[2026-05-04 10:37:20] [INFO] Date: 2026-05-04 10:37:20
+[2026-05-04 10:37:20] [INFO] Script: INFO
+[2026-05-04 10:37:20] [INFO] PID: 662638
+[2026-05-04 10:37:20] [INFO] User: gong
+[2026-05-04 10:37:20] [INFO] Host: gong-MacBookPro
+[2026-05-04 10:37:20] [INFO] 
+[2026-05-04 10:37:20] [INFO] Retry system initialized
+[2026-05-04 10:37:20] [INFO] Max total failures: 3
+[2026-05-04 10:37:20] [INFO] Max failures wait time: 1s
+[2026-05-04 10:37:20] [INFO] Retry delay base: 1s
+[2026-05-04 10:37:20] [INFO] Retry delay max: 3s
+[2026-05-04 10:37:20] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-04 10:39:07] [INFO] === Logging initialized ===
+[2026-05-04 10:39:07] [INFO] Log file: test-auto-reconnect/INFO-2026-05-04.log
+[2026-05-04 10:39:07] [INFO] Log level: /tmp/vpn-monitor-mock-test-681374/logs
+[2026-05-04 10:39:07] [INFO] Date: 2026-05-04 10:39:07
+[2026-05-04 10:39:07] [INFO] Script: INFO
+[2026-05-04 10:39:07] [INFO] PID: 681374
+[2026-05-04 10:39:07] [INFO] User: gong
+[2026-05-04 10:39:07] [INFO] Host: gong-MacBookPro
+[2026-05-04 10:39:07] [INFO] 
+[2026-05-04 10:39:07] [INFO] Retry system initialized
+[2026-05-04 10:39:07] [INFO] Max total failures: 3
+[2026-05-04 10:39:07] [INFO] Max failures wait time: 1s
+[2026-05-04 10:39:07] [INFO] Retry delay base: 1s
+[2026-05-04 10:39:07] [INFO] Retry delay max: 3s
+[2026-05-04 10:39:07] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-04 11:04:24] [INFO] === Logging initialized ===
+[2026-05-04 11:04:24] [INFO] Log file: test-auto-reconnect/INFO-2026-05-04.log
+[2026-05-04 11:04:24] [INFO] Log level: /tmp/vpn-monitor-mock-test-728720/logs
+[2026-05-04 11:04:24] [INFO] Date: 2026-05-04 11:04:24
+[2026-05-04 11:04:24] [INFO] Script: INFO
+[2026-05-04 11:04:24] [INFO] PID: 728720
+[2026-05-04 11:04:24] [INFO] User: gong
+[2026-05-04 11:04:24] [INFO] Host: gong-MacBookPro
+[2026-05-04 11:04:24] [INFO] 
+[2026-05-04 11:04:24] [INFO] Retry system initialized
+[2026-05-04 11:04:24] [INFO] Max total failures: 3
+[2026-05-04 11:04:24] [INFO] Max failures wait time: 1s
+[2026-05-04 11:04:24] [INFO] Retry delay base: 1s
+[2026-05-04 11:04:24] [INFO] Retry delay max: 3s
+[2026-05-04 11:04:24] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)

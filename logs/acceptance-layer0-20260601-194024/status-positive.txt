@@ -1,0 +1,5 @@
+Using EXPRESSVPNCTL_PORT=19714 (environment variable)
+State: Disconnected
+Location: N/A
+Mode: autopilot
+Autonomous: Yes

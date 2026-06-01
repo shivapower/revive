@@ -1,0 +1,667 @@
+#!/bin/bash
+#
+# VPN Monitoring System Installation Script
+# Installs and configures the VPN monitoring system
+#
+
+# Script configuration
+SCRIPT_NAME="install-vpn-monitor"
+VERSION="1.0.0"
+
+# Use script directory as install directory (instead of hardcoded path)
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+INSTALL_DIR="$SCRIPT_DIR"
+CONFIG_DIR="$INSTALL_DIR/etc"
+LOG_DIR="$INSTALL_DIR/logs"
+STATE_DIR="$INSTALL_DIR/var/state"
+BIN_DIR="$INSTALL_DIR/bin"
+LIB_DIR="$INSTALL_DIR/lib"
+SYSTEMD_DIR="$INSTALL_DIR/systemd"
+
+# Colors for output
+RED='\033[0;31m'
+GREEN='\033[0;32m'
+YELLOW='\033[1;33m'
+BLUE='\033[0;34m'
+NC='\033[0m' # No Color
+
+# Print colored message
+print_color() {
+    local color="$1"
+    local message="$2"
+    echo -e "${color}${message}${NC}"
+}
+
+# Print success message
+print_success() {
+    print_color "$GREEN" "[✓] $1"
+}
+
+# Print error message
+print_error() {
+    print_color "$RED" "[✗] $1"
+}
+
+# Print warning message
+print_warning() {
+    print_color "$YELLOW" "[!] $1"
+}
+
+# Print info message
+print_info() {
+    print_color "$BLUE" "[i] $1"
+}
+
+# Print usage
+print_usage() {
+    cat << EOF
+VPN Monitoring System Installation Script v$VERSION
+
+Usage: $0 [options]
+
+Options:
+  -h, --help        Show this help message
+  -i, --install     Install the system
+  -u, --uninstall   Uninstall the system
+  -v, --verbose     Verbose output
+
+Examples:
+  $0 --install      # Full installation
+  $0 --uninstall    # Uninstall
+
+Installation includes:
+  - Configuration files
+  - Directory structure
+  - File permissions
+  - Systemd service (if root)
+  - Automatic verification
+EOF
+}
+
+# Parse command line arguments
+parse_args() {
+    local install=false
+    local uninstall=false
+    local verbose=false
+
+    while [[ $# -gt 0 ]]; do
+        case $1 in
+            -h|--help)
+                print_usage
+                exit 0
+                ;;
+            -i|--install)
+                install=true
+                shift
+                ;;
+            -u|--uninstall)
+                uninstall=true
+                shift
+                ;;
+            -v|--verbose)
+                verbose=true
+                shift
+                ;;
+            -*)
+                print_error "Unknown option: $1"
+                print_usage
+                exit 1
+                ;;
+            *)
+                print_error "Unexpected argument: $1"
+                print_usage
+                exit 1
+                ;;
+        esac
+    done
+
+    # Set global variables
+    DO_INSTALL="$install"
+    DO_UNINSTALL="$uninstall"
+    VERBOSE="$verbose"
+
+    # Default to install if no action specified
+    if [[ "$DO_INSTALL" != "true" && "$DO_UNINSTALL" != "true" ]]; then
+        DO_INSTALL=true
+    fi
+}
+
+# Check prerequisites
+check_prerequisites() {
+    print_info "Checking prerequisites..."
+
+    local missing=()
+
+    # Check for required commands
+    for cmd in bash grep awk sed date flock; do
+        if ! command -v "$cmd" &>/dev/null; then
+            missing+=("$cmd")
+        fi
+    done
+
+    # Check for ExpressVPN
+    if ! command -v expressvpnctl &>/dev/null; then
+        print_warning "ExpressVPN CLI (expressvpnctl) not found"
+        print_warning "The monitoring system requires ExpressVPN to be installed"
+    fi
+
+    # Check for systemd (optional)
+    if ! command -v systemctl &>/dev/null; then
+        print_warning "systemctl not found (systemd service won't be available)"
+    fi
+
+    # Check for logrotate (optional)
+    if ! command -v logrotate &>/dev/null; then
+        print_warning "logrotate not found (manual log rotation required)"
+    fi
+
+    if [[ ${#missing[@]} -gt 0 ]]; then
+        print_error "Missing required commands: ${missing[*]}"
+        return 1
+    fi
+
+    print_success "Prerequisites check passed"
+    return 0
+}
+
+# Create directory structure
+create_directories() {
+    print_info "Creating directory structure..."
+
+    local dirs=(
+        "$CONFIG_DIR"
+        "$LOG_DIR"
+        "$STATE_DIR"
+        "$BIN_DIR"
+        "$LIB_DIR"
+        "$SYSTEMD_DIR"
+    )
+
+    for dir in "${dirs[@]}"; do
+        if mkdir -p "$dir"; then
+            [[ "$VERBOSE" == "true" ]] && print_success "Created directory: $dir"
+        else
+            print_error "Failed to create directory: $dir"
+            return 1
+        fi
+    done
+
+    return 0
+}
+
+# Set permissions
+set_permissions() {
+    print_info "Setting permissions..."
+
+    # Make scripts executable
+    local scripts=(
+        "$BIN_DIR/vpn-monitor"
+        "$BIN_DIR/vpn-monitord"
+        "$BIN_DIR/rotate-logs"
+        "$BIN_DIR/install-vpn-monitor"
+    )
+
+    for script in "${scripts[@]}"; do
+        if [[ -f "$script" ]]; then
+            if chmod +x "$script"; then
+                [[ "$VERBOSE" == "true" ]] && print_success "Made executable: $script"
+            else
+                print_error "Failed to make executable: $script"
+            fi
+        fi
+    done
+
+    # Set directory permissions
+    chmod 755 "$INSTALL_DIR"
+    chmod 755 "$LOG_DIR"
+    chmod 755 "$STATE_DIR"
+
+    return 0
+}
+
+# Install configuration files
+install_config_files() {
+    print_info "Installing configuration files..."
+
+    # Check if config files exist
+    if [[ ! -f "$CONFIG_DIR/vpn-monitor.conf" ]]; then
+        print_warning "Configuration file not found: $CONFIG_DIR/vpn-monitor.conf"
+        print_info "Creating default configuration..."
+
+        cat > "$CONFIG_DIR/vpn-monitor.conf" << EOF
+# VPN Monitoring System Configuration
+# Generated by install-vpn-monitor on $(date)
+
+# ExpressVPN settings
+EXPRESSVPN_CMD="expressvpnctl"
+BACKGROUND_MODE="true"
+CHECK_TIMEOUT=10
+CONNECT_TIMEOUT=30
+
+# Monitoring settings
+MONITOR_INTERVAL=30
+AUTO_RECONNECT="true"
+
+# Region management
+REGIONS_FILE="$CONFIG_DIR/regions.list"
+PREFERRED_FILE="$CONFIG_DIR/preferred.list"
+USE_PREFERRED_ONLY="false"
+RANDOMIZE_REGIONS="true"
+BLACKLIST_DURATION=3600
+MAX_FAILURES_PER_REGION=3
+
+# Retry logic
+MAX_TOTAL_FAILURES=10
+MAX_FAILURES_WAIT_TIME=360
+MAX_FAILURES_ACTION="sleep"
+NETWORK_RESET_ENABLED="true"
+RETRY_DELAY_BASE=5
+RETRY_DELAY_MAX=300
+
+# Logging
+LOG_DIR="$LOG_DIR"
+LOG_LEVEL="INFO"
+DEBUG_MODE="false"
+LOG_RETENTION_DAYS=30
+
+# System
+STATE_DIR="$STATE_DIR"
+EOF
+        print_success "Created default configuration"
+    else
+        [[ "$VERBOSE" == "true" ]] && print_success "Configuration file already exists"
+    fi
+
+    # Create regions list if it doesn't exist
+    if [[ ! -f "$CONFIG_DIR/regions.list" ]]; then
+        print_info "Creating sample regions list..."
+
+        cat > "$CONFIG_DIR/regions.list" << EOF
+# Sample VPN regions
+# To get actual regions: expressvpnctl get regions
+# Format: country-city-number (e.g., us-new-york-1)
+
+# United States
+us-new-york-1
+us-los-angeles-1
+us-chicago-1
+us-miami-1
+
+# Europe
+uk-london-1
+de-frankfurt-1
+fr-paris-1
+nl-amsterdam-1
+
+# Asia
+sg-singapore-1
+jp-tokyo-1
+hk-hong-kong-1
+
+# Australia
+au-sydney-1
+au-melbourne-1
+EOF
+        print_success "Created sample regions list"
+    fi
+
+    # Create empty preferred list if it doesn't exist
+    if [[ ! -f "$CONFIG_DIR/preferred.list" ]]; then
+        touch "$CONFIG_DIR/preferred.list"
+        print_success "Created empty preferred list"
+    fi
+
+    return 0
+}
+
+# Install systemd service
+install_systemd_service() {
+    print_info "Installing systemd service..."
+
+    # Check if running as root
+    if [[ $EUID -ne 0 ]]; then
+        print_warning "Not running as root, skipping systemd service installation"
+        return 0
+    fi
+
+    # Check if systemd is available
+    if ! command -v systemctl &>/dev/null; then
+        print_warning "systemctl not found, skipping systemd service installation"
+        return 0
+    fi
+
+    local service_file="/etc/systemd/system/vpn-monitor.service"
+    local template="$INSTALL_DIR/systemd/vpn-monitor.service"
+
+    if [[ ! -f "$template" ]]; then
+        print_error "Service template not found: $template"
+        return 1
+    fi
+
+    sed -e "s|__WORKDIR__|$INSTALL_DIR|g" \
+        -e "s|__BINDIR__|$BIN_DIR|g" \
+        -e "s|__LOGSDIR__|$LOG_DIR|g" \
+        -e "s|__STATEDIR__|$STATE_DIR|g" \
+        "$template" > "$service_file"
+
+    # Reload systemd
+    systemctl daemon-reload
+
+    # Enable service
+    systemctl enable vpn-monitor.service
+
+    print_success "Systemd service installed: $service_file"
+    return 0
+}
+
+# Install logrotate configuration
+install_logrotate_config() {
+    print_info "Installing logrotate configuration..."
+
+    # Check if running as root
+    if [[ $EUID -ne 0 ]]; then
+        print_warning "Not running as root, skipping logrotate configuration"
+        return 0
+    fi
+
+    # Check if logrotate is available
+    if ! command -v logrotate &>/dev/null; then
+        print_warning "logrotate not found, skipping logrotate configuration"
+        return 0
+    fi
+
+    local logrotate_file="/etc/logrotate.d/vpn-monitor"
+
+    # Copy logrotate configuration
+    if [[ -f "$CONFIG_DIR/logrotate-vpn-monitor" ]]; then
+        cp "$CONFIG_DIR/logrotate-vpn-monitor" "$logrotate_file"
+        print_success "Logrotate configuration installed: $logrotate_file"
+    else
+        print_warning "Logrotate configuration template not found"
+    fi
+
+    return 0
+}
+
+# Configure ExpressVPN
+configure_expressvpn() {
+    print_info "Configuring ExpressVPN..."
+
+    # Check if ExpressVPN is installed
+    if ! command -v expressvpnctl &>/dev/null; then
+        print_warning "ExpressVPN not found, skipping configuration"
+        return 0
+    fi
+
+    # Enable background mode
+    if expressvpnctl background enable &>/dev/null; then
+        print_success "Enabled ExpressVPN background mode"
+    else
+        print_warning "Failed to enable ExpressVPN background mode"
+    fi
+
+    # Get actual regions if requested
+    if [[ "$VERBOSE" == "true" ]]; then
+        print_info "Getting available VPN regions..."
+
+        if expressvpnctl get regions > "$CONFIG_DIR/expressvpn-regions.txt" 2>/dev/null; then
+            print_success "Saved VPN regions to: $CONFIG_DIR/expressvpn-regions.txt"
+            print_info "Update $CONFIG_DIR/regions.list with actual region names"
+        else
+            print_warning "Failed to get VPN regions from ExpressVPN"
+        fi
+    fi
+
+    return 0
+}
+
+# Verify installation (inline, lightweight check)
+verify_installation() {
+    local passed=0
+    local total=0
+
+    # Check directories
+    local dirs=("$CONFIG_DIR" "$LOG_DIR" "$STATE_DIR")
+    for dir in "${dirs[@]}"; do
+        ((total++))
+        if [[ -d "$dir" ]]; then
+            ((passed++))
+            [[ "$VERBOSE" == "true" ]] && print_success "Directory OK: $dir"
+        fi
+    done
+
+    # Check configs
+    local configs=("$CONFIG_DIR/vpn-monitor.conf" "$CONFIG_DIR/regions.list")
+    for cfg in "${configs[@]}"; do
+        ((total++))
+        if [[ -f "$cfg" ]]; then
+            ((passed++))
+            [[ "$VERBOSE" == "true" ]] && print_success "Config OK: $cfg"
+        fi
+    done
+
+    # Check scripts
+    local scripts=("$BIN_DIR/vpn-monitor" "$BIN_DIR/rotate-logs")
+    for script in "${scripts[@]}"; do
+        ((total++))
+        if [[ -f "$script" && -x "$script" ]]; then
+            ((passed++))
+            [[ "$VERBOSE" == "true" ]] && print_success "Script OK: $script"
+        fi
+    done
+
+    # Summary (always shown)
+    echo ""
+    if [[ $passed -eq $total ]]; then
+        print_success "Installation verified: $passed/$total checks passed"
+    else
+        print_warning "Installation partially verified: $passed/$total checks passed"
+    fi
+}
+
+# Verify uninstall (inline, lightweight check)
+verify_uninstall() {
+    local cleaned=0
+    local total=0
+
+    # Check files removed
+    local paths=("$CONFIG_DIR" "$STATE_DIR")
+    for path in "${paths[@]}"; do
+        ((total++))
+        if [[ ! -e "$path" ]]; then
+            ((cleaned++))
+            [[ "$VERBOSE" == "true" ]] && print_success "Removed: $path"
+        fi
+    done
+
+    # Check service (if root)
+    if [[ $EUID -eq 0 ]]; then
+        ((total++))
+        if ! systemctl is-enabled vpn-monitor &>/dev/null; then
+            ((cleaned++))
+            [[ "$VERBOSE" == "true" ]] && print_success "Service disabled"
+        fi
+    fi
+
+    # Summary
+    echo ""
+    if [[ $cleaned -eq $total ]]; then
+        print_success "Uninstall verified: $cleaned/$total items removed"
+    else
+        print_warning "Uninstall partially verified: $cleaned/$total items removed"
+    fi
+}
+
+# Show installation summary
+show_summary() {
+    echo ""
+    print_info "=== Installation Summary ==="
+    echo ""
+    echo "Installation directory: $INSTALL_DIR"
+    echo "Configuration files:    $CONFIG_DIR/"
+    echo "Log files:              $LOG_DIR/"
+    echo "State files:            $STATE_DIR/"
+    echo "Executable scripts:     $BIN_DIR/"
+    echo ""
+    print_info "Next steps:"
+    echo ""
+    echo "1. Review configuration:"
+    echo "   $CONFIG_DIR/vpn-monitor.conf"
+    echo ""
+    echo "2. Update regions list with actual ExpressVPN regions:"
+    echo "   $CONFIG_DIR/regions.list"
+    echo ""
+    echo "3. Start the monitoring daemon:"
+    echo "   $BIN_DIR/vpn-monitord -f     # Run in foreground"
+    echo "   $BIN_DIR/vpn-monitord        # Run as daemon"
+    echo ""
+    echo "4. Check status:"
+    echo "   $BIN_DIR/vpn-monitor -s      # Show daemon status"
+    echo ""
+    echo "5. Check logs:"
+    echo "   tail -f $LOG_DIR/vpn-monitor-*.log"
+    echo ""
+}
+
+# Uninstall system
+uninstall_system() {
+    print_info "Uninstalling VPN Monitoring System..."
+
+    # Confirm uninstallation
+    read -p "Are you sure you want to uninstall? (y/N): " -n 1 -r
+    echo
+    if [[ ! $REPLY =~ ^[Yy]$ ]]; then
+        print_info "Uninstallation cancelled"
+        return 0
+    fi
+
+    # Stop daemon if running
+    if [[ -f "$STATE_DIR/vpn-monitor.pid" ]]; then
+        local pid=$(cat "$STATE_DIR/vpn-monitor.pid" 2>/dev/null)
+        if [[ -n "$pid" ]] && kill -0 "$pid" 2>/dev/null; then
+            print_info "Stopping daemon..."
+            kill "$pid" 2>/dev/null
+            print_success "Daemon stopped"
+        fi
+    fi
+
+    # Remove systemd service if installed as root
+    if [[ $EUID -eq 0 ]]; then
+        if [[ -f "/etc/systemd/system/vpn-monitor.service" ]]; then
+            print_info "Removing systemd service..."
+            systemctl stop vpn-monitor.service 2>/dev/null
+            systemctl disable vpn-monitor.service 2>/dev/null
+            rm -f "/etc/systemd/system/vpn-monitor.service"
+            systemctl daemon-reload
+            print_success "Systemd service removed"
+        fi
+
+        # Remove logrotate config
+        if [[ -f "/etc/logrotate.d/vpn-monitor" ]]; then
+            print_info "Removing logrotate configuration..."
+            rm -f "/etc/logrotate.d/vpn-monitor"
+            print_success "Logrotate configuration removed"
+        fi
+
+        # Remove sudoers config
+        if [[ -f "/etc/sudoers.d/vpn-monitor" ]]; then
+            print_info "Removing sudoers configuration..."
+            rm -f "/etc/sudoers.d/vpn-monitor"
+            print_success "Sudoers configuration removed"
+        fi
+    fi
+
+    # Remove installation
+    print_info "Removing installation..."
+    rm -rf "$CONFIG_DIR" "$STATE_DIR" "$LOG_DIR"
+    print_success "Configuration and state removed"
+
+    print_success "Uninstallation completed"
+    verify_uninstall
+    return 0
+}
+
+# Main installation function
+install_system() {
+    print_info "Starting VPN Monitoring System installation..."
+    echo ""
+
+    # Check prerequisites
+    if ! check_prerequisites; then
+        print_error "Prerequisites check failed"
+        return 1
+    fi
+
+    # Create directory structure
+    if ! create_directories; then
+        print_error "Failed to create directory structure"
+        return 1
+    fi
+
+    # Install configuration files
+    if ! install_config_files; then
+        print_error "Failed to install configuration files"
+        return 1
+    fi
+
+    # Set permissions
+    if ! set_permissions; then
+        print_error "Failed to set permissions"
+        return 1
+    fi
+
+    # Configure ExpressVPN
+    configure_expressvpn
+
+    # Install systemd service (if root)
+    if [[ $EUID -eq 0 ]]; then
+        install_systemd_service
+        install_logrotate_config
+    fi
+
+    # Show summary
+    show_summary
+
+    # Verify installation
+    verify_installation
+
+    print_success "Installation completed successfully"
+    return 0
+}
+
+# Main function
+main() {
+    # Parse arguments
+    parse_args "$@"
+
+    # Show banner
+    echo ""
+    print_color "$BLUE" "╔══════════════════════════════════════════════════════╗"
+    print_color "$BLUE" "║      VPN Monitoring System Installation             ║"
+    print_color "$BLUE" "║      Version: $VERSION                               ║"
+    print_color "$BLUE" "╚══════════════════════════════════════════════════════╝"
+    echo ""
+
+    # Perform requested action
+    if [[ "$DO_UNINSTALL" == "true" ]]; then
+        uninstall_system
+    elif [[ "$DO_INSTALL" == "true" ]]; then
+        install_system
+    fi
+
+    # Exit with appropriate code
+    if [[ $? -eq 0 ]]; then
+        echo ""
+        print_success "Operation completed successfully"
+        exit 0
+    else
+        echo ""
+        print_error "Operation failed"
+        exit 1
+    fi
+}
+
+# Run main function if script is executed directly
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    main "$@"
+fi

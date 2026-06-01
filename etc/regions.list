@@ -1,0 +1,264 @@
+# ExpressVPN Regions List
+# This file contains available VPN regions
+# One region per line, comments start with #
+# Use exact region names from: expressvpnctl get regions
+
+# Smart Location (auto-selects best server)
+smart
+
+# East Asia
+hong-kong-1
+hong-kong-2
+taiwan-3
+japan-osaka
+japan-shibuya
+japan-tokyo
+japan-yokohama
+south-korea-2
+macau
+mongolia
+
+# Southeast Asia
+philippines
+indonesia
+vietnam
+singapore-cbd
+singapore-jurong
+singapore-marina-bay
+thailand
+cambodia
+malaysia
+myanmar
+laos
+brunei
+
+# South Asia
+india-(via-singapore)
+india-(via-uk)
+sri-lanka
+nepal
+bangladesh
+pakistan
+
+# Oceania
+guam
+australia-perth
+australia-melbourne
+australia-brisbane
+australia-sydney-2
+australia-sydney
+australia-adelaide
+australia-woolloomooloo
+new-zealand
+
+# United States
+usa-los-angeles-1
+usa-los-angeles-2
+usa-los-angeles-3
+usa-los-angeles-5
+usa-san-francisco
+usa-seattle
+usa-phoenix
+usa-denver
+usa-salt-lake-city
+usa-albuquerque
+usa-chicago
+usa-houston
+usa-new-jersey-1
+usa-honolulu
+usa-new-jersey-3
+usa-las-vegas
+usa-wichita
+usa-oklahoma-city
+usa-little-rock
+usa-new-orleans
+usa-atlanta
+usa-jackson
+usa-miami-2
+usa-boston
+usa-baltimore
+usa-washington-dc
+usa-omaha
+usa-manchester
+usa-philadelphia
+usa-burlington
+usa-des-moines
+usa-dallas
+usa-providence
+usa-charleston-west-virginia
+usa-milwaukee
+usa-anchorage
+usa-indianapolis
+usa-portland-maine
+usa-st.-louis
+usa-charleston-south-carolina
+usa-nashville
+usa-new-york
+usa-new-jersey-2
+usa-detroit
+usa-columbus
+usa-birmingham
+usa-minneapolis
+usa-virginia-beach
+usa-miami
+usa-tampa-1
+usa-brooklyn
+usa-charlotte
+usa-fargo
+usa-portland-oregon
+usa-sioux-falls
+usa-bridgeport
+usa-wilmington
+usa-billings
+usa-lincoln-park
+usa-cheyenne
+usa-boise
+usa-louisville
+usa-santa-monica
+
+# Canada
+canada-vancouver
+canada-montreal
+canada-toronto
+canada-toronto-2
+
+# United Kingdom
+uk-midlands
+uk-london
+uk-docklands
+uk-east-london
+uk-tottenham
+uk-wembley
+
+# Germany
+germany-frankfurt-3
+germany-berlin
+germany-frankfurt-1
+germany-nuremberg
+
+# France
+france-strasbourg
+france-paris-2
+france-marseille
+france-paris-1
+france-alsace
+
+# Netherlands
+netherlands-amsterdam
+netherlands-the-hague
+netherlands-rotterdam
+
+# Switzerland
+switzerland-2
+switzerland
+
+# Italy
+italy-milan
+italy-cosenza
+italy-naples
+
+# Spain
+spain-barcelona-2
+spain-barcelona
+spain-madrid
+
+# Nordic Countries
+sweden-2
+sweden
+denmark
+finland
+norway
+iceland
+
+# Baltic States
+lithuania
+estonia
+latvia
+
+# Eastern Europe
+poland
+hungary
+ukraine
+romania
+czech-republic
+slovakia
+slovenia
+bulgaria
+serbia
+croatia
+north-macedonia
+montenegro
+bosnia-and-herzegovina
+albania
+moldova
+belarus
+
+# Central Europe
+austria
+liechtenstein
+
+# Western Europe
+belgium
+ireland
+luxembourg
+isle-of-man
+monaco
+andorra
+malta
+portugal
+greece
+cyprus
+
+# Middle East
+united-arab-emirates
+israel
+lebanon
+turkey
+
+# Central Asia
+kazakhstan
+uzbekistan
+armenia
+georgia
+
+# Africa
+morocco
+egypt
+algeria
+kenya
+ghana
+south-africa
+
+# Caribbean
+jersey
+cuba
+trinidad-and-tobago
+cayman-islands
+puerto-rico
+dominican-republic
+jamaica
+bahamas
+bermuda
+
+# Central America
+mexico
+honduras
+costa-rica
+panama
+guatemala
+
+# South America
+colombia
+brazil
+brazil-2
+chile
+ecuador
+peru
+uruguay
+argentina
+venezuela
+bolivia
+
+# Other
+gaming-europe
+greenland

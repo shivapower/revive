@@ -1,0 +1,5 @@
+usa-new-york-1
+germany-frankfurt-1
+japan-tokyo-1
+uk-london-1
+singapore-1

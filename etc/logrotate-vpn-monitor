@@ -1,0 +1,30 @@
+# Logrotate configuration for VPN Monitoring System
+# This file should be placed in /etc/logrotate.d/vpn-monitor
+
+/home/gong/revive/logs/*.log {
+    daily
+    missingok
+    rotate 30
+    compress
+    delaycompress
+    notifempty
+    create 0640 gong gong
+    sharedscripts
+    postrotate
+        # Signal daemon to reopen log files if needed
+        if [ -f /home/gong/revive/var/state/vpn-monitor.pid ]; then
+            kill -USR1 $(cat /home/gong/revive/var/state/vpn-monitor.pid) 2>/dev/null || true
+        fi
+    endscript
+}
+
+# Rotated logs (keep for 90 days, compress older ones)
+/home/gong/revive/logs/*.????-??-??.log {
+    monthly
+    missingok
+    rotate 90
+    compress
+    delaycompress
+    notifempty
+    create 0640 gong gong
+}

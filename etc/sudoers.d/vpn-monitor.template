@@ -1,0 +1,6 @@
+# VPN Monitor sudoers configuration
+# Install with: sudo visudo -f /etc/sudoers.d/vpn-monitor
+# This allows the vpn-monitor daemon (running as user gong)
+# to execute specific network commands without password
+
+gong ALL=(ALL) NOPASSWD: /sbin/ip, /sbin/ip link, /sbin/ip route

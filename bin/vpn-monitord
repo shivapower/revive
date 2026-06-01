@@ -1,0 +1,320 @@
+#!/bin/bash
+#
+# VPN Monitoring Daemon
+# Main daemon for 24/7 VPN connection monitoring and auto-reconnection
+#
+
+# Set strict mode for this script
+# Note: nounset (-u) is NOT enabled because it can cause issues with
+# empty arrays and unbound variables in bash functions
+set -o errexit
+set -o pipefail
+
+# Set project root before sourcing libraries
+# This ensures consistent path resolution regardless of working directory
+VPN_MONITOR_HOME="${VPN_MONITOR_HOME:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
+
+# Source libraries
+SCRIPT_DIR="$VPN_MONITOR_HOME"
+LIB_DIR="$SCRIPT_DIR/lib"
+
+# Check if libraries exist
+for lib in utils.sh config.sh logging.sh connection.sh regions.sh retry.sh network.sh monitoring.sh suspend.sh; do
+    if [[ ! -f "$LIB_DIR/$lib" ]]; then
+        echo "ERROR: Library not found: $LIB_DIR/$lib" >&2
+        exit 1
+    fi
+done
+
+source "$LIB_DIR/utils.sh"
+source "$LIB_DIR/config.sh"
+source "$LIB_DIR/logging.sh"
+source "$LIB_DIR/connection.sh"
+source "$LIB_DIR/regions.sh"
+source "$LIB_DIR/retry.sh"
+source "$LIB_DIR/network.sh"
+source "$LIB_DIR/monitoring.sh"
+source "$LIB_DIR/suspend.sh"
+
+# Global variables
+declare -g DAEMON_RUNNING=false
+declare -g FOREGROUND_MODE=false
+declare -g LOCK_FILE=""
+declare -g DAEMON_LOCK_FD=200
+
+# Acquire daemon lock (keeps FD open for daemon lifetime)
+acquire_daemon_lock() {
+    exec {DAEMON_LOCK_FD}>"$LOCK_FILE"
+
+    if ! flock -w "${LOCK_TIMEOUT:-30}" "$DAEMON_LOCK_FD"; then
+        log_error "Could not acquire lock on $LOCK_FILE within ${LOCK_TIMEOUT:-30}s"
+        return 1
+    fi
+
+    return 0
+}
+
+# Release daemon lock
+release_daemon_lock() {
+    flock -u "$DAEMON_LOCK_FD"
+    exec {DAEMON_LOCK_FD}>&-
+}
+
+# Print usage
+print_usage() {
+    cat << EOF
+VPN Monitoring Daemon
+
+Usage: $0 [options]
+
+Options:
+  -h, --help        Show this help message
+  -f, --foreground  Run in foreground (don't daemonize)
+  -v, --verbose     Enable verbose logging (DEBUG level)
+
+Examples:
+  $0                # Start daemon (use systemd or nohup for background)
+  $0 -f             # Run in foreground for debugging
+  $0 -f -v          # Run in foreground with verbose logging
+
+Note: For status, events, suspend/resume, use the vpn-monitor CLI tool.
+EOF
+}
+
+# Parse command line arguments
+parse_args() {
+    local foreground=false
+
+    while [[ $# -gt 0 ]]; do
+        case $1 in
+            -h|--help)
+                print_usage
+                exit 0
+                ;;
+            -f|--foreground)
+                foreground=true
+                shift
+                ;;
+            -v|--verbose)
+                set_config "LOG_LEVEL" "DEBUG"
+                set_config "DEBUG_MODE" "true"
+                shift
+                ;;
+            -*)
+                print_error "Unknown option: $1"
+                print_usage
+                exit 1
+                ;;
+            *)
+                print_error "Unexpected argument: $1"
+                print_usage
+                exit 1
+                ;;
+        esac
+    done
+
+    # Set global variables
+    FOREGROUND_MODE="$foreground"
+}
+
+# Initialize daemon
+initialize_daemon() {
+    log_info "Initializing VPN Monitoring Daemon..."
+
+    # Load configuration FIRST (needed for STATE_DIR)
+    if ! init_config; then
+        print_error "Failed to load configuration"
+        return 1
+    fi
+
+    # Set up lock file
+    LOCK_FILE="$STATE_DIR/vpn-monitor.lock"
+
+    # Create state directory if it doesn't exist
+    mkdir -p "$STATE_DIR"
+
+    # Initialize logging
+    if ! init_logging "$LOG_DIR" "$LOG_LEVEL" "vpn-monitor"; then
+        print_error "Failed to initialize logging"
+        exit 1
+    fi
+
+    # Initialize connection module
+    if ! init_connection "$EXPRESSVPN_CMD" "$BACKGROUND_MODE" "$CHECK_TIMEOUT" "$CONNECT_TIMEOUT"; then
+        log_error "Failed to initialize connection module"
+        return 1
+    fi
+
+    # Initialize region management
+    if ! init_regions "$REGIONS_FILE" "$PREFERRED_FILE" "$USE_PREFERRED_ONLY" \
+                      "$RANDOMIZE_REGIONS" "$BLACKLIST_DURATION" "$MAX_FAILURES_PER_REGION"; then
+        log_error "Failed to initialize region management"
+        return 1
+    fi
+
+    # Initialize retry system
+    if ! init_retry "$STATE_DIR" "$MAX_TOTAL_FAILURES" "$MAX_FAILURES_WAIT_TIME" \
+                    "$RETRY_DELAY_BASE" "$RETRY_DELAY_MAX"; then
+        log_error "Failed to initialize retry system"
+        return 1
+    fi
+
+    # Initialize network module
+    if ! init_network; then
+        log_error "Failed to initialize network module"
+        return 1
+    fi
+
+    # Initialize monitoring
+    if ! init_monitoring; then
+        log_error "Failed to initialize monitoring"
+        return 1
+    fi
+
+    log_info "VPN Monitoring Daemon initialized successfully"
+    return 0
+}
+
+# Daemonize process (runs forever, no subshell)
+daemonize() {
+    # Check if daemon is already running
+    if is_daemon_running; then
+        # When running under systemd, fail to indicate conflict
+        if [[ -n "$NOTIFY_SOCKET" ]]; then
+            print_error "Daemon is already running. Stop it first or disable the service."
+            return 1
+        else
+            # When running manually, be idempotent
+            print_info "Daemon is already running"
+            return 0
+        fi
+    fi
+
+    # Acquire lock in THIS process (no subshell)
+    if ! acquire_daemon_lock; then
+        print_error "Failed to acquire lock. Another instance may be running."
+        return 1
+    fi
+
+    if [[ "$FOREGROUND_MODE" == "true" ]]; then
+        log_info "Running in foreground mode"
+    else
+        log_info "Starting daemon..."
+    fi
+
+    # Run daemon in THIS process - runs forever
+    run_daemon
+
+    # Cleanup when daemon finally exits
+    release_daemon_lock
+    return 0
+}
+
+# Main daemon loop
+run_daemon() {
+    log_info "VPN Monitoring Daemon starting main loop..."
+    log_event "DAEMON-START" "Daemon started"
+
+    # Write PID file for external monitoring (systemd, status checks, tests)
+    create_pid_file "$STATE_DIR/vpn-monitor.pid"
+
+    # Set up signal handlers
+    trap 'handle_signal TERM' TERM
+    trap 'handle_signal INT' INT
+
+    DAEMON_RUNNING=true
+
+    # Main loop
+    while [[ "$DAEMON_RUNNING" == "true" ]]; do
+        # Sync suspension flag with state machine
+        if is_suspended; then
+            # Suspended: ensure monitoring is stopped
+            if is_monitor_running; then
+                stop_monitoring
+            fi
+        else
+            # Not suspended: ensure monitoring is running
+            if ! is_monitor_running; then
+                start_monitoring
+            fi
+        fi
+
+        # Simple heartbeat - state machine handles everything else
+        if [[ "$DEBUG_MODE" == "true" ]]; then
+            local current_hour=$(date +%H)
+            local last_hour=$(get_config "LAST_HEARTBEAT_HOUR" "")
+            if [[ "$current_hour" != "$last_hour" ]]; then
+                log_info "Daemon heartbeat - PID: $$"
+                set_config "LAST_HEARTBEAT_HOUR" "$current_hour"
+            fi
+        fi
+
+        # Sleep - event monitor handles all state changes.
+        # Use background+wait so traps fire promptly on signal delivery.
+        # A foreground sleep(1) would block trap execution until sleep exits,
+        # which can be up to MONITOR_INTERVAL seconds after SIGTERM arrives.
+        sleep "${MONITOR_INTERVAL:-30}" &
+        wait $!
+    done
+
+    log_info "VPN Monitoring Daemon shutting down..."
+    cleanup_daemon
+}
+
+# Handle signals
+handle_signal() {
+    local signal="$1"
+
+    case "$signal" in
+        TERM|INT)
+            log_info "Received $signal signal, shutting down gracefully..."
+            log_event "SIGNAL" "Received $signal signal"
+            DAEMON_RUNNING=false
+            ;;
+    esac
+}
+
+# Cleanup daemon
+cleanup_daemon() {
+    log_info "Cleaning up daemon..."
+    log_event "DAEMON-STOP" "Daemon stopped (PID: $$)"
+
+    # Stop monitoring
+    stop_monitoring
+
+    # Remove PID file
+    remove_pid_file "$STATE_DIR/vpn-monitor.pid"
+
+    # Release lock
+    release_daemon_lock
+
+    # Cleanup logging
+    cleanup_logging
+
+    log_info "Daemon cleanup completed"
+}
+# Main function
+main() {
+    # Parse arguments
+    parse_args "$@"
+
+    # Initialize
+    if ! initialize_daemon; then
+        print_error "Initialization failed"
+        exit 1
+    fi
+
+    # Daemonize (runs in this process, never exits until shutdown)
+    if ! daemonize; then
+        print_error "Failed to start daemon"
+        exit 1
+    fi
+
+    # Code never reaches here - daemonize runs forever
+    exit 0
+}
+
+# Run main function if script is executed directly
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    main "$@"
+fi

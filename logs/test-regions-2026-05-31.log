@@ -1,0 +1,40 @@
+[2026-05-31 20:15:02] [INFO] === Logging initialized ===
+[2026-05-31 20:15:02] [INFO] Log file: /home/gong/revive/logs/test-regions-2026-05-31.log
+[2026-05-31 20:15:02] [INFO] Log level: INFO
+[2026-05-31 20:15:02] [INFO] Date: 2026-05-31 20:15:02
+[2026-05-31 20:15:02] [INFO] Script: test-regions
+[2026-05-31 20:15:02] [INFO] PID: 2033739
+[2026-05-31 20:15:02] [INFO] User: gong
+[2026-05-31 20:15:02] [INFO] Host: gong-MacBookPro
+[2026-05-31 20:15:02] [INFO] 
+[2026-05-31 20:15:03] [INFO] Loaded 208 regions from /home/gong/revive/etc/regions.list
+[2026-05-31 20:15:03] [INFO] Loaded 0 preferred regions
+[2026-05-31 20:15:03] [INFO] Region management initialized
+[2026-05-31 20:15:03] [INFO] Regions file: /home/gong/revive/etc/regions.list
+[2026-05-31 20:15:03] [INFO] Preferred file: /home/gong/revive/etc/preferred.list
+[2026-05-31 20:15:03] [INFO] Use preferred only: false
+[2026-05-31 20:15:03] [INFO] Randomize regions: true
+[2026-05-31 20:15:03] [INFO] Blacklist duration: 3600s
+[2026-05-31 20:15:03] [INFO] Max failures per region: 3
+[2026-05-31 20:15:03] [INFO] Total regions loaded: 208
+[2026-05-31 20:15:03] [INFO] Preferred regions loaded: 0
+[2026-05-31 20:19:57] [INFO] === Logging initialized ===
+[2026-05-31 20:19:57] [INFO] Log file: /home/gong/revive/logs/test-regions-2026-05-31.log
+[2026-05-31 20:19:57] [INFO] Log level: INFO
+[2026-05-31 20:19:57] [INFO] Date: 2026-05-31 20:19:57
+[2026-05-31 20:19:57] [INFO] Script: test-regions
+[2026-05-31 20:19:57] [INFO] PID: 2061794
+[2026-05-31 20:19:57] [INFO] User: gong
+[2026-05-31 20:19:57] [INFO] Host: gong-MacBookPro
+[2026-05-31 20:19:57] [INFO] 
+[2026-05-31 20:19:58] [INFO] Loaded 208 regions from /home/gong/revive/etc/regions.list
+[2026-05-31 20:19:58] [INFO] Loaded 0 preferred regions
+[2026-05-31 20:19:58] [INFO] Region management initialized
+[2026-05-31 20:19:58] [INFO] Regions file: /home/gong/revive/etc/regions.list
+[2026-05-31 20:19:58] [INFO] Preferred file: /home/gong/revive/etc/preferred.list
+[2026-05-31 20:19:58] [INFO] Use preferred only: false
+[2026-05-31 20:19:58] [INFO] Randomize regions: true
+[2026-05-31 20:19:58] [INFO] Blacklist duration: 3600s
+[2026-05-31 20:19:58] [INFO] Max failures per region: 3
+[2026-05-31 20:19:58] [INFO] Total regions loaded: 208
+[2026-05-31 20:19:58] [INFO] Preferred regions loaded: 0

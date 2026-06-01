@@ -1,0 +1,105 @@
+[2026-05-05 11:22:03] [INFO] === Logging initialized ===
+[2026-05-05 11:22:03] [INFO] Log file: test-auto-reconnect/INFO-2026-05-05.log
+[2026-05-05 11:22:03] [INFO] Log level: /tmp/vpn-monitor-mock-test-146875/logs
+[2026-05-05 11:22:03] [INFO] Date: 2026-05-05 11:22:03
+[2026-05-05 11:22:03] [INFO] Script: INFO
+[2026-05-05 11:22:03] [INFO] PID: 146875
+[2026-05-05 11:22:03] [INFO] User: gong
+[2026-05-05 11:22:03] [INFO] Host: gong-Alienware-m15
+[2026-05-05 11:22:03] [INFO] 
+[2026-05-05 11:22:03] [INFO] Retry system initialized
+[2026-05-05 11:22:03] [INFO] Max total failures: 3
+[2026-05-05 11:22:03] [INFO] Max failures wait time: 1s
+[2026-05-05 11:22:03] [INFO] Retry delay base: 1s
+[2026-05-05 11:22:03] [INFO] Retry delay max: 3s
+[2026-05-05 11:22:03] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-05 11:23:33] [INFO] === Logging initialized ===
+[2026-05-05 11:23:33] [INFO] Log file: test-auto-reconnect/INFO-2026-05-05.log
+[2026-05-05 11:23:33] [INFO] Log level: /tmp/vpn-monitor-mock-test-163981/logs
+[2026-05-05 11:23:33] [INFO] Date: 2026-05-05 11:23:33
+[2026-05-05 11:23:33] [INFO] Script: INFO
+[2026-05-05 11:23:33] [INFO] PID: 163981
+[2026-05-05 11:23:33] [INFO] User: gong
+[2026-05-05 11:23:33] [INFO] Host: gong-Alienware-m15
+[2026-05-05 11:23:33] [INFO] 
+[2026-05-05 11:23:33] [INFO] Retry system initialized
+[2026-05-05 11:23:33] [INFO] Max total failures: 3
+[2026-05-05 11:23:33] [INFO] Max failures wait time: 1s
+[2026-05-05 11:23:33] [INFO] Retry delay base: 1s
+[2026-05-05 11:23:33] [INFO] Retry delay max: 3s
+[2026-05-05 11:23:33] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-05 11:30:13] [INFO] === Logging initialized ===
+[2026-05-05 11:30:13] [INFO] Log file: test-auto-reconnect/INFO-2026-05-05.log
+[2026-05-05 11:30:13] [INFO] Log level: /tmp/vpn-monitor-mock-test-180705/logs
+[2026-05-05 11:30:13] [INFO] Date: 2026-05-05 11:30:13
+[2026-05-05 11:30:13] [INFO] Script: INFO
+[2026-05-05 11:30:13] [INFO] PID: 180705
+[2026-05-05 11:30:13] [INFO] User: gong
+[2026-05-05 11:30:13] [INFO] Host: gong-Alienware-m15
+[2026-05-05 11:30:13] [INFO] 
+[2026-05-05 11:30:13] [INFO] Retry system initialized
+[2026-05-05 11:30:13] [INFO] Max total failures: 3
+[2026-05-05 11:30:13] [INFO] Max failures wait time: 1s
+[2026-05-05 11:30:13] [INFO] Retry delay base: 1s
+[2026-05-05 11:30:13] [INFO] Retry delay max: 3s
+[2026-05-05 11:30:13] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-05 11:31:23] [INFO] === Logging initialized ===
+[2026-05-05 11:31:23] [INFO] Log file: test-auto-reconnect/INFO-2026-05-05.log
+[2026-05-05 11:31:23] [INFO] Log level: /tmp/vpn-monitor-mock-test-182942/logs
+[2026-05-05 11:31:23] [INFO] Date: 2026-05-05 11:31:23
+[2026-05-05 11:31:23] [INFO] Script: INFO
+[2026-05-05 11:31:23] [INFO] PID: 182942
+[2026-05-05 11:31:23] [INFO] User: gong
+[2026-05-05 11:31:23] [INFO] Host: gong-Alienware-m15
+[2026-05-05 11:31:23] [INFO] 
+[2026-05-05 11:31:23] [INFO] Retry system initialized
+[2026-05-05 11:31:23] [INFO] Max total failures: 3
+[2026-05-05 11:31:23] [INFO] Max failures wait time: 1s
+[2026-05-05 11:31:23] [INFO] Retry delay base: 1s
+[2026-05-05 11:31:23] [INFO] Retry delay max: 3s
+[2026-05-05 11:31:23] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-05 11:33:47] [INFO] === Logging initialized ===
+[2026-05-05 11:33:47] [INFO] Log file: test-auto-reconnect/INFO-2026-05-05.log
+[2026-05-05 11:33:47] [INFO] Log level: /tmp/vpn-monitor-mock-test-184268/logs
+[2026-05-05 11:33:47] [INFO] Date: 2026-05-05 11:33:47
+[2026-05-05 11:33:47] [INFO] Script: INFO
+[2026-05-05 11:33:47] [INFO] PID: 184268
+[2026-05-05 11:33:47] [INFO] User: gong
+[2026-05-05 11:33:47] [INFO] Host: gong-Alienware-m15
+[2026-05-05 11:33:47] [INFO] 
+[2026-05-05 11:33:47] [INFO] Retry system initialized
+[2026-05-05 11:33:47] [INFO] Max total failures: 3
+[2026-05-05 11:33:47] [INFO] Max failures wait time: 1s
+[2026-05-05 11:33:47] [INFO] Retry delay base: 1s
+[2026-05-05 11:33:47] [INFO] Retry delay max: 3s
+[2026-05-05 11:33:47] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-05 11:51:28] [INFO] === Logging initialized ===
+[2026-05-05 11:51:28] [INFO] Log file: test-auto-reconnect/INFO-2026-05-05.log
+[2026-05-05 11:51:28] [INFO] Log level: /tmp/vpn-monitor-mock-test-231842/logs
+[2026-05-05 11:51:28] [INFO] Date: 2026-05-05 11:51:28
+[2026-05-05 11:51:28] [INFO] Script: INFO
+[2026-05-05 11:51:28] [INFO] PID: 231842
+[2026-05-05 11:51:28] [INFO] User: gong
+[2026-05-05 11:51:28] [INFO] Host: gong-Alienware-m15
+[2026-05-05 11:51:28] [INFO] 
+[2026-05-05 11:51:28] [INFO] Retry system initialized
+[2026-05-05 11:51:28] [INFO] Max total failures: 3
+[2026-05-05 11:51:28] [INFO] Max failures wait time: 1s
+[2026-05-05 11:51:28] [INFO] Retry delay base: 1s
+[2026-05-05 11:51:28] [INFO] Retry delay max: 3s
+[2026-05-05 11:51:28] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-05 18:53:40] [INFO] === Logging initialized ===
+[2026-05-05 18:53:40] [INFO] Log file: test-auto-reconnect/INFO-2026-05-05.log
+[2026-05-05 18:53:40] [INFO] Log level: /tmp/vpn-monitor-mock-test-71726/logs
+[2026-05-05 18:53:40] [INFO] Date: 2026-05-05 18:53:40
+[2026-05-05 18:53:40] [INFO] Script: INFO
+[2026-05-05 18:53:40] [INFO] PID: 71726
+[2026-05-05 18:53:40] [INFO] User: gong
+[2026-05-05 18:53:40] [INFO] Host: gong-MacBookPro
+[2026-05-05 18:53:40] [INFO] 
+[2026-05-05 18:53:40] [INFO] Retry system initialized
+[2026-05-05 18:53:40] [INFO] Max total failures: 3
+[2026-05-05 18:53:40] [INFO] Max failures wait time: 1s
+[2026-05-05 18:53:40] [INFO] Retry delay base: 1s
+[2026-05-05 18:53:40] [INFO] Retry delay max: 3s
+[2026-05-05 18:53:40] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)

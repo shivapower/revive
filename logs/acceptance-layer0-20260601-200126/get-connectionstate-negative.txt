@@ -1,0 +1,2 @@
+Error: connect ECONNREFUSED 127.0.0.1:19715
+Hint: Ensure the daemon is running and simulator-daemon.json ipc.port matches simulator-client.json (or set EXPRESSVPNCTL_PORT for both).

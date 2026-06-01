@@ -1,0 +1,2453 @@
+[2026-05-15 05:42:17] [INFO] === Logging initialized ===
+[2026-05-15 05:42:17] [INFO] Log file: /home/gong/revive/logs/vpn-monitor-2026-05-15.log
+[2026-05-15 05:42:17] [INFO] Log level: INFO
+[2026-05-15 05:42:17] [INFO] Date: 2026-05-15 05:42:17
+[2026-05-15 05:42:17] [INFO] Script: vpn-monitor
+[2026-05-15 05:42:17] [INFO] PID: 1314
+[2026-05-15 05:42:17] [INFO] User: gong
+[2026-05-15 05:42:17] [INFO] Host: gong-MacBookPro
+[2026-05-15 05:42:17] [INFO] 
+[2026-05-15 05:42:17] [INFO] Enabling ExpressVPN background mode...
+[2026-05-15 05:42:22] [WARN] Failed to enable background mode: Timed out after 5 sec
+[2026-05-15 05:42:22] [INFO] ExpressVPN connection module initialized
+[2026-05-15 05:42:22] [INFO] Command: expressvpnctl
+[2026-05-15 05:42:22] [INFO] Background mode: true
+[2026-05-15 05:42:22] [INFO] Check timeout: 10s
+[2026-05-15 05:42:22] [INFO] Connection timeout: 30s
+[2026-05-15 05:42:23] [INFO] Loaded 208 regions from /home/gong/revive/etc/regions.list
+[2026-05-15 05:42:23] [INFO] Loaded 0 preferred regions
+[2026-05-15 05:42:23] [INFO] Region management initialized
+[2026-05-15 05:42:23] [INFO] Regions file: /home/gong/revive/etc/regions.list
+[2026-05-15 05:42:23] [INFO] Preferred file: /home/gong/revive/etc/preferred.list
+[2026-05-15 05:42:23] [INFO] Use preferred only: false
+[2026-05-15 05:42:23] [INFO] Randomize regions: true
+[2026-05-15 05:42:23] [INFO] Blacklist duration: 3600s
+[2026-05-15 05:42:23] [INFO] Max failures per region: 3
+[2026-05-15 05:42:23] [INFO] Total regions loaded: 208
+[2026-05-15 05:42:23] [INFO] Preferred regions loaded: 0
+[2026-05-15 05:42:23] [INFO] Retry system initialized
+[2026-05-15 05:42:23] [INFO] Max total failures: 15
+[2026-05-15 05:42:23] [INFO] Max failures wait time: 360s
+[2026-05-15 05:42:23] [INFO] Retry delay base: 5s
+[2026-05-15 05:42:23] [INFO] Retry delay max: 300s
+[2026-05-15 05:42:23] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-15 05:42:23] [INFO] Initializing network module...
+[2026-05-15 05:42:23] [WARN] Sudo access not available, network operations may fail
+[2026-05-15 05:42:23] [WARN] Run: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 05:42:24] [INFO] Detected active network adapter: wlp3s0
+[2026-05-15 05:42:24] [INFO] Network module initialized
+[2026-05-15 05:42:24] [INFO] Reset enabled: true
+[2026-05-15 05:42:24] [INFO] Timeout: 30s
+[2026-05-15 05:42:24] [INFO] Initializing VPN monitoring system...
+[2026-05-15 05:42:24] [INFO] Enabling ExpressVPN background mode...
+[2026-05-15 05:42:24] [INFO] Monitoring initialized
+[2026-05-15 05:42:24] [INFO] VPN Monitoring Daemon initialized successfully
+[2026-05-15 05:42:24] [INFO] Running in foreground mode
+[2026-05-15 05:42:24] [INFO] VPN Monitoring Daemon starting main loop...
+[2026-05-15 05:42:24] [INFO] [EVENT-DAEMON-START] Daemon started
+[2026-05-15 05:42:24] [INFO] Starting VPN monitoring...
+[2026-05-15 05:42:24] [INFO] Monitor state transition: stopped -> running
+[2026-05-15 05:42:24] [INFO] VPN monitoring started (PID: 4938)
+[2026-05-15 05:42:24] [INFO] Starting unified monitor loop...
+[2026-05-15 05:42:24] [INFO] VPN state changed: Unknown -> Disconnected
+[2026-05-15 05:42:24] [INFO] State change: Unknown -> Disconnected at 2026-05-15T05:42:24+08:00
+[2026-05-15 05:42:25] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"venezuela","protocol":"N/A","network_lock":"disabled","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-15 05:42:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-boise at 2026-05-15 05:42:25
+[2026-05-15 05:42:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-boise at 2026-05-15 05:42:25
+[2026-05-15 05:42:25] [INFO] Connecting to region: usa-boise
+[2026-05-15 05:42:25] [INFO] Connection command executed successfully
+[2026-05-15 05:42:33] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:42:35] [INFO] Connected successfully to region: usa-boise (took 10s)
+[2026-05-15 05:42:35] [INFO] Successfully connected to usa-boise
+[2026-05-15 05:42:35] [INFO] Retry state reset
+[2026-05-15 05:43:54] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:43:54] [INFO] VPN state changed: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected
+[2026-05-15 05:43:54] [INFO] State change: Connected -> [0;31m[ERROR] Failed to get connection state: Timed out after 5.001 sec[0m
+Disconnected at 2026-05-15T05:43:54+08:00
+[2026-05-15 05:43:59] [INFO] [EVENT-VPN-STATE] {"state":"Unknown","region":"N/A","protocol":"N/A","network_lock":"N/A","split_tunnel":"N/A","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-15 05:45:34] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:45:39] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:45:39] [INFO] [VPN-MONITOR-INIT] Initiating connection to sweden at 2026-05-15 05:45:39
+[2026-05-15 05:45:39] [INFO] [VPN-MONITOR-INIT] Initiating connection to sweden at 2026-05-15 05:45:39
+[2026-05-15 05:45:39] [INFO] Connecting to region: sweden
+[2026-05-15 05:45:44] [ERROR] Connection to sweden failed with exit code: 2
+[2026-05-15 05:45:44] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:45:44] [ERROR] Failed to connect to sweden
+[2026-05-15 05:45:44] [ERROR] Failure recorded for sweden: connection failed
+[2026-05-15 05:45:44] [ERROR] Total failures: 1/15
+[2026-05-15 05:45:44] [ERROR] Region attempts: 1
+[2026-05-15 05:45:44] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:45:55] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:45:55] [INFO] [VPN-MONITOR-INIT] Initiating connection to spain-madrid at 2026-05-15 05:45:55
+[2026-05-15 05:45:55] [INFO] [VPN-MONITOR-INIT] Initiating connection to spain-madrid at 2026-05-15 05:45:55
+[2026-05-15 05:45:55] [INFO] Connecting to region: spain-madrid
+[2026-05-15 05:46:00] [ERROR] Connection to spain-madrid failed with exit code: 2
+[2026-05-15 05:46:00] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:46:00] [ERROR] Failed to connect to spain-madrid
+[2026-05-15 05:46:00] [ERROR] Failure recorded for spain-madrid: connection failed
+[2026-05-15 05:46:00] [ERROR] Total failures: 2/15
+[2026-05-15 05:46:00] [ERROR] Region attempts: 1
+[2026-05-15 05:46:00] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:46:10] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:46:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-st.-louis at 2026-05-15 05:46:10
+[2026-05-15 05:46:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-st.-louis at 2026-05-15 05:46:10
+[2026-05-15 05:46:10] [INFO] Connecting to region: usa-st.-louis
+[2026-05-15 05:46:15] [ERROR] Connection to usa-st.-louis failed with exit code: 2
+[2026-05-15 05:46:15] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:46:15] [ERROR] Failed to connect to usa-st.-louis
+[2026-05-15 05:46:15] [ERROR] Failure recorded for usa-st.-louis: connection failed
+[2026-05-15 05:46:15] [ERROR] Total failures: 3/15
+[2026-05-15 05:46:15] [ERROR] Region attempts: 1
+[2026-05-15 05:46:15] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:46:25] [ERROR] Failed to get connection state: Timed out after 5.013 sec
+[2026-05-15 05:46:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-albuquerque at 2026-05-15 05:46:25
+[2026-05-15 05:46:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-albuquerque at 2026-05-15 05:46:25
+[2026-05-15 05:46:25] [INFO] Connecting to region: usa-albuquerque
+[2026-05-15 05:46:31] [ERROR] Connection to usa-albuquerque failed with exit code: 2
+[2026-05-15 05:46:31] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:46:31] [ERROR] Failed to connect to usa-albuquerque
+[2026-05-15 05:46:31] [ERROR] Failure recorded for usa-albuquerque: connection failed
+[2026-05-15 05:46:31] [ERROR] Total failures: 4/15
+[2026-05-15 05:46:31] [ERROR] Region attempts: 1
+[2026-05-15 05:46:31] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:46:41] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:46:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-15 05:46:41
+[2026-05-15 05:46:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-15 05:46:41
+[2026-05-15 05:46:41] [INFO] Connecting to region: new-zealand
+[2026-05-15 05:46:46] [ERROR] Connection to new-zealand failed with exit code: 2
+[2026-05-15 05:46:46] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:46:46] [ERROR] Failed to connect to new-zealand
+[2026-05-15 05:46:46] [ERROR] Failure recorded for new-zealand: connection failed
+[2026-05-15 05:46:46] [ERROR] Total failures: 5/15
+[2026-05-15 05:46:46] [ERROR] Region attempts: 1
+[2026-05-15 05:46:46] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:46:57] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:46:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to austria at 2026-05-15 05:46:57
+[2026-05-15 05:46:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to austria at 2026-05-15 05:46:57
+[2026-05-15 05:46:57] [INFO] Connecting to region: austria
+[2026-05-15 05:47:02] [ERROR] Connection to austria failed with exit code: 2
+[2026-05-15 05:47:02] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:47:02] [ERROR] Failed to connect to austria
+[2026-05-15 05:47:02] [ERROR] Failure recorded for austria: connection failed
+[2026-05-15 05:47:02] [ERROR] Total failures: 6/15
+[2026-05-15 05:47:02] [ERROR] Region attempts: 1
+[2026-05-15 05:47:02] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:47:12] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:47:12] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-brisbane at 2026-05-15 05:47:12
+[2026-05-15 05:47:12] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-brisbane at 2026-05-15 05:47:12
+[2026-05-15 05:47:12] [INFO] Connecting to region: australia-brisbane
+[2026-05-15 05:47:17] [ERROR] Connection to australia-brisbane failed with exit code: 2
+[2026-05-15 05:47:17] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:47:17] [ERROR] Failed to connect to australia-brisbane
+[2026-05-15 05:47:17] [ERROR] Failure recorded for australia-brisbane: connection failed
+[2026-05-15 05:47:17] [ERROR] Total failures: 7/15
+[2026-05-15 05:47:17] [ERROR] Region attempts: 1
+[2026-05-15 05:47:17] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:47:27] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:47:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-woolloomooloo at 2026-05-15 05:47:27
+[2026-05-15 05:47:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-woolloomooloo at 2026-05-15 05:47:27
+[2026-05-15 05:47:27] [INFO] Connecting to region: australia-woolloomooloo
+[2026-05-15 05:47:32] [ERROR] Connection to australia-woolloomooloo failed with exit code: 2
+[2026-05-15 05:47:32] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:47:32] [ERROR] Failed to connect to australia-woolloomooloo
+[2026-05-15 05:47:32] [ERROR] Failure recorded for australia-woolloomooloo: connection failed
+[2026-05-15 05:47:32] [ERROR] Total failures: 8/15
+[2026-05-15 05:47:32] [ERROR] Region attempts: 1
+[2026-05-15 05:47:32] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:47:42] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:47:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to spain-barcelona at 2026-05-15 05:47:42
+[2026-05-15 05:47:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to spain-barcelona at 2026-05-15 05:47:42
+[2026-05-15 05:47:42] [INFO] Connecting to region: spain-barcelona
+[2026-05-15 05:47:47] [ERROR] Connection to spain-barcelona failed with exit code: 2
+[2026-05-15 05:47:47] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:47:47] [ERROR] Failed to connect to spain-barcelona
+[2026-05-15 05:47:47] [ERROR] Failure recorded for spain-barcelona: connection failed
+[2026-05-15 05:47:47] [ERROR] Total failures: 9/15
+[2026-05-15 05:47:47] [ERROR] Region attempts: 1
+[2026-05-15 05:47:47] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:47:58] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:47:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-york at 2026-05-15 05:47:58
+[2026-05-15 05:47:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-york at 2026-05-15 05:47:58
+[2026-05-15 05:47:58] [INFO] Connecting to region: usa-new-york
+[2026-05-15 05:48:03] [ERROR] Connection to usa-new-york failed with exit code: 2
+[2026-05-15 05:48:03] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:48:03] [ERROR] Failed to connect to usa-new-york
+[2026-05-15 05:48:03] [ERROR] Failure recorded for usa-new-york: connection failed
+[2026-05-15 05:48:03] [ERROR] Total failures: 10/15
+[2026-05-15 05:48:03] [ERROR] Region attempts: 1
+[2026-05-15 05:48:03] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:48:14] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:48:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to macau at 2026-05-15 05:48:14
+[2026-05-15 05:48:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to macau at 2026-05-15 05:48:14
+[2026-05-15 05:48:14] [INFO] Connecting to region: macau
+[2026-05-15 05:48:19] [ERROR] Connection to macau failed with exit code: 2
+[2026-05-15 05:48:19] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:48:19] [ERROR] Failed to connect to macau
+[2026-05-15 05:48:19] [ERROR] Failure recorded for macau: connection failed
+[2026-05-15 05:48:19] [ERROR] Total failures: 11/15
+[2026-05-15 05:48:19] [ERROR] Region attempts: 1
+[2026-05-15 05:48:19] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:48:29] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:48:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland at 2026-05-15 05:48:29
+[2026-05-15 05:48:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland at 2026-05-15 05:48:29
+[2026-05-15 05:48:29] [INFO] Connecting to region: switzerland
+[2026-05-15 05:48:34] [ERROR] Connection to switzerland failed with exit code: 2
+[2026-05-15 05:48:34] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:48:34] [ERROR] Failed to connect to switzerland
+[2026-05-15 05:48:34] [ERROR] Failure recorded for switzerland: connection failed
+[2026-05-15 05:48:34] [ERROR] Total failures: 12/15
+[2026-05-15 05:48:34] [ERROR] Region attempts: 1
+[2026-05-15 05:48:34] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:48:44] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:48:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to north-macedonia at 2026-05-15 05:48:44
+[2026-05-15 05:48:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to north-macedonia at 2026-05-15 05:48:44
+[2026-05-15 05:48:44] [INFO] Connecting to region: north-macedonia
+[2026-05-15 05:48:49] [ERROR] Connection to north-macedonia failed with exit code: 2
+[2026-05-15 05:48:49] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:48:49] [ERROR] Failed to connect to north-macedonia
+[2026-05-15 05:48:49] [ERROR] Failure recorded for north-macedonia: connection failed
+[2026-05-15 05:48:49] [ERROR] Total failures: 13/15
+[2026-05-15 05:48:49] [ERROR] Region attempts: 1
+[2026-05-15 05:48:49] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:49:00] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:49:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-paris-1 at 2026-05-15 05:49:00
+[2026-05-15 05:49:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-paris-1 at 2026-05-15 05:49:00
+[2026-05-15 05:49:00] [INFO] Connecting to region: france-paris-1
+[2026-05-15 05:49:05] [ERROR] Connection to france-paris-1 failed with exit code: 2
+[2026-05-15 05:49:05] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:49:05] [ERROR] Failed to connect to france-paris-1
+[2026-05-15 05:49:05] [ERROR] Failure recorded for france-paris-1: connection failed
+[2026-05-15 05:49:05] [ERROR] Total failures: 14/15
+[2026-05-15 05:49:05] [ERROR] Region attempts: 1
+[2026-05-15 05:49:05] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:49:16] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:49:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to israel at 2026-05-15 05:49:16
+[2026-05-15 05:49:17] [INFO] [VPN-MONITOR-INIT] Initiating connection to israel at 2026-05-15 05:49:16
+[2026-05-15 05:49:17] [INFO] Connecting to region: israel
+[2026-05-15 05:49:22] [ERROR] Connection to israel failed with exit code: 2
+[2026-05-15 05:49:22] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:49:22] [ERROR] Failed to connect to israel
+[2026-05-15 05:49:22] [ERROR] Failure recorded for israel: connection failed
+[2026-05-15 05:49:22] [ERROR] Total failures: 15/15
+[2026-05-15 05:49:22] [ERROR] Region attempts: 1
+[2026-05-15 05:49:22] [WARN] Wait condition met: 15 total failures
+[2026-05-15 05:49:22] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 05:49:22] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:49:32] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:49:32] [WARN] Wait condition met: 15 total failures
+[2026-05-15 05:49:32] [INFO] Starting max failures recovery...
+[2026-05-15 05:49:32] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 05:49:32] [INFO] Resetting network adapters...
+[2026-05-15 05:49:32] [INFO] Starting network adapter reset...
+[2026-05-15 05:49:32] [ERROR] Root privileges required for network reset
+[2026-05-15 05:49:32] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 05:49:32] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 05:49:32] [INFO] Max failures recovery completed
+[2026-05-15 05:49:32] [INFO] Failures reset after wait at 2026-05-15 05:49:32
+[2026-05-15 05:49:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to honduras at 2026-05-15 05:49:32
+[2026-05-15 05:49:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to honduras at 2026-05-15 05:49:32
+[2026-05-15 05:49:32] [INFO] Connecting to region: honduras
+[2026-05-15 05:49:37] [ERROR] Connection to honduras failed with exit code: 2
+[2026-05-15 05:49:37] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:49:37] [ERROR] Failed to connect to honduras
+[2026-05-15 05:49:37] [ERROR] Failure recorded for honduras: connection failed
+[2026-05-15 05:49:37] [ERROR] Total failures: 1/15
+[2026-05-15 05:49:37] [ERROR] Region attempts: 1
+[2026-05-15 05:49:37] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:49:47] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:49:47] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-lincoln-park at 2026-05-15 05:49:47
+[2026-05-15 05:49:47] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-lincoln-park at 2026-05-15 05:49:47
+[2026-05-15 05:49:47] [INFO] Connecting to region: usa-lincoln-park
+[2026-05-15 05:49:52] [ERROR] Connection to usa-lincoln-park failed with exit code: 2
+[2026-05-15 05:49:52] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:49:52] [ERROR] Failed to connect to usa-lincoln-park
+[2026-05-15 05:49:52] [ERROR] Failure recorded for usa-lincoln-park: connection failed
+[2026-05-15 05:49:52] [ERROR] Total failures: 2/15
+[2026-05-15 05:49:52] [ERROR] Region attempts: 1
+[2026-05-15 05:49:52] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:50:03] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:50:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to singapore-jurong at 2026-05-15 05:50:03
+[2026-05-15 05:50:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to singapore-jurong at 2026-05-15 05:50:03
+[2026-05-15 05:50:03] [INFO] Connecting to region: singapore-jurong
+[2026-05-15 05:50:08] [ERROR] Connection to singapore-jurong failed with exit code: 2
+[2026-05-15 05:50:08] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:50:08] [ERROR] Failed to connect to singapore-jurong
+[2026-05-15 05:50:08] [ERROR] Failure recorded for singapore-jurong: connection failed
+[2026-05-15 05:50:08] [ERROR] Total failures: 3/15
+[2026-05-15 05:50:08] [ERROR] Region attempts: 1
+[2026-05-15 05:50:08] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:50:18] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:50:18] [INFO] [VPN-MONITOR-INIT] Initiating connection to algeria at 2026-05-15 05:50:18
+[2026-05-15 05:50:18] [INFO] [VPN-MONITOR-INIT] Initiating connection to algeria at 2026-05-15 05:50:18
+[2026-05-15 05:50:18] [INFO] Connecting to region: algeria
+[2026-05-15 05:50:23] [ERROR] Connection to algeria failed with exit code: 2
+[2026-05-15 05:50:23] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:50:23] [ERROR] Failed to connect to algeria
+[2026-05-15 05:50:23] [ERROR] Failure recorded for algeria: connection failed
+[2026-05-15 05:50:23] [ERROR] Total failures: 4/15
+[2026-05-15 05:50:23] [ERROR] Region attempts: 1
+[2026-05-15 05:50:23] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:50:33] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:50:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-2 at 2026-05-15 05:50:34
+[2026-05-15 05:50:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-2 at 2026-05-15 05:50:34
+[2026-05-15 05:50:34] [INFO] Connecting to region: usa-los-angeles-2
+[2026-05-15 05:50:39] [ERROR] Connection to usa-los-angeles-2 failed with exit code: 2
+[2026-05-15 05:50:39] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:50:39] [ERROR] Failed to connect to usa-los-angeles-2
+[2026-05-15 05:50:39] [ERROR] Failure recorded for usa-los-angeles-2: connection failed
+[2026-05-15 05:50:39] [ERROR] Total failures: 5/15
+[2026-05-15 05:50:39] [ERROR] Region attempts: 1
+[2026-05-15 05:50:39] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:50:50] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:50:50] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-frankfurt-3 at 2026-05-15 05:50:50
+[2026-05-15 05:50:50] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-frankfurt-3 at 2026-05-15 05:50:50
+[2026-05-15 05:50:50] [INFO] Connecting to region: germany-frankfurt-3
+[2026-05-15 05:50:55] [ERROR] Connection to germany-frankfurt-3 failed with exit code: 2
+[2026-05-15 05:50:55] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:50:55] [ERROR] Failed to connect to germany-frankfurt-3
+[2026-05-15 05:50:55] [ERROR] Failure recorded for germany-frankfurt-3: connection failed
+[2026-05-15 05:50:55] [ERROR] Total failures: 6/15
+[2026-05-15 05:50:55] [ERROR] Region attempts: 1
+[2026-05-15 05:50:55] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:51:06] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:51:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to north-macedonia at 2026-05-15 05:51:06
+[2026-05-15 05:51:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to north-macedonia at 2026-05-15 05:51:06
+[2026-05-15 05:51:06] [INFO] Connecting to region: north-macedonia
+[2026-05-15 05:51:11] [ERROR] Connection to north-macedonia failed with exit code: 2
+[2026-05-15 05:51:11] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:51:11] [ERROR] Failed to connect to north-macedonia
+[2026-05-15 05:51:11] [ERROR] Failure recorded for north-macedonia: connection failed
+[2026-05-15 05:51:11] [ERROR] Total failures: 7/15
+[2026-05-15 05:51:11] [ERROR] Region attempts: 1
+[2026-05-15 05:51:11] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:51:22] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:51:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to ecuador at 2026-05-15 05:51:22
+[2026-05-15 05:51:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to ecuador at 2026-05-15 05:51:22
+[2026-05-15 05:51:22] [INFO] Connecting to region: ecuador
+[2026-05-15 05:51:27] [ERROR] Connection to ecuador failed with exit code: 2
+[2026-05-15 05:51:27] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:51:27] [ERROR] Failed to connect to ecuador
+[2026-05-15 05:51:27] [ERROR] Failure recorded for ecuador: connection failed
+[2026-05-15 05:51:27] [ERROR] Total failures: 8/15
+[2026-05-15 05:51:27] [ERROR] Region attempts: 1
+[2026-05-15 05:51:27] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:51:37] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:51:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-3 at 2026-05-15 05:51:37
+[2026-05-15 05:51:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-3 at 2026-05-15 05:51:37
+[2026-05-15 05:51:37] [INFO] Connecting to region: usa-los-angeles-3
+[2026-05-15 05:51:42] [ERROR] Connection to usa-los-angeles-3 failed with exit code: 2
+[2026-05-15 05:51:42] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:51:42] [ERROR] Failed to connect to usa-los-angeles-3
+[2026-05-15 05:51:42] [ERROR] Failure recorded for usa-los-angeles-3: connection failed
+[2026-05-15 05:51:42] [ERROR] Total failures: 9/15
+[2026-05-15 05:51:42] [ERROR] Region attempts: 1
+[2026-05-15 05:51:42] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:51:53] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:51:53] [INFO] [VPN-MONITOR-INIT] Initiating connection to monaco at 2026-05-15 05:51:53
+[2026-05-15 05:51:53] [INFO] [VPN-MONITOR-INIT] Initiating connection to monaco at 2026-05-15 05:51:53
+[2026-05-15 05:51:53] [INFO] Connecting to region: monaco
+[2026-05-15 05:51:58] [ERROR] Connection to monaco failed with exit code: 2
+[2026-05-15 05:51:58] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:51:58] [ERROR] Failed to connect to monaco
+[2026-05-15 05:51:58] [ERROR] Failure recorded for monaco: connection failed
+[2026-05-15 05:51:58] [ERROR] Total failures: 10/15
+[2026-05-15 05:51:58] [ERROR] Region attempts: 1
+[2026-05-15 05:51:58] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:52:09] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:52:09] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami-2 at 2026-05-15 05:52:09
+[2026-05-15 05:52:09] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami-2 at 2026-05-15 05:52:09
+[2026-05-15 05:52:09] [INFO] Connecting to region: usa-miami-2
+[2026-05-15 05:52:14] [ERROR] Connection to usa-miami-2 failed with exit code: 2
+[2026-05-15 05:52:14] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:52:14] [ERROR] Failed to connect to usa-miami-2
+[2026-05-15 05:52:14] [ERROR] Failure recorded for usa-miami-2: connection failed
+[2026-05-15 05:52:14] [ERROR] Total failures: 11/15
+[2026-05-15 05:52:14] [ERROR] Region attempts: 1
+[2026-05-15 05:52:14] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:52:24] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:52:24] [INFO] [VPN-MONITOR-INIT] Initiating connection to greenland at 2026-05-15 05:52:24
+[2026-05-15 05:52:24] [INFO] [VPN-MONITOR-INIT] Initiating connection to greenland at 2026-05-15 05:52:24
+[2026-05-15 05:52:24] [INFO] Connecting to region: greenland
+[2026-05-15 05:52:29] [ERROR] Connection to greenland failed with exit code: 2
+[2026-05-15 05:52:29] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:52:29] [ERROR] Failed to connect to greenland
+[2026-05-15 05:52:29] [ERROR] Failure recorded for greenland: connection failed
+[2026-05-15 05:52:29] [ERROR] Total failures: 12/15
+[2026-05-15 05:52:29] [ERROR] Region attempts: 1
+[2026-05-15 05:52:29] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:52:39] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:52:39] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-perth at 2026-05-15 05:52:39
+[2026-05-15 05:52:39] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-perth at 2026-05-15 05:52:39
+[2026-05-15 05:52:39] [INFO] Connecting to region: australia-perth
+[2026-05-15 05:52:44] [ERROR] Connection to australia-perth failed with exit code: 2
+[2026-05-15 05:52:44] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:52:44] [ERROR] Failed to connect to australia-perth
+[2026-05-15 05:52:44] [ERROR] Failure recorded for australia-perth: connection failed
+[2026-05-15 05:52:44] [ERROR] Total failures: 13/15
+[2026-05-15 05:52:44] [ERROR] Region attempts: 1
+[2026-05-15 05:52:44] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:52:54] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:52:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to morocco at 2026-05-15 05:52:54
+[2026-05-15 05:52:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to morocco at 2026-05-15 05:52:54
+[2026-05-15 05:52:54] [INFO] Connecting to region: morocco
+[2026-05-15 05:52:59] [ERROR] Connection to morocco failed with exit code: 2
+[2026-05-15 05:52:59] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:52:59] [ERROR] Failed to connect to morocco
+[2026-05-15 05:52:59] [ERROR] Failure recorded for morocco: connection failed
+[2026-05-15 05:52:59] [ERROR] Total failures: 14/15
+[2026-05-15 05:52:59] [ERROR] Region attempts: 1
+[2026-05-15 05:52:59] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:53:10] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:53:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil-2 at 2026-05-15 05:53:10
+[2026-05-15 05:53:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil-2 at 2026-05-15 05:53:10
+[2026-05-15 05:53:10] [INFO] Connecting to region: brazil-2
+[2026-05-15 05:53:15] [ERROR] Connection to brazil-2 failed with exit code: 2
+[2026-05-15 05:53:15] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:53:15] [ERROR] Failed to connect to brazil-2
+[2026-05-15 05:53:15] [ERROR] Failure recorded for brazil-2: connection failed
+[2026-05-15 05:53:15] [ERROR] Total failures: 15/15
+[2026-05-15 05:53:15] [ERROR] Region attempts: 1
+[2026-05-15 05:53:15] [WARN] Wait condition met: 15 total failures
+[2026-05-15 05:53:15] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 05:53:15] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:53:26] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:53:26] [WARN] Wait condition met: 15 total failures
+[2026-05-15 05:53:26] [INFO] Starting max failures recovery...
+[2026-05-15 05:53:26] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 05:53:26] [INFO] Resetting network adapters...
+[2026-05-15 05:53:26] [INFO] Starting network adapter reset...
+[2026-05-15 05:53:26] [ERROR] Root privileges required for network reset
+[2026-05-15 05:53:27] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 05:53:27] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 05:53:27] [INFO] Max failures recovery completed
+[2026-05-15 05:53:27] [INFO] Failures reset after wait at 2026-05-15 05:53:27
+[2026-05-15 05:53:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-burlington at 2026-05-15 05:53:27
+[2026-05-15 05:53:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-burlington at 2026-05-15 05:53:27
+[2026-05-15 05:53:27] [INFO] Connecting to region: usa-burlington
+[2026-05-15 05:53:32] [ERROR] Connection to usa-burlington failed with exit code: 2
+[2026-05-15 05:53:32] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:53:32] [ERROR] Failed to connect to usa-burlington
+[2026-05-15 05:53:32] [ERROR] Failure recorded for usa-burlington: connection failed
+[2026-05-15 05:53:32] [ERROR] Total failures: 1/15
+[2026-05-15 05:53:32] [ERROR] Region attempts: 1
+[2026-05-15 05:53:32] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:53:43] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:53:43] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-minneapolis at 2026-05-15 05:53:43
+[2026-05-15 05:53:43] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-minneapolis at 2026-05-15 05:53:43
+[2026-05-15 05:53:43] [INFO] Connecting to region: usa-minneapolis
+[2026-05-15 05:53:48] [ERROR] Connection to usa-minneapolis failed with exit code: 2
+[2026-05-15 05:53:48] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:53:48] [ERROR] Failed to connect to usa-minneapolis
+[2026-05-15 05:53:48] [ERROR] Failure recorded for usa-minneapolis: connection failed
+[2026-05-15 05:53:48] [ERROR] Total failures: 2/15
+[2026-05-15 05:53:48] [ERROR] Region attempts: 1
+[2026-05-15 05:53:48] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:53:58] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:53:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to sri-lanka at 2026-05-15 05:53:58
+[2026-05-15 05:53:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to sri-lanka at 2026-05-15 05:53:58
+[2026-05-15 05:53:58] [INFO] Connecting to region: sri-lanka
+[2026-05-15 05:54:03] [ERROR] Connection to sri-lanka failed with exit code: 2
+[2026-05-15 05:54:03] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:54:03] [ERROR] Failed to connect to sri-lanka
+[2026-05-15 05:54:03] [ERROR] Failure recorded for sri-lanka: connection failed
+[2026-05-15 05:54:03] [ERROR] Total failures: 3/15
+[2026-05-15 05:54:03] [ERROR] Region attempts: 1
+[2026-05-15 05:54:03] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:54:13] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:54:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-omaha at 2026-05-15 05:54:13
+[2026-05-15 05:54:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-omaha at 2026-05-15 05:54:13
+[2026-05-15 05:54:13] [INFO] Connecting to region: usa-omaha
+[2026-05-15 05:54:18] [ERROR] Connection to usa-omaha failed with exit code: 2
+[2026-05-15 05:54:18] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:54:18] [ERROR] Failed to connect to usa-omaha
+[2026-05-15 05:54:18] [ERROR] Failure recorded for usa-omaha: connection failed
+[2026-05-15 05:54:18] [ERROR] Total failures: 4/15
+[2026-05-15 05:54:18] [ERROR] Region attempts: 1
+[2026-05-15 05:54:18] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:54:29] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:54:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-paris-2 at 2026-05-15 05:54:29
+[2026-05-15 05:54:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-paris-2 at 2026-05-15 05:54:29
+[2026-05-15 05:54:29] [INFO] Connecting to region: france-paris-2
+[2026-05-15 05:54:34] [ERROR] Connection to france-paris-2 failed with exit code: 2
+[2026-05-15 05:54:34] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:54:34] [ERROR] Failed to connect to france-paris-2
+[2026-05-15 05:54:34] [ERROR] Failure recorded for france-paris-2: connection failed
+[2026-05-15 05:54:34] [ERROR] Total failures: 5/15
+[2026-05-15 05:54:34] [ERROR] Region attempts: 1
+[2026-05-15 05:54:34] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:54:44] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:54:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-2 at 2026-05-15 05:54:45
+[2026-05-15 05:54:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-2 at 2026-05-15 05:54:45
+[2026-05-15 05:54:45] [INFO] Connecting to region: hong-kong-2
+[2026-05-15 05:54:50] [ERROR] Connection to hong-kong-2 failed with exit code: 2
+[2026-05-15 05:54:50] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:54:50] [ERROR] Failed to connect to hong-kong-2
+[2026-05-15 05:54:50] [ERROR] Failure recorded for hong-kong-2: connection failed
+[2026-05-15 05:54:50] [ERROR] Total failures: 6/15
+[2026-05-15 05:54:50] [ERROR] Region attempts: 1
+[2026-05-15 05:54:50] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:55:00] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:55:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-15 05:55:00
+[2026-05-15 05:55:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-15 05:55:00
+[2026-05-15 05:55:00] [INFO] Connecting to region: ukraine
+[2026-05-15 05:55:05] [ERROR] Connection to ukraine failed with exit code: 2
+[2026-05-15 05:55:05] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:55:05] [ERROR] Failed to connect to ukraine
+[2026-05-15 05:55:05] [ERROR] Failure recorded for ukraine: connection failed
+[2026-05-15 05:55:05] [ERROR] Total failures: 7/15
+[2026-05-15 05:55:05] [ERROR] Region attempts: 1
+[2026-05-15 05:55:05] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:55:15] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:55:15] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-frankfurt-3 at 2026-05-15 05:55:15
+[2026-05-15 05:55:15] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-frankfurt-3 at 2026-05-15 05:55:15
+[2026-05-15 05:55:15] [INFO] Connecting to region: germany-frankfurt-3
+[2026-05-15 05:55:20] [ERROR] Connection to germany-frankfurt-3 failed with exit code: 2
+[2026-05-15 05:55:20] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:55:20] [ERROR] Failed to connect to germany-frankfurt-3
+[2026-05-15 05:55:20] [ERROR] Failure recorded for germany-frankfurt-3: connection failed
+[2026-05-15 05:55:20] [ERROR] Total failures: 8/15
+[2026-05-15 05:55:20] [ERROR] Region attempts: 1
+[2026-05-15 05:55:20] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:55:30] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:55:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to sweden at 2026-05-15 05:55:30
+[2026-05-15 05:55:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to sweden at 2026-05-15 05:55:30
+[2026-05-15 05:55:30] [INFO] Connecting to region: sweden
+[2026-05-15 05:55:35] [ERROR] Connection to sweden failed with exit code: 2
+[2026-05-15 05:55:35] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:55:35] [ERROR] Failed to connect to sweden
+[2026-05-15 05:55:35] [ERROR] Failure recorded for sweden: connection failed
+[2026-05-15 05:55:35] [ERROR] Total failures: 9/15
+[2026-05-15 05:55:35] [ERROR] Region attempts: 1
+[2026-05-15 05:55:35] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:55:45] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:55:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to puerto-rico at 2026-05-15 05:55:45
+[2026-05-15 05:55:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to puerto-rico at 2026-05-15 05:55:45
+[2026-05-15 05:55:45] [INFO] Connecting to region: puerto-rico
+[2026-05-15 05:55:50] [ERROR] Connection to puerto-rico failed with exit code: 2
+[2026-05-15 05:55:50] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:55:50] [ERROR] Failed to connect to puerto-rico
+[2026-05-15 05:55:50] [ERROR] Failure recorded for puerto-rico: connection failed
+[2026-05-15 05:55:50] [ERROR] Total failures: 10/15
+[2026-05-15 05:55:50] [ERROR] Region attempts: 1
+[2026-05-15 05:55:50] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:56:00] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:56:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-15 05:56:00
+[2026-05-15 05:56:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-15 05:56:00
+[2026-05-15 05:56:00] [INFO] Connecting to region: new-zealand
+[2026-05-15 05:56:05] [ERROR] Connection to new-zealand failed with exit code: 2
+[2026-05-15 05:56:05] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:56:06] [ERROR] Failed to connect to new-zealand
+[2026-05-15 05:56:06] [ERROR] Failure recorded for new-zealand: connection failed
+[2026-05-15 05:56:06] [ERROR] Total failures: 11/15
+[2026-05-15 05:56:06] [ERROR] Region attempts: 1
+[2026-05-15 05:56:06] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:56:16] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:56:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-2 at 2026-05-15 05:56:16
+[2026-05-15 05:56:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-2 at 2026-05-15 05:56:16
+[2026-05-15 05:56:16] [INFO] Connecting to region: hong-kong-2
+[2026-05-15 05:56:21] [ERROR] Connection to hong-kong-2 failed with exit code: 2
+[2026-05-15 05:56:21] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:56:21] [ERROR] Failed to connect to hong-kong-2
+[2026-05-15 05:56:21] [ERROR] Failure recorded for hong-kong-2: connection failed
+[2026-05-15 05:56:21] [ERROR] Total failures: 12/15
+[2026-05-15 05:56:21] [ERROR] Region attempts: 2
+[2026-05-15 05:56:21] [INFO] Waiting 11s before next reconnection attempt...
+[2026-05-15 05:56:37] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:56:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-paris-2 at 2026-05-15 05:56:37
+[2026-05-15 05:56:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-paris-2 at 2026-05-15 05:56:37
+[2026-05-15 05:56:37] [INFO] Connecting to region: france-paris-2
+[2026-05-15 05:56:42] [ERROR] Connection to france-paris-2 failed with exit code: 2
+[2026-05-15 05:56:42] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:56:42] [ERROR] Failed to connect to france-paris-2
+[2026-05-15 05:56:42] [ERROR] Failure recorded for france-paris-2: connection failed
+[2026-05-15 05:56:42] [ERROR] Total failures: 13/15
+[2026-05-15 05:56:42] [ERROR] Region attempts: 2
+[2026-05-15 05:56:42] [INFO] Waiting 8s before next reconnection attempt...
+[2026-05-15 05:56:55] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:56:55] [INFO] [VPN-MONITOR-INIT] Initiating connection to philippines at 2026-05-15 05:56:55
+[2026-05-15 05:56:55] [INFO] [VPN-MONITOR-INIT] Initiating connection to philippines at 2026-05-15 05:56:55
+[2026-05-15 05:56:55] [INFO] Connecting to region: philippines
+[2026-05-15 05:57:00] [ERROR] Connection to philippines failed with exit code: 2
+[2026-05-15 05:57:00] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:57:00] [ERROR] Failed to connect to philippines
+[2026-05-15 05:57:00] [ERROR] Failure recorded for philippines: connection failed
+[2026-05-15 05:57:00] [ERROR] Total failures: 14/15
+[2026-05-15 05:57:00] [ERROR] Region attempts: 1
+[2026-05-15 05:57:00] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:57:11] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:57:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to montenegro at 2026-05-15 05:57:11
+[2026-05-15 05:57:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to montenegro at 2026-05-15 05:57:11
+[2026-05-15 05:57:11] [INFO] Connecting to region: montenegro
+[2026-05-15 05:57:16] [ERROR] Connection to montenegro failed with exit code: 2
+[2026-05-15 05:57:16] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:57:16] [ERROR] Failed to connect to montenegro
+[2026-05-15 05:57:16] [ERROR] Failure recorded for montenegro: connection failed
+[2026-05-15 05:57:16] [ERROR] Total failures: 15/15
+[2026-05-15 05:57:16] [ERROR] Region attempts: 1
+[2026-05-15 05:57:16] [WARN] Wait condition met: 15 total failures
+[2026-05-15 05:57:16] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 05:57:16] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:57:26] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:57:26] [WARN] Wait condition met: 15 total failures
+[2026-05-15 05:57:26] [INFO] Starting max failures recovery...
+[2026-05-15 05:57:26] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 05:57:26] [INFO] Resetting network adapters...
+[2026-05-15 05:57:26] [INFO] Starting network adapter reset...
+[2026-05-15 05:57:26] [ERROR] Root privileges required for network reset
+[2026-05-15 05:57:26] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 05:57:26] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 05:57:26] [INFO] Max failures recovery completed
+[2026-05-15 05:57:26] [INFO] Failures reset after wait at 2026-05-15 05:57:26
+[2026-05-15 05:57:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to cambodia at 2026-05-15 05:57:26
+[2026-05-15 05:57:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to cambodia at 2026-05-15 05:57:26
+[2026-05-15 05:57:26] [INFO] Connecting to region: cambodia
+[2026-05-15 05:57:31] [ERROR] Connection to cambodia failed with exit code: 2
+[2026-05-15 05:57:31] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:57:31] [ERROR] Failed to connect to cambodia
+[2026-05-15 05:57:31] [ERROR] Failure recorded for cambodia: connection failed
+[2026-05-15 05:57:32] [ERROR] Total failures: 1/15
+[2026-05-15 05:57:32] [ERROR] Region attempts: 1
+[2026-05-15 05:57:32] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:57:42] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:57:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to south-korea-2 at 2026-05-15 05:57:42
+[2026-05-15 05:57:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to south-korea-2 at 2026-05-15 05:57:42
+[2026-05-15 05:57:42] [INFO] Connecting to region: south-korea-2
+[2026-05-15 05:57:47] [ERROR] Connection to south-korea-2 failed with exit code: 2
+[2026-05-15 05:57:47] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:57:47] [ERROR] Failed to connect to south-korea-2
+[2026-05-15 05:57:47] [ERROR] Failure recorded for south-korea-2: connection failed
+[2026-05-15 05:57:47] [ERROR] Total failures: 2/15
+[2026-05-15 05:57:47] [ERROR] Region attempts: 1
+[2026-05-15 05:57:47] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:57:58] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:57:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami at 2026-05-15 05:57:58
+[2026-05-15 05:57:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami at 2026-05-15 05:57:58
+[2026-05-15 05:57:58] [INFO] Connecting to region: usa-miami
+[2026-05-15 05:58:03] [ERROR] Connection to usa-miami failed with exit code: 2
+[2026-05-15 05:58:03] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:58:03] [ERROR] Failed to connect to usa-miami
+[2026-05-15 05:58:03] [ERROR] Failure recorded for usa-miami: connection failed
+[2026-05-15 05:58:03] [ERROR] Total failures: 3/15
+[2026-05-15 05:58:03] [ERROR] Region attempts: 1
+[2026-05-15 05:58:03] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:58:13] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:58:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-sydney at 2026-05-15 05:58:13
+[2026-05-15 05:58:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-sydney at 2026-05-15 05:58:13
+[2026-05-15 05:58:13] [INFO] Connecting to region: australia-sydney
+[2026-05-15 05:58:18] [ERROR] Connection to australia-sydney failed with exit code: 2
+[2026-05-15 05:58:18] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:58:18] [ERROR] Failed to connect to australia-sydney
+[2026-05-15 05:58:18] [ERROR] Failure recorded for australia-sydney: connection failed
+[2026-05-15 05:58:18] [ERROR] Total failures: 4/15
+[2026-05-15 05:58:18] [ERROR] Region attempts: 1
+[2026-05-15 05:58:18] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:58:28] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:58:28] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-albuquerque at 2026-05-15 05:58:28
+[2026-05-15 05:58:28] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-albuquerque at 2026-05-15 05:58:28
+[2026-05-15 05:58:28] [INFO] Connecting to region: usa-albuquerque
+[2026-05-15 05:58:33] [ERROR] Connection to usa-albuquerque failed with exit code: 2
+[2026-05-15 05:58:33] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:58:33] [ERROR] Failed to connect to usa-albuquerque
+[2026-05-15 05:58:33] [ERROR] Failure recorded for usa-albuquerque: connection failed
+[2026-05-15 05:58:33] [ERROR] Total failures: 5/15
+[2026-05-15 05:58:33] [ERROR] Region attempts: 1
+[2026-05-15 05:58:33] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 05:58:44] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:58:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-portland-oregon at 2026-05-15 05:58:44
+[2026-05-15 05:58:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-portland-oregon at 2026-05-15 05:58:44
+[2026-05-15 05:58:44] [INFO] Connecting to region: usa-portland-oregon
+[2026-05-15 05:58:49] [ERROR] Connection to usa-portland-oregon failed with exit code: 2
+[2026-05-15 05:58:49] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:58:49] [ERROR] Failed to connect to usa-portland-oregon
+[2026-05-15 05:58:49] [ERROR] Failure recorded for usa-portland-oregon: connection failed
+[2026-05-15 05:58:49] [ERROR] Total failures: 6/15
+[2026-05-15 05:58:49] [ERROR] Region attempts: 1
+[2026-05-15 05:58:49] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:59:00] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:59:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-columbus at 2026-05-15 05:59:00
+[2026-05-15 05:59:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-columbus at 2026-05-15 05:59:00
+[2026-05-15 05:59:00] [INFO] Connecting to region: usa-columbus
+[2026-05-15 05:59:05] [ERROR] Connection to usa-columbus failed with exit code: 2
+[2026-05-15 05:59:05] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:59:05] [ERROR] Failed to connect to usa-columbus
+[2026-05-15 05:59:05] [ERROR] Failure recorded for usa-columbus: connection failed
+[2026-05-15 05:59:05] [ERROR] Total failures: 7/15
+[2026-05-15 05:59:05] [ERROR] Region attempts: 1
+[2026-05-15 05:59:05] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:59:15] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:59:15] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-2 at 2026-05-15 05:59:15
+[2026-05-15 05:59:15] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-2 at 2026-05-15 05:59:15
+[2026-05-15 05:59:15] [INFO] Connecting to region: usa-new-jersey-2
+[2026-05-15 05:59:20] [ERROR] Connection to usa-new-jersey-2 failed with exit code: 2
+[2026-05-15 05:59:20] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:59:20] [ERROR] Failed to connect to usa-new-jersey-2
+[2026-05-15 05:59:20] [ERROR] Failure recorded for usa-new-jersey-2: connection failed
+[2026-05-15 05:59:20] [ERROR] Total failures: 8/15
+[2026-05-15 05:59:20] [ERROR] Region attempts: 1
+[2026-05-15 05:59:20] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:59:30] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 05:59:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-nuremberg at 2026-05-15 05:59:30
+[2026-05-15 05:59:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-nuremberg at 2026-05-15 05:59:30
+[2026-05-15 05:59:30] [INFO] Connecting to region: germany-nuremberg
+[2026-05-15 05:59:35] [ERROR] Connection to germany-nuremberg failed with exit code: 2
+[2026-05-15 05:59:35] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 05:59:35] [ERROR] Failed to connect to germany-nuremberg
+[2026-05-15 05:59:35] [ERROR] Failure recorded for germany-nuremberg: connection failed
+[2026-05-15 05:59:35] [ERROR] Total failures: 9/15
+[2026-05-15 05:59:35] [ERROR] Region attempts: 1
+[2026-05-15 05:59:35] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 05:59:45] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 05:59:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-albuquerque at 2026-05-15 05:59:45
+[2026-05-15 05:59:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-albuquerque at 2026-05-15 05:59:45
+[2026-05-15 05:59:45] [INFO] Connecting to region: usa-albuquerque
+[2026-05-15 05:59:50] [ERROR] Connection to usa-albuquerque failed with exit code: 2
+[2026-05-15 05:59:50] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 05:59:50] [ERROR] Failed to connect to usa-albuquerque
+[2026-05-15 05:59:50] [ERROR] Failure recorded for usa-albuquerque: connection failed
+[2026-05-15 05:59:50] [ERROR] Total failures: 10/15
+[2026-05-15 05:59:50] [ERROR] Region attempts: 2
+[2026-05-15 05:59:50] [WARN] Region blacklisted: usa-albuquerque (failures: 3, duration: 3600s)
+[2026-05-15 05:59:50] [WARN] Region blacklisted: usa-albuquerque (reason: Maximum failures reached, failures: 3)
+[2026-05-15 05:59:50] [INFO] Waiting 11s before next reconnection attempt...
+[2026-05-15 06:00:06] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:00:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to slovenia at 2026-05-15 06:00:06
+[2026-05-15 06:00:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to slovenia at 2026-05-15 06:00:06
+[2026-05-15 06:00:06] [INFO] Connecting to region: slovenia
+[2026-05-15 06:00:11] [ERROR] Connection to slovenia failed with exit code: 2
+[2026-05-15 06:00:11] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:00:11] [ERROR] Failed to connect to slovenia
+[2026-05-15 06:00:11] [ERROR] Failure recorded for slovenia: connection failed
+[2026-05-15 06:00:11] [ERROR] Total failures: 11/15
+[2026-05-15 06:00:11] [ERROR] Region attempts: 1
+[2026-05-15 06:00:11] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:00:21] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:00:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to isle-of-man at 2026-05-15 06:00:21
+[2026-05-15 06:00:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to isle-of-man at 2026-05-15 06:00:21
+[2026-05-15 06:00:22] [INFO] Connecting to region: isle-of-man
+[2026-05-15 06:00:27] [ERROR] Connection to isle-of-man failed with exit code: 2
+[2026-05-15 06:00:27] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:00:27] [ERROR] Failed to connect to isle-of-man
+[2026-05-15 06:00:27] [ERROR] Failure recorded for isle-of-man: connection failed
+[2026-05-15 06:00:27] [ERROR] Total failures: 12/15
+[2026-05-15 06:00:27] [ERROR] Region attempts: 1
+[2026-05-15 06:00:27] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:00:37] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:00:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-phoenix at 2026-05-15 06:00:37
+[2026-05-15 06:00:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-phoenix at 2026-05-15 06:00:37
+[2026-05-15 06:00:37] [INFO] Connecting to region: usa-phoenix
+[2026-05-15 06:00:42] [ERROR] Connection to usa-phoenix failed with exit code: 2
+[2026-05-15 06:00:42] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:00:42] [ERROR] Failed to connect to usa-phoenix
+[2026-05-15 06:00:42] [ERROR] Failure recorded for usa-phoenix: connection failed
+[2026-05-15 06:00:42] [ERROR] Total failures: 13/15
+[2026-05-15 06:00:42] [ERROR] Region attempts: 1
+[2026-05-15 06:00:42] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:00:52] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:00:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-san-francisco at 2026-05-15 06:00:52
+[2026-05-15 06:00:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-san-francisco at 2026-05-15 06:00:52
+[2026-05-15 06:00:52] [INFO] Connecting to region: usa-san-francisco
+[2026-05-15 06:00:57] [ERROR] Connection to usa-san-francisco failed with exit code: 2
+[2026-05-15 06:00:57] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:00:57] [ERROR] Failed to connect to usa-san-francisco
+[2026-05-15 06:00:57] [ERROR] Failure recorded for usa-san-francisco: connection failed
+[2026-05-15 06:00:57] [ERROR] Total failures: 14/15
+[2026-05-15 06:00:57] [ERROR] Region attempts: 1
+[2026-05-15 06:00:57] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:01:07] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:01:07] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland-2 at 2026-05-15 06:01:07
+[2026-05-15 06:01:07] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland-2 at 2026-05-15 06:01:07
+[2026-05-15 06:01:07] [INFO] Connecting to region: switzerland-2
+[2026-05-15 06:01:12] [ERROR] Connection to switzerland-2 failed with exit code: 2
+[2026-05-15 06:01:12] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:01:12] [ERROR] Failed to connect to switzerland-2
+[2026-05-15 06:01:12] [ERROR] Failure recorded for switzerland-2: connection failed
+[2026-05-15 06:01:12] [ERROR] Total failures: 15/15
+[2026-05-15 06:01:12] [ERROR] Region attempts: 1
+[2026-05-15 06:01:12] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:01:12] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:01:12] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:01:22] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:01:22] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:01:22] [INFO] Starting max failures recovery...
+[2026-05-15 06:01:22] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:01:22] [INFO] Resetting network adapters...
+[2026-05-15 06:01:22] [INFO] Starting network adapter reset...
+[2026-05-15 06:01:22] [ERROR] Root privileges required for network reset
+[2026-05-15 06:01:22] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:01:22] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:01:22] [INFO] Max failures recovery completed
+[2026-05-15 06:01:22] [INFO] Failures reset after wait at 2026-05-15 06:01:22
+[2026-05-15 06:01:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-melbourne at 2026-05-15 06:01:22
+[2026-05-15 06:01:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-melbourne at 2026-05-15 06:01:22
+[2026-05-15 06:01:22] [INFO] Connecting to region: australia-melbourne
+[2026-05-15 06:01:27] [ERROR] Connection to australia-melbourne failed with exit code: 2
+[2026-05-15 06:01:27] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:01:27] [ERROR] Failed to connect to australia-melbourne
+[2026-05-15 06:01:27] [ERROR] Failure recorded for australia-melbourne: connection failed
+[2026-05-15 06:01:27] [ERROR] Total failures: 1/15
+[2026-05-15 06:01:27] [ERROR] Region attempts: 1
+[2026-05-15 06:01:27] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:01:38] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:01:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-jackson at 2026-05-15 06:01:38
+[2026-05-15 06:01:39] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-jackson at 2026-05-15 06:01:39
+[2026-05-15 06:01:39] [INFO] Connecting to region: usa-jackson
+[2026-05-15 06:01:44] [ERROR] Connection to usa-jackson failed with exit code: 2
+[2026-05-15 06:01:44] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:01:44] [ERROR] Failed to connect to usa-jackson
+[2026-05-15 06:01:44] [ERROR] Failure recorded for usa-jackson: connection failed
+[2026-05-15 06:01:44] [ERROR] Total failures: 2/15
+[2026-05-15 06:01:44] [ERROR] Region attempts: 1
+[2026-05-15 06:01:44] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:01:54] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:01:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to gaming-europe at 2026-05-15 06:01:54
+[2026-05-15 06:01:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to gaming-europe at 2026-05-15 06:01:54
+[2026-05-15 06:01:54] [INFO] Connecting to region: gaming-europe
+[2026-05-15 06:01:59] [ERROR] Connection to gaming-europe failed with exit code: 2
+[2026-05-15 06:01:59] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:01:59] [ERROR] Failed to connect to gaming-europe
+[2026-05-15 06:01:59] [ERROR] Failure recorded for gaming-europe: connection failed
+[2026-05-15 06:01:59] [ERROR] Total failures: 3/15
+[2026-05-15 06:01:59] [ERROR] Region attempts: 1
+[2026-05-15 06:01:59] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:02:10] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:02:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to liechtenstein at 2026-05-15 06:02:10
+[2026-05-15 06:02:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to liechtenstein at 2026-05-15 06:02:10
+[2026-05-15 06:02:10] [INFO] Connecting to region: liechtenstein
+[2026-05-15 06:02:15] [ERROR] Connection to liechtenstein failed with exit code: 2
+[2026-05-15 06:02:15] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:02:15] [ERROR] Failed to connect to liechtenstein
+[2026-05-15 06:02:15] [ERROR] Failure recorded for liechtenstein: connection failed
+[2026-05-15 06:02:15] [ERROR] Total failures: 4/15
+[2026-05-15 06:02:15] [ERROR] Region attempts: 1
+[2026-05-15 06:02:15] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:02:26] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:02:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-perth at 2026-05-15 06:02:26
+[2026-05-15 06:02:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-perth at 2026-05-15 06:02:26
+[2026-05-15 06:02:26] [INFO] Connecting to region: australia-perth
+[2026-05-15 06:02:31] [ERROR] Connection to australia-perth failed with exit code: 2
+[2026-05-15 06:02:31] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:02:31] [ERROR] Failed to connect to australia-perth
+[2026-05-15 06:02:31] [ERROR] Failure recorded for australia-perth: connection failed
+[2026-05-15 06:02:31] [ERROR] Total failures: 5/15
+[2026-05-15 06:02:31] [ERROR] Region attempts: 1
+[2026-05-15 06:02:31] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:02:42] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:02:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-yokohama at 2026-05-15 06:02:42
+[2026-05-15 06:02:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-yokohama at 2026-05-15 06:02:42
+[2026-05-15 06:02:42] [INFO] Connecting to region: japan-yokohama
+[2026-05-15 06:02:47] [ERROR] Connection to japan-yokohama failed with exit code: 2
+[2026-05-15 06:02:47] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:02:47] [ERROR] Failed to connect to japan-yokohama
+[2026-05-15 06:02:47] [ERROR] Failure recorded for japan-yokohama: connection failed
+[2026-05-15 06:02:47] [ERROR] Total failures: 6/15
+[2026-05-15 06:02:47] [ERROR] Region attempts: 1
+[2026-05-15 06:02:47] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:02:57] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:02:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to brunei at 2026-05-15 06:02:57
+[2026-05-15 06:02:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to brunei at 2026-05-15 06:02:57
+[2026-05-15 06:02:57] [INFO] Connecting to region: brunei
+[2026-05-15 06:03:02] [ERROR] Connection to brunei failed with exit code: 2
+[2026-05-15 06:03:02] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:03:02] [ERROR] Failed to connect to brunei
+[2026-05-15 06:03:03] [ERROR] Failure recorded for brunei: connection failed
+[2026-05-15 06:03:03] [ERROR] Total failures: 7/15
+[2026-05-15 06:03:03] [ERROR] Region attempts: 1
+[2026-05-15 06:03:03] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:03:14] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:03:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-osaka at 2026-05-15 06:03:14
+[2026-05-15 06:03:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-osaka at 2026-05-15 06:03:14
+[2026-05-15 06:03:14] [INFO] Connecting to region: japan-osaka
+[2026-05-15 06:03:19] [ERROR] Connection to japan-osaka failed with exit code: 2
+[2026-05-15 06:03:19] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:03:19] [ERROR] Failed to connect to japan-osaka
+[2026-05-15 06:03:19] [ERROR] Failure recorded for japan-osaka: connection failed
+[2026-05-15 06:03:19] [ERROR] Total failures: 8/15
+[2026-05-15 06:03:19] [ERROR] Region attempts: 1
+[2026-05-15 06:03:19] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:03:29] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:03:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-tampa-1 at 2026-05-15 06:03:29
+[2026-05-15 06:03:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-tampa-1 at 2026-05-15 06:03:29
+[2026-05-15 06:03:29] [INFO] Connecting to region: usa-tampa-1
+[2026-05-15 06:03:34] [ERROR] Connection to usa-tampa-1 failed with exit code: 2
+[2026-05-15 06:03:34] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:03:34] [ERROR] Failed to connect to usa-tampa-1
+[2026-05-15 06:03:34] [ERROR] Failure recorded for usa-tampa-1: connection failed
+[2026-05-15 06:03:34] [ERROR] Total failures: 9/15
+[2026-05-15 06:03:34] [ERROR] Region attempts: 1
+[2026-05-15 06:03:34] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:03:44] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:03:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-15 06:03:44
+[2026-05-15 06:03:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-15 06:03:44
+[2026-05-15 06:03:44] [INFO] Connecting to region: usa-indianapolis
+[2026-05-15 06:03:49] [ERROR] Connection to usa-indianapolis failed with exit code: 2
+[2026-05-15 06:03:49] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:03:49] [ERROR] Failed to connect to usa-indianapolis
+[2026-05-15 06:03:49] [ERROR] Failure recorded for usa-indianapolis: connection failed
+[2026-05-15 06:03:49] [ERROR] Total failures: 10/15
+[2026-05-15 06:03:49] [ERROR] Region attempts: 1
+[2026-05-15 06:03:49] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:03:59] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:03:59] [INFO] [VPN-MONITOR-INIT] Initiating connection to vietnam at 2026-05-15 06:03:59
+[2026-05-15 06:03:59] [INFO] [VPN-MONITOR-INIT] Initiating connection to vietnam at 2026-05-15 06:03:59
+[2026-05-15 06:03:59] [INFO] Connecting to region: vietnam
+[2026-05-15 06:04:04] [ERROR] Connection to vietnam failed with exit code: 2
+[2026-05-15 06:04:04] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:04:04] [ERROR] Failed to connect to vietnam
+[2026-05-15 06:04:04] [ERROR] Failure recorded for vietnam: connection failed
+[2026-05-15 06:04:04] [ERROR] Total failures: 11/15
+[2026-05-15 06:04:04] [ERROR] Region attempts: 1
+[2026-05-15 06:04:04] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:04:14] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:04:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to denmark at 2026-05-15 06:04:14
+[2026-05-15 06:04:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to denmark at 2026-05-15 06:04:14
+[2026-05-15 06:04:14] [INFO] Connecting to region: denmark
+[2026-05-15 06:04:19] [ERROR] Connection to denmark failed with exit code: 2
+[2026-05-15 06:04:19] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:04:19] [ERROR] Failed to connect to denmark
+[2026-05-15 06:04:19] [ERROR] Failure recorded for denmark: connection failed
+[2026-05-15 06:04:19] [ERROR] Total failures: 12/15
+[2026-05-15 06:04:19] [ERROR] Region attempts: 1
+[2026-05-15 06:04:19] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:04:30] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:04:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to singapore-jurong at 2026-05-15 06:04:30
+[2026-05-15 06:04:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to singapore-jurong at 2026-05-15 06:04:30
+[2026-05-15 06:04:30] [INFO] Connecting to region: singapore-jurong
+[2026-05-15 06:04:35] [ERROR] Connection to singapore-jurong failed with exit code: 2
+[2026-05-15 06:04:35] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:04:35] [ERROR] Failed to connect to singapore-jurong
+[2026-05-15 06:04:35] [ERROR] Failure recorded for singapore-jurong: connection failed
+[2026-05-15 06:04:35] [ERROR] Total failures: 13/15
+[2026-05-15 06:04:35] [ERROR] Region attempts: 1
+[2026-05-15 06:04:35] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:04:45] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:04:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to mongolia at 2026-05-15 06:04:45
+[2026-05-15 06:04:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to mongolia at 2026-05-15 06:04:45
+[2026-05-15 06:04:45] [INFO] Connecting to region: mongolia
+[2026-05-15 06:04:50] [ERROR] Connection to mongolia failed with exit code: 2
+[2026-05-15 06:04:50] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:04:50] [ERROR] Failed to connect to mongolia
+[2026-05-15 06:04:50] [ERROR] Failure recorded for mongolia: connection failed
+[2026-05-15 06:04:50] [ERROR] Total failures: 14/15
+[2026-05-15 06:04:50] [ERROR] Region attempts: 1
+[2026-05-15 06:04:50] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:05:01] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:05:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-montreal at 2026-05-15 06:05:01
+[2026-05-15 06:05:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-montreal at 2026-05-15 06:05:01
+[2026-05-15 06:05:01] [INFO] Connecting to region: canada-montreal
+[2026-05-15 06:05:06] [ERROR] Connection to canada-montreal failed with exit code: 2
+[2026-05-15 06:05:06] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:05:06] [ERROR] Failed to connect to canada-montreal
+[2026-05-15 06:05:06] [ERROR] Failure recorded for canada-montreal: connection failed
+[2026-05-15 06:05:06] [ERROR] Total failures: 15/15
+[2026-05-15 06:05:06] [ERROR] Region attempts: 1
+[2026-05-15 06:05:06] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:05:06] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:05:06] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:05:16] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:05:16] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:05:16] [INFO] Starting max failures recovery...
+[2026-05-15 06:05:16] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:05:16] [INFO] Resetting network adapters...
+[2026-05-15 06:05:16] [INFO] Starting network adapter reset...
+[2026-05-15 06:05:16] [ERROR] Root privileges required for network reset
+[2026-05-15 06:05:16] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:05:16] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:05:16] [INFO] Max failures recovery completed
+[2026-05-15 06:05:16] [INFO] Failures reset after wait at 2026-05-15 06:05:16
+[2026-05-15 06:05:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to chile at 2026-05-15 06:05:16
+[2026-05-15 06:05:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to chile at 2026-05-15 06:05:16
+[2026-05-15 06:05:16] [INFO] Connecting to region: chile
+[2026-05-15 06:05:21] [ERROR] Connection to chile failed with exit code: 2
+[2026-05-15 06:05:21] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:05:21] [ERROR] Failed to connect to chile
+[2026-05-15 06:05:21] [ERROR] Failure recorded for chile: connection failed
+[2026-05-15 06:05:21] [ERROR] Total failures: 1/15
+[2026-05-15 06:05:21] [ERROR] Region attempts: 1
+[2026-05-15 06:05:21] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:05:32] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:05:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to bulgaria at 2026-05-15 06:05:32
+[2026-05-15 06:05:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to bulgaria at 2026-05-15 06:05:32
+[2026-05-15 06:05:33] [INFO] Connecting to region: bulgaria
+[2026-05-15 06:05:38] [ERROR] Connection to bulgaria failed with exit code: 2
+[2026-05-15 06:05:38] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:05:38] [ERROR] Failed to connect to bulgaria
+[2026-05-15 06:05:38] [ERROR] Failure recorded for bulgaria: connection failed
+[2026-05-15 06:05:38] [ERROR] Total failures: 2/15
+[2026-05-15 06:05:38] [ERROR] Region attempts: 1
+[2026-05-15 06:05:38] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:05:48] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:05:48] [INFO] [VPN-MONITOR-INIT] Initiating connection to lithuania at 2026-05-15 06:05:48
+[2026-05-15 06:05:48] [INFO] [VPN-MONITOR-INIT] Initiating connection to lithuania at 2026-05-15 06:05:48
+[2026-05-15 06:05:48] [INFO] Connecting to region: lithuania
+[2026-05-15 06:05:53] [ERROR] Connection to lithuania failed with exit code: 2
+[2026-05-15 06:05:53] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:05:53] [ERROR] Failed to connect to lithuania
+[2026-05-15 06:05:53] [ERROR] Failure recorded for lithuania: connection failed
+[2026-05-15 06:05:53] [ERROR] Total failures: 3/15
+[2026-05-15 06:05:53] [ERROR] Region attempts: 1
+[2026-05-15 06:05:53] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:06:04] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:06:04] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-tampa-1 at 2026-05-15 06:06:04
+[2026-05-15 06:06:04] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-tampa-1 at 2026-05-15 06:06:04
+[2026-05-15 06:06:04] [INFO] Connecting to region: usa-tampa-1
+[2026-05-15 06:06:09] [ERROR] Connection to usa-tampa-1 failed with exit code: 2
+[2026-05-15 06:06:09] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:06:09] [ERROR] Failed to connect to usa-tampa-1
+[2026-05-15 06:06:09] [ERROR] Failure recorded for usa-tampa-1: connection failed
+[2026-05-15 06:06:09] [ERROR] Total failures: 4/15
+[2026-05-15 06:06:09] [ERROR] Region attempts: 1
+[2026-05-15 06:06:09] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:06:19] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:06:19] [INFO] [VPN-MONITOR-INIT] Initiating connection to liechtenstein at 2026-05-15 06:06:19
+[2026-05-15 06:06:19] [INFO] [VPN-MONITOR-INIT] Initiating connection to liechtenstein at 2026-05-15 06:06:19
+[2026-05-15 06:06:19] [INFO] Connecting to region: liechtenstein
+[2026-05-15 06:06:24] [ERROR] Connection to liechtenstein failed with exit code: 2
+[2026-05-15 06:06:24] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:06:24] [ERROR] Failed to connect to liechtenstein
+[2026-05-15 06:06:24] [ERROR] Failure recorded for liechtenstein: connection failed
+[2026-05-15 06:06:24] [ERROR] Total failures: 5/15
+[2026-05-15 06:06:24] [ERROR] Region attempts: 1
+[2026-05-15 06:06:24] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:06:34] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:06:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-brooklyn at 2026-05-15 06:06:34
+[2026-05-15 06:06:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-brooklyn at 2026-05-15 06:06:34
+[2026-05-15 06:06:34] [INFO] Connecting to region: usa-brooklyn
+[2026-05-15 06:06:39] [ERROR] Connection to usa-brooklyn failed with exit code: 2
+[2026-05-15 06:06:39] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:06:39] [ERROR] Failed to connect to usa-brooklyn
+[2026-05-15 06:06:39] [ERROR] Failure recorded for usa-brooklyn: connection failed
+[2026-05-15 06:06:39] [ERROR] Total failures: 6/15
+[2026-05-15 06:06:39] [ERROR] Region attempts: 1
+[2026-05-15 06:06:39] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:06:49] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:06:49] [INFO] [VPN-MONITOR-INIT] Initiating connection to singapore-jurong at 2026-05-15 06:06:49
+[2026-05-15 06:06:49] [INFO] [VPN-MONITOR-INIT] Initiating connection to singapore-jurong at 2026-05-15 06:06:49
+[2026-05-15 06:06:49] [INFO] Connecting to region: singapore-jurong
+[2026-05-15 06:06:54] [ERROR] Connection to singapore-jurong failed with exit code: 2
+[2026-05-15 06:06:54] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:06:54] [ERROR] Failed to connect to singapore-jurong
+[2026-05-15 06:06:54] [ERROR] Failure recorded for singapore-jurong: connection failed
+[2026-05-15 06:06:54] [ERROR] Total failures: 7/15
+[2026-05-15 06:06:55] [ERROR] Region attempts: 1
+[2026-05-15 06:06:55] [WARN] Region blacklisted: singapore-jurong (failures: 3, duration: 3600s)
+[2026-05-15 06:06:55] [WARN] Region blacklisted: singapore-jurong (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:06:55] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:07:06] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:07:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-yokohama at 2026-05-15 06:07:06
+[2026-05-15 06:07:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-yokohama at 2026-05-15 06:07:06
+[2026-05-15 06:07:06] [INFO] Connecting to region: japan-yokohama
+[2026-05-15 06:07:11] [ERROR] Connection to japan-yokohama failed with exit code: 2
+[2026-05-15 06:07:11] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:07:11] [ERROR] Failed to connect to japan-yokohama
+[2026-05-15 06:07:11] [ERROR] Failure recorded for japan-yokohama: connection failed
+[2026-05-15 06:07:11] [ERROR] Total failures: 8/15
+[2026-05-15 06:07:11] [ERROR] Region attempts: 1
+[2026-05-15 06:07:11] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:07:21] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:07:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-15 06:07:21
+[2026-05-15 06:07:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-15 06:07:21
+[2026-05-15 06:07:21] [INFO] Connecting to region: usa-indianapolis
+[2026-05-15 06:07:26] [ERROR] Connection to usa-indianapolis failed with exit code: 2
+[2026-05-15 06:07:26] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:07:26] [ERROR] Failed to connect to usa-indianapolis
+[2026-05-15 06:07:26] [ERROR] Failure recorded for usa-indianapolis: connection failed
+[2026-05-15 06:07:26] [ERROR] Total failures: 9/15
+[2026-05-15 06:07:26] [ERROR] Region attempts: 1
+[2026-05-15 06:07:26] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:07:36] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:07:36] [INFO] [VPN-MONITOR-INIT] Initiating connection to indonesia at 2026-05-15 06:07:36
+[2026-05-15 06:07:36] [INFO] [VPN-MONITOR-INIT] Initiating connection to indonesia at 2026-05-15 06:07:36
+[2026-05-15 06:07:36] [INFO] Connecting to region: indonesia
+[2026-05-15 06:07:41] [ERROR] Connection to indonesia failed with exit code: 2
+[2026-05-15 06:07:41] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:07:41] [ERROR] Failed to connect to indonesia
+[2026-05-15 06:07:41] [ERROR] Failure recorded for indonesia: connection failed
+[2026-05-15 06:07:41] [ERROR] Total failures: 10/15
+[2026-05-15 06:07:41] [ERROR] Region attempts: 1
+[2026-05-15 06:07:41] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:07:51] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:07:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to myanmar at 2026-05-15 06:07:51
+[2026-05-15 06:07:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to myanmar at 2026-05-15 06:07:51
+[2026-05-15 06:07:51] [INFO] Connecting to region: myanmar
+[2026-05-15 06:07:56] [ERROR] Connection to myanmar failed with exit code: 2
+[2026-05-15 06:07:56] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:07:56] [ERROR] Failed to connect to myanmar
+[2026-05-15 06:07:56] [ERROR] Failure recorded for myanmar: connection failed
+[2026-05-15 06:07:56] [ERROR] Total failures: 11/15
+[2026-05-15 06:07:56] [ERROR] Region attempts: 1
+[2026-05-15 06:07:56] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:08:07] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:08:07] [INFO] [VPN-MONITOR-INIT] Initiating connection to colombia at 2026-05-15 06:08:07
+[2026-05-15 06:08:07] [INFO] [VPN-MONITOR-INIT] Initiating connection to colombia at 2026-05-15 06:08:07
+[2026-05-15 06:08:07] [INFO] Connecting to region: colombia
+[2026-05-15 06:08:12] [ERROR] Connection to colombia failed with exit code: 2
+[2026-05-15 06:08:12] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:08:12] [ERROR] Failed to connect to colombia
+[2026-05-15 06:08:12] [ERROR] Failure recorded for colombia: connection failed
+[2026-05-15 06:08:12] [ERROR] Total failures: 12/15
+[2026-05-15 06:08:13] [ERROR] Region attempts: 1
+[2026-05-15 06:08:13] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:08:23] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:08:23] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-seattle at 2026-05-15 06:08:23
+[2026-05-15 06:08:23] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-seattle at 2026-05-15 06:08:23
+[2026-05-15 06:08:23] [INFO] Connecting to region: usa-seattle
+[2026-05-15 06:08:28] [ERROR] Connection to usa-seattle failed with exit code: 2
+[2026-05-15 06:08:28] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:08:28] [ERROR] Failed to connect to usa-seattle
+[2026-05-15 06:08:28] [ERROR] Failure recorded for usa-seattle: connection failed
+[2026-05-15 06:08:28] [ERROR] Total failures: 13/15
+[2026-05-15 06:08:28] [ERROR] Region attempts: 1
+[2026-05-15 06:08:28] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:08:39] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:08:39] [INFO] [VPN-MONITOR-INIT] Initiating connection to puerto-rico at 2026-05-15 06:08:39
+[2026-05-15 06:08:39] [INFO] [VPN-MONITOR-INIT] Initiating connection to puerto-rico at 2026-05-15 06:08:39
+[2026-05-15 06:08:39] [INFO] Connecting to region: puerto-rico
+[2026-05-15 06:08:44] [ERROR] Connection to puerto-rico failed with exit code: 2
+[2026-05-15 06:08:44] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:08:44] [ERROR] Failed to connect to puerto-rico
+[2026-05-15 06:08:44] [ERROR] Failure recorded for puerto-rico: connection failed
+[2026-05-15 06:08:44] [ERROR] Total failures: 14/15
+[2026-05-15 06:08:44] [ERROR] Region attempts: 1
+[2026-05-15 06:08:44] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:08:54] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:08:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to macau at 2026-05-15 06:08:54
+[2026-05-15 06:08:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to macau at 2026-05-15 06:08:54
+[2026-05-15 06:08:54] [INFO] Connecting to region: macau
+[2026-05-15 06:08:59] [ERROR] Connection to macau failed with exit code: 2
+[2026-05-15 06:08:59] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:08:59] [ERROR] Failed to connect to macau
+[2026-05-15 06:08:59] [ERROR] Failure recorded for macau: connection failed
+[2026-05-15 06:08:59] [ERROR] Total failures: 15/15
+[2026-05-15 06:08:59] [ERROR] Region attempts: 1
+[2026-05-15 06:08:59] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:08:59] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:08:59] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:09:09] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:09:09] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:09:09] [INFO] Starting max failures recovery...
+[2026-05-15 06:09:09] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:09:09] [INFO] Resetting network adapters...
+[2026-05-15 06:09:09] [INFO] Starting network adapter reset...
+[2026-05-15 06:09:09] [ERROR] Root privileges required for network reset
+[2026-05-15 06:09:09] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:09:09] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:09:09] [INFO] Max failures recovery completed
+[2026-05-15 06:09:09] [INFO] Failures reset after wait at 2026-05-15 06:09:09
+[2026-05-15 06:09:09] [INFO] [VPN-MONITOR-INIT] Initiating connection to slovenia at 2026-05-15 06:09:09
+[2026-05-15 06:09:09] [INFO] [VPN-MONITOR-INIT] Initiating connection to slovenia at 2026-05-15 06:09:09
+[2026-05-15 06:09:09] [INFO] Connecting to region: slovenia
+[2026-05-15 06:09:14] [ERROR] Connection to slovenia failed with exit code: 2
+[2026-05-15 06:09:14] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:09:14] [ERROR] Failed to connect to slovenia
+[2026-05-15 06:09:14] [ERROR] Failure recorded for slovenia: connection failed
+[2026-05-15 06:09:14] [ERROR] Total failures: 1/15
+[2026-05-15 06:09:14] [ERROR] Region attempts: 1
+[2026-05-15 06:09:14] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:09:25] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:09:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to puerto-rico at 2026-05-15 06:09:25
+[2026-05-15 06:09:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to puerto-rico at 2026-05-15 06:09:25
+[2026-05-15 06:09:25] [INFO] Connecting to region: puerto-rico
+[2026-05-15 06:09:30] [ERROR] Connection to puerto-rico failed with exit code: 2
+[2026-05-15 06:09:31] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:09:31] [ERROR] Failed to connect to puerto-rico
+[2026-05-15 06:09:31] [ERROR] Failure recorded for puerto-rico: connection failed
+[2026-05-15 06:09:31] [ERROR] Total failures: 2/15
+[2026-05-15 06:09:31] [ERROR] Region attempts: 1
+[2026-05-15 06:09:31] [WARN] Region blacklisted: puerto-rico (failures: 3, duration: 3600s)
+[2026-05-15 06:09:31] [WARN] Region blacklisted: puerto-rico (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:09:31] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:09:41] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:09:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-toronto-2 at 2026-05-15 06:09:41
+[2026-05-15 06:09:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-toronto-2 at 2026-05-15 06:09:41
+[2026-05-15 06:09:41] [INFO] Connecting to region: canada-toronto-2
+[2026-05-15 06:09:46] [ERROR] Connection to canada-toronto-2 failed with exit code: 2
+[2026-05-15 06:09:46] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:09:46] [ERROR] Failed to connect to canada-toronto-2
+[2026-05-15 06:09:46] [ERROR] Failure recorded for canada-toronto-2: connection failed
+[2026-05-15 06:09:46] [ERROR] Total failures: 3/15
+[2026-05-15 06:09:46] [ERROR] Region attempts: 1
+[2026-05-15 06:09:46] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:09:56] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:09:56] [INFO] [VPN-MONITOR-INIT] Initiating connection to kazakhstan at 2026-05-15 06:09:56
+[2026-05-15 06:09:56] [INFO] [VPN-MONITOR-INIT] Initiating connection to kazakhstan at 2026-05-15 06:09:56
+[2026-05-15 06:09:56] [INFO] Connecting to region: kazakhstan
+[2026-05-15 06:10:01] [ERROR] Connection to kazakhstan failed with exit code: 2
+[2026-05-15 06:10:01] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:10:01] [ERROR] Failed to connect to kazakhstan
+[2026-05-15 06:10:01] [ERROR] Failure recorded for kazakhstan: connection failed
+[2026-05-15 06:10:01] [ERROR] Total failures: 4/15
+[2026-05-15 06:10:01] [ERROR] Region attempts: 1
+[2026-05-15 06:10:01] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:10:11] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:10:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-little-rock at 2026-05-15 06:10:11
+[2026-05-15 06:10:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-little-rock at 2026-05-15 06:10:11
+[2026-05-15 06:10:11] [INFO] Connecting to region: usa-little-rock
+[2026-05-15 06:10:16] [ERROR] Connection to usa-little-rock failed with exit code: 2
+[2026-05-15 06:10:16] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:10:16] [ERROR] Failed to connect to usa-little-rock
+[2026-05-15 06:10:16] [ERROR] Failure recorded for usa-little-rock: connection failed
+[2026-05-15 06:10:16] [ERROR] Total failures: 5/15
+[2026-05-15 06:10:16] [ERROR] Region attempts: 1
+[2026-05-15 06:10:16] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:10:27] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:10:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-toronto at 2026-05-15 06:10:27
+[2026-05-15 06:10:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-toronto at 2026-05-15 06:10:27
+[2026-05-15 06:10:27] [INFO] Connecting to region: canada-toronto
+[2026-05-15 06:10:32] [ERROR] Connection to canada-toronto failed with exit code: 2
+[2026-05-15 06:10:32] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:10:32] [ERROR] Failed to connect to canada-toronto
+[2026-05-15 06:10:32] [ERROR] Failure recorded for canada-toronto: connection failed
+[2026-05-15 06:10:32] [ERROR] Total failures: 6/15
+[2026-05-15 06:10:32] [ERROR] Region attempts: 1
+[2026-05-15 06:10:32] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:10:42] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:10:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to chile at 2026-05-15 06:10:42
+[2026-05-15 06:10:42] [INFO] [VPN-MONITOR-INIT] Initiating connection to chile at 2026-05-15 06:10:42
+[2026-05-15 06:10:42] [INFO] Connecting to region: chile
+[2026-05-15 06:10:48] [ERROR] Connection to chile failed with exit code: 2
+[2026-05-15 06:10:48] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:10:48] [ERROR] Failed to connect to chile
+[2026-05-15 06:10:48] [ERROR] Failure recorded for chile: connection failed
+[2026-05-15 06:10:48] [ERROR] Total failures: 7/15
+[2026-05-15 06:10:48] [ERROR] Region attempts: 1
+[2026-05-15 06:10:48] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:10:58] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:10:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to netherlands-the-hague at 2026-05-15 06:10:58
+[2026-05-15 06:10:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to netherlands-the-hague at 2026-05-15 06:10:58
+[2026-05-15 06:10:58] [INFO] Connecting to region: netherlands-the-hague
+[2026-05-15 06:11:03] [ERROR] Connection to netherlands-the-hague failed with exit code: 2
+[2026-05-15 06:11:03] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:11:03] [ERROR] Failed to connect to netherlands-the-hague
+[2026-05-15 06:11:03] [ERROR] Failure recorded for netherlands-the-hague: connection failed
+[2026-05-15 06:11:03] [ERROR] Total failures: 8/15
+[2026-05-15 06:11:03] [ERROR] Region attempts: 1
+[2026-05-15 06:11:03] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:11:14] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:11:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to norway at 2026-05-15 06:11:14
+[2026-05-15 06:11:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to norway at 2026-05-15 06:11:14
+[2026-05-15 06:11:14] [INFO] Connecting to region: norway
+[2026-05-15 06:11:19] [ERROR] Connection to norway failed with exit code: 2
+[2026-05-15 06:11:19] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:11:19] [ERROR] Failed to connect to norway
+[2026-05-15 06:11:19] [ERROR] Failure recorded for norway: connection failed
+[2026-05-15 06:11:19] [ERROR] Total failures: 9/15
+[2026-05-15 06:11:19] [ERROR] Region attempts: 1
+[2026-05-15 06:11:19] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:11:29] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:11:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to ghana at 2026-05-15 06:11:29
+[2026-05-15 06:11:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to ghana at 2026-05-15 06:11:29
+[2026-05-15 06:11:29] [INFO] Connecting to region: ghana
+[2026-05-15 06:11:34] [ERROR] Connection to ghana failed with exit code: 2
+[2026-05-15 06:11:34] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:11:34] [ERROR] Failed to connect to ghana
+[2026-05-15 06:11:34] [ERROR] Failure recorded for ghana: connection failed
+[2026-05-15 06:11:34] [ERROR] Total failures: 10/15
+[2026-05-15 06:11:34] [ERROR] Region attempts: 1
+[2026-05-15 06:11:34] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:11:44] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:11:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to finland at 2026-05-15 06:11:44
+[2026-05-15 06:11:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to finland at 2026-05-15 06:11:44
+[2026-05-15 06:11:44] [INFO] Connecting to region: finland
+[2026-05-15 06:11:49] [ERROR] Connection to finland failed with exit code: 2
+[2026-05-15 06:11:49] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:11:49] [ERROR] Failed to connect to finland
+[2026-05-15 06:11:49] [ERROR] Failure recorded for finland: connection failed
+[2026-05-15 06:11:49] [ERROR] Total failures: 11/15
+[2026-05-15 06:11:49] [ERROR] Region attempts: 1
+[2026-05-15 06:11:49] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:12:00] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:12:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-15 06:12:00
+[2026-05-15 06:12:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-15 06:12:00
+[2026-05-15 06:12:01] [INFO] Connecting to region: ukraine
+[2026-05-15 06:12:06] [ERROR] Connection to ukraine failed with exit code: 2
+[2026-05-15 06:12:06] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:12:06] [ERROR] Failed to connect to ukraine
+[2026-05-15 06:12:06] [ERROR] Failure recorded for ukraine: connection failed
+[2026-05-15 06:12:06] [ERROR] Total failures: 12/15
+[2026-05-15 06:12:06] [ERROR] Region attempts: 1
+[2026-05-15 06:12:06] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:12:17] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:12:17] [INFO] [VPN-MONITOR-INIT] Initiating connection to bulgaria at 2026-05-15 06:12:17
+[2026-05-15 06:12:17] [INFO] [VPN-MONITOR-INIT] Initiating connection to bulgaria at 2026-05-15 06:12:17
+[2026-05-15 06:12:17] [INFO] Connecting to region: bulgaria
+[2026-05-15 06:12:22] [ERROR] Connection to bulgaria failed with exit code: 2
+[2026-05-15 06:12:22] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:12:22] [ERROR] Failed to connect to bulgaria
+[2026-05-15 06:12:22] [ERROR] Failure recorded for bulgaria: connection failed
+[2026-05-15 06:12:22] [ERROR] Total failures: 13/15
+[2026-05-15 06:12:22] [ERROR] Region attempts: 1
+[2026-05-15 06:12:22] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:12:32] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:12:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to honduras at 2026-05-15 06:12:32
+[2026-05-15 06:12:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to honduras at 2026-05-15 06:12:32
+[2026-05-15 06:12:32] [INFO] Connecting to region: honduras
+[2026-05-15 06:12:37] [ERROR] Connection to honduras failed with exit code: 2
+[2026-05-15 06:12:37] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:12:37] [ERROR] Failed to connect to honduras
+[2026-05-15 06:12:37] [ERROR] Failure recorded for honduras: connection failed
+[2026-05-15 06:12:37] [ERROR] Total failures: 14/15
+[2026-05-15 06:12:37] [ERROR] Region attempts: 1
+[2026-05-15 06:12:37] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:12:47] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:12:47] [INFO] [VPN-MONITOR-INIT] Initiating connection to greenland at 2026-05-15 06:12:47
+[2026-05-15 06:12:47] [INFO] [VPN-MONITOR-INIT] Initiating connection to greenland at 2026-05-15 06:12:47
+[2026-05-15 06:12:47] [INFO] Connecting to region: greenland
+[2026-05-15 06:12:52] [ERROR] Connection to greenland failed with exit code: 2
+[2026-05-15 06:12:52] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:12:52] [ERROR] Failed to connect to greenland
+[2026-05-15 06:12:52] [ERROR] Failure recorded for greenland: connection failed
+[2026-05-15 06:12:52] [ERROR] Total failures: 15/15
+[2026-05-15 06:12:52] [ERROR] Region attempts: 1
+[2026-05-15 06:12:52] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:12:52] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:12:52] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:13:03] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:13:03] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:13:03] [INFO] Starting max failures recovery...
+[2026-05-15 06:13:03] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:13:03] [INFO] Resetting network adapters...
+[2026-05-15 06:13:03] [INFO] Starting network adapter reset...
+[2026-05-15 06:13:03] [ERROR] Root privileges required for network reset
+[2026-05-15 06:13:03] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:13:03] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:13:03] [INFO] Max failures recovery completed
+[2026-05-15 06:13:03] [INFO] Failures reset after wait at 2026-05-15 06:13:03
+[2026-05-15 06:13:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to netherlands-the-hague at 2026-05-15 06:13:03
+[2026-05-15 06:13:03] [INFO] [VPN-MONITOR-INIT] Initiating connection to netherlands-the-hague at 2026-05-15 06:13:03
+[2026-05-15 06:13:03] [INFO] Connecting to region: netherlands-the-hague
+[2026-05-15 06:13:08] [ERROR] Connection to netherlands-the-hague failed with exit code: 2
+[2026-05-15 06:13:08] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:13:08] [ERROR] Failed to connect to netherlands-the-hague
+[2026-05-15 06:13:08] [ERROR] Failure recorded for netherlands-the-hague: connection failed
+[2026-05-15 06:13:08] [ERROR] Total failures: 1/15
+[2026-05-15 06:13:08] [ERROR] Region attempts: 1
+[2026-05-15 06:13:08] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:13:20] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:13:20] [INFO] [VPN-MONITOR-INIT] Initiating connection to greece at 2026-05-15 06:13:20
+[2026-05-15 06:13:20] [INFO] [VPN-MONITOR-INIT] Initiating connection to greece at 2026-05-15 06:13:20
+[2026-05-15 06:13:20] [INFO] Connecting to region: greece
+[2026-05-15 06:13:25] [ERROR] Connection to greece failed with exit code: 2
+[2026-05-15 06:13:25] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:13:25] [ERROR] Failed to connect to greece
+[2026-05-15 06:13:25] [ERROR] Failure recorded for greece: connection failed
+[2026-05-15 06:13:25] [ERROR] Total failures: 2/15
+[2026-05-15 06:13:25] [ERROR] Region attempts: 1
+[2026-05-15 06:13:25] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:13:35] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:13:35] [INFO] [VPN-MONITOR-INIT] Initiating connection to taiwan-3 at 2026-05-15 06:13:35
+[2026-05-15 06:13:35] [INFO] [VPN-MONITOR-INIT] Initiating connection to taiwan-3 at 2026-05-15 06:13:35
+[2026-05-15 06:13:35] [INFO] Connecting to region: taiwan-3
+[2026-05-15 06:13:40] [ERROR] Connection to taiwan-3 failed with exit code: 2
+[2026-05-15 06:13:40] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:13:40] [ERROR] Failed to connect to taiwan-3
+[2026-05-15 06:13:40] [ERROR] Failure recorded for taiwan-3: connection failed
+[2026-05-15 06:13:40] [ERROR] Total failures: 3/15
+[2026-05-15 06:13:40] [ERROR] Region attempts: 1
+[2026-05-15 06:13:40] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:13:51] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:13:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to sweden at 2026-05-15 06:13:51
+[2026-05-15 06:13:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to sweden at 2026-05-15 06:13:51
+[2026-05-15 06:13:51] [INFO] Connecting to region: sweden
+[2026-05-15 06:13:56] [ERROR] Connection to sweden failed with exit code: 2
+[2026-05-15 06:13:56] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:13:56] [ERROR] Failed to connect to sweden
+[2026-05-15 06:13:56] [ERROR] Failure recorded for sweden: connection failed
+[2026-05-15 06:13:56] [ERROR] Total failures: 4/15
+[2026-05-15 06:13:56] [ERROR] Region attempts: 1
+[2026-05-15 06:13:56] [WARN] Region blacklisted: sweden (failures: 3, duration: 3600s)
+[2026-05-15 06:13:56] [WARN] Region blacklisted: sweden (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:13:56] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:14:06] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:14:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-honolulu at 2026-05-15 06:14:06
+[2026-05-15 06:14:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-honolulu at 2026-05-15 06:14:06
+[2026-05-15 06:14:06] [INFO] Connecting to region: usa-honolulu
+[2026-05-15 06:14:11] [ERROR] Connection to usa-honolulu failed with exit code: 2
+[2026-05-15 06:14:11] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:14:11] [ERROR] Failed to connect to usa-honolulu
+[2026-05-15 06:14:11] [ERROR] Failure recorded for usa-honolulu: connection failed
+[2026-05-15 06:14:11] [ERROR] Total failures: 5/15
+[2026-05-15 06:14:11] [ERROR] Region attempts: 1
+[2026-05-15 06:14:11] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:14:21] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:14:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to spain-madrid at 2026-05-15 06:14:21
+[2026-05-15 06:14:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to spain-madrid at 2026-05-15 06:14:21
+[2026-05-15 06:14:21] [INFO] Connecting to region: spain-madrid
+[2026-05-15 06:14:26] [ERROR] Connection to spain-madrid failed with exit code: 2
+[2026-05-15 06:14:26] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:14:26] [ERROR] Failed to connect to spain-madrid
+[2026-05-15 06:14:26] [ERROR] Failure recorded for spain-madrid: connection failed
+[2026-05-15 06:14:26] [ERROR] Total failures: 6/15
+[2026-05-15 06:14:26] [ERROR] Region attempts: 1
+[2026-05-15 06:14:26] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:14:38] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:14:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to cyprus at 2026-05-15 06:14:38
+[2026-05-15 06:14:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to cyprus at 2026-05-15 06:14:38
+[2026-05-15 06:14:38] [INFO] Connecting to region: cyprus
+[2026-05-15 06:14:43] [ERROR] Connection to cyprus failed with exit code: 2
+[2026-05-15 06:14:43] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:14:43] [ERROR] Failed to connect to cyprus
+[2026-05-15 06:14:43] [ERROR] Failure recorded for cyprus: connection failed
+[2026-05-15 06:14:43] [ERROR] Total failures: 7/15
+[2026-05-15 06:14:43] [ERROR] Region attempts: 1
+[2026-05-15 06:14:43] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:14:53] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:14:53] [INFO] [VPN-MONITOR-INIT] Initiating connection to czech-republic at 2026-05-15 06:14:53
+[2026-05-15 06:14:53] [INFO] [VPN-MONITOR-INIT] Initiating connection to czech-republic at 2026-05-15 06:14:53
+[2026-05-15 06:14:53] [INFO] Connecting to region: czech-republic
+[2026-05-15 06:14:58] [ERROR] Connection to czech-republic failed with exit code: 2
+[2026-05-15 06:14:58] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:14:58] [ERROR] Failed to connect to czech-republic
+[2026-05-15 06:14:58] [ERROR] Failure recorded for czech-republic: connection failed
+[2026-05-15 06:14:58] [ERROR] Total failures: 8/15
+[2026-05-15 06:14:58] [ERROR] Region attempts: 1
+[2026-05-15 06:14:58] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:15:08] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:15:08] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-sydney-2 at 2026-05-15 06:15:08
+[2026-05-15 06:15:08] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-sydney-2 at 2026-05-15 06:15:08
+[2026-05-15 06:15:08] [INFO] Connecting to region: australia-sydney-2
+[2026-05-15 06:15:13] [ERROR] Connection to australia-sydney-2 failed with exit code: 2
+[2026-05-15 06:15:13] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:15:13] [ERROR] Failed to connect to australia-sydney-2
+[2026-05-15 06:15:13] [ERROR] Failure recorded for australia-sydney-2: connection failed
+[2026-05-15 06:15:13] [ERROR] Total failures: 9/15
+[2026-05-15 06:15:13] [ERROR] Region attempts: 1
+[2026-05-15 06:15:13] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:15:23] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:15:23] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-15 06:15:23
+[2026-05-15 06:15:23] [INFO] [VPN-MONITOR-INIT] Initiating connection to ukraine at 2026-05-15 06:15:23
+[2026-05-15 06:15:23] [INFO] Connecting to region: ukraine
+[2026-05-15 06:15:28] [ERROR] Connection to ukraine failed with exit code: 2
+[2026-05-15 06:15:28] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:15:28] [ERROR] Failed to connect to ukraine
+[2026-05-15 06:15:28] [ERROR] Failure recorded for ukraine: connection failed
+[2026-05-15 06:15:28] [ERROR] Total failures: 10/15
+[2026-05-15 06:15:28] [ERROR] Region attempts: 1
+[2026-05-15 06:15:28] [WARN] Region blacklisted: ukraine (failures: 3, duration: 3600s)
+[2026-05-15 06:15:28] [WARN] Region blacklisted: ukraine (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:15:28] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:15:38] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:15:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-anchorage at 2026-05-15 06:15:38
+[2026-05-15 06:15:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-anchorage at 2026-05-15 06:15:38
+[2026-05-15 06:15:38] [INFO] Connecting to region: usa-anchorage
+[2026-05-15 06:15:43] [ERROR] Connection to usa-anchorage failed with exit code: 2
+[2026-05-15 06:15:43] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:15:43] [ERROR] Failed to connect to usa-anchorage
+[2026-05-15 06:15:43] [ERROR] Failure recorded for usa-anchorage: connection failed
+[2026-05-15 06:15:43] [ERROR] Total failures: 11/15
+[2026-05-15 06:15:43] [ERROR] Region attempts: 1
+[2026-05-15 06:15:43] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:15:55] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:15:55] [INFO] [VPN-MONITOR-INIT] Initiating connection to andorra at 2026-05-15 06:15:55
+[2026-05-15 06:15:55] [INFO] [VPN-MONITOR-INIT] Initiating connection to andorra at 2026-05-15 06:15:55
+[2026-05-15 06:15:55] [INFO] Connecting to region: andorra
+[2026-05-15 06:16:00] [ERROR] Connection to andorra failed with exit code: 2
+[2026-05-15 06:16:00] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:16:00] [ERROR] Failed to connect to andorra
+[2026-05-15 06:16:00] [ERROR] Failure recorded for andorra: connection failed
+[2026-05-15 06:16:00] [ERROR] Total failures: 12/15
+[2026-05-15 06:16:00] [ERROR] Region attempts: 1
+[2026-05-15 06:16:00] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:16:11] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:16:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-tampa-1 at 2026-05-15 06:16:11
+[2026-05-15 06:16:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-tampa-1 at 2026-05-15 06:16:11
+[2026-05-15 06:16:11] [INFO] Connecting to region: usa-tampa-1
+[2026-05-15 06:16:16] [ERROR] Connection to usa-tampa-1 failed with exit code: 2
+[2026-05-15 06:16:16] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:16:16] [ERROR] Failed to connect to usa-tampa-1
+[2026-05-15 06:16:16] [ERROR] Failure recorded for usa-tampa-1: connection failed
+[2026-05-15 06:16:16] [ERROR] Total failures: 13/15
+[2026-05-15 06:16:16] [ERROR] Region attempts: 1
+[2026-05-15 06:16:16] [WARN] Region blacklisted: usa-tampa-1 (failures: 3, duration: 3600s)
+[2026-05-15 06:16:16] [WARN] Region blacklisted: usa-tampa-1 (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:16:16] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:16:26] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:16:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami-2 at 2026-05-15 06:16:26
+[2026-05-15 06:16:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-miami-2 at 2026-05-15 06:16:26
+[2026-05-15 06:16:26] [INFO] Connecting to region: usa-miami-2
+[2026-05-15 06:16:31] [ERROR] Connection to usa-miami-2 failed with exit code: 2
+[2026-05-15 06:16:31] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:16:31] [ERROR] Failed to connect to usa-miami-2
+[2026-05-15 06:16:31] [ERROR] Failure recorded for usa-miami-2: connection failed
+[2026-05-15 06:16:31] [ERROR] Total failures: 14/15
+[2026-05-15 06:16:31] [ERROR] Region attempts: 1
+[2026-05-15 06:16:31] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:16:41] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:16:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-midlands at 2026-05-15 06:16:41
+[2026-05-15 06:16:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-midlands at 2026-05-15 06:16:41
+[2026-05-15 06:16:41] [INFO] Connecting to region: uk-midlands
+[2026-05-15 06:16:46] [ERROR] Connection to uk-midlands failed with exit code: 2
+[2026-05-15 06:16:46] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:16:46] [ERROR] Failed to connect to uk-midlands
+[2026-05-15 06:16:46] [ERROR] Failure recorded for uk-midlands: connection failed
+[2026-05-15 06:16:46] [ERROR] Total failures: 15/15
+[2026-05-15 06:16:46] [ERROR] Region attempts: 1
+[2026-05-15 06:16:46] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:16:46] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:16:46] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:16:57] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:16:57] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:16:57] [INFO] Starting max failures recovery...
+[2026-05-15 06:16:57] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:16:57] [INFO] Resetting network adapters...
+[2026-05-15 06:16:57] [INFO] Starting network adapter reset...
+[2026-05-15 06:16:57] [ERROR] Root privileges required for network reset
+[2026-05-15 06:16:57] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:16:57] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:16:57] [INFO] Max failures recovery completed
+[2026-05-15 06:16:57] [INFO] Failures reset after wait at 2026-05-15 06:16:57
+[2026-05-15 06:16:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-marseille at 2026-05-15 06:16:57
+[2026-05-15 06:16:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-marseille at 2026-05-15 06:16:57
+[2026-05-15 06:16:58] [INFO] Connecting to region: france-marseille
+[2026-05-15 06:17:03] [ERROR] Connection to france-marseille failed with exit code: 2
+[2026-05-15 06:17:03] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:17:03] [ERROR] Failed to connect to france-marseille
+[2026-05-15 06:17:03] [ERROR] Failure recorded for france-marseille: connection failed
+[2026-05-15 06:17:03] [ERROR] Total failures: 1/15
+[2026-05-15 06:17:03] [ERROR] Region attempts: 1
+[2026-05-15 06:17:03] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:17:13] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:17:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to italy-naples at 2026-05-15 06:17:13
+[2026-05-15 06:17:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to italy-naples at 2026-05-15 06:17:13
+[2026-05-15 06:17:13] [INFO] Connecting to region: italy-naples
+[2026-05-15 06:17:18] [ERROR] Connection to italy-naples failed with exit code: 2
+[2026-05-15 06:17:18] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:17:18] [ERROR] Failed to connect to italy-naples
+[2026-05-15 06:17:18] [ERROR] Failure recorded for italy-naples: connection failed
+[2026-05-15 06:17:18] [ERROR] Total failures: 2/15
+[2026-05-15 06:17:18] [ERROR] Region attempts: 1
+[2026-05-15 06:17:18] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:17:28] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:17:28] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-3 at 2026-05-15 06:17:28
+[2026-05-15 06:17:28] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-los-angeles-3 at 2026-05-15 06:17:28
+[2026-05-15 06:17:28] [INFO] Connecting to region: usa-los-angeles-3
+[2026-05-15 06:17:33] [ERROR] Connection to usa-los-angeles-3 failed with exit code: 2
+[2026-05-15 06:17:33] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:17:33] [ERROR] Failed to connect to usa-los-angeles-3
+[2026-05-15 06:17:33] [ERROR] Failure recorded for usa-los-angeles-3: connection failed
+[2026-05-15 06:17:33] [ERROR] Total failures: 3/15
+[2026-05-15 06:17:33] [ERROR] Region attempts: 1
+[2026-05-15 06:17:33] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:17:43] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:17:43] [INFO] [VPN-MONITOR-INIT] Initiating connection to monaco at 2026-05-15 06:17:43
+[2026-05-15 06:17:43] [INFO] [VPN-MONITOR-INIT] Initiating connection to monaco at 2026-05-15 06:17:43
+[2026-05-15 06:17:43] [INFO] Connecting to region: monaco
+[2026-05-15 06:17:48] [ERROR] Connection to monaco failed with exit code: 2
+[2026-05-15 06:17:48] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:17:48] [ERROR] Failed to connect to monaco
+[2026-05-15 06:17:48] [ERROR] Failure recorded for monaco: connection failed
+[2026-05-15 06:17:48] [ERROR] Total failures: 4/15
+[2026-05-15 06:17:48] [ERROR] Region attempts: 1
+[2026-05-15 06:17:48] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:17:58] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:17:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil-2 at 2026-05-15 06:17:58
+[2026-05-15 06:17:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil-2 at 2026-05-15 06:17:58
+[2026-05-15 06:17:58] [INFO] Connecting to region: brazil-2
+[2026-05-15 06:18:03] [ERROR] Connection to brazil-2 failed with exit code: 2
+[2026-05-15 06:18:03] [ERROR] Output: Timed out after 5.003 sec
+[2026-05-15 06:18:03] [ERROR] Failed to connect to brazil-2
+[2026-05-15 06:18:03] [ERROR] Failure recorded for brazil-2: connection failed
+[2026-05-15 06:18:03] [ERROR] Total failures: 5/15
+[2026-05-15 06:18:03] [ERROR] Region attempts: 1
+[2026-05-15 06:18:03] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:18:13] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:18:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to taiwan-3 at 2026-05-15 06:18:14
+[2026-05-15 06:18:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to taiwan-3 at 2026-05-15 06:18:14
+[2026-05-15 06:18:14] [INFO] Connecting to region: taiwan-3
+[2026-05-15 06:18:19] [ERROR] Connection to taiwan-3 failed with exit code: 2
+[2026-05-15 06:18:19] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:18:19] [ERROR] Failed to connect to taiwan-3
+[2026-05-15 06:18:19] [ERROR] Failure recorded for taiwan-3: connection failed
+[2026-05-15 06:18:19] [ERROR] Total failures: 6/15
+[2026-05-15 06:18:19] [ERROR] Region attempts: 1
+[2026-05-15 06:18:19] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:18:29] [ERROR] Failed to get connection state: Timed out after 5.041 sec
+[2026-05-15 06:18:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-osaka at 2026-05-15 06:18:29
+[2026-05-15 06:18:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-osaka at 2026-05-15 06:18:29
+[2026-05-15 06:18:29] [INFO] Connecting to region: japan-osaka
+[2026-05-15 06:18:34] [ERROR] Connection to japan-osaka failed with exit code: 2
+[2026-05-15 06:18:34] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:18:34] [ERROR] Failed to connect to japan-osaka
+[2026-05-15 06:18:34] [ERROR] Failure recorded for japan-osaka: connection failed
+[2026-05-15 06:18:34] [ERROR] Total failures: 7/15
+[2026-05-15 06:18:34] [ERROR] Region attempts: 1
+[2026-05-15 06:18:34] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:18:44] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:18:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to isle-of-man at 2026-05-15 06:18:44
+[2026-05-15 06:18:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to isle-of-man at 2026-05-15 06:18:44
+[2026-05-15 06:18:44] [INFO] Connecting to region: isle-of-man
+[2026-05-15 06:18:49] [ERROR] Connection to isle-of-man failed with exit code: 2
+[2026-05-15 06:18:49] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:18:49] [ERROR] Failed to connect to isle-of-man
+[2026-05-15 06:18:49] [ERROR] Failure recorded for isle-of-man: connection failed
+[2026-05-15 06:18:49] [ERROR] Total failures: 8/15
+[2026-05-15 06:18:49] [ERROR] Region attempts: 1
+[2026-05-15 06:18:49] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:18:59] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:18:59] [INFO] [VPN-MONITOR-INIT] Initiating connection to croatia at 2026-05-15 06:18:59
+[2026-05-15 06:18:59] [INFO] [VPN-MONITOR-INIT] Initiating connection to croatia at 2026-05-15 06:18:59
+[2026-05-15 06:18:59] [INFO] Connecting to region: croatia
+[2026-05-15 06:19:04] [ERROR] Connection to croatia failed with exit code: 2
+[2026-05-15 06:19:04] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:19:04] [ERROR] Failed to connect to croatia
+[2026-05-15 06:19:04] [ERROR] Failure recorded for croatia: connection failed
+[2026-05-15 06:19:04] [ERROR] Total failures: 9/15
+[2026-05-15 06:19:04] [ERROR] Region attempts: 1
+[2026-05-15 06:19:04] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:19:14] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:19:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland-2 at 2026-05-15 06:19:14
+[2026-05-15 06:19:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to switzerland-2 at 2026-05-15 06:19:14
+[2026-05-15 06:19:14] [INFO] Connecting to region: switzerland-2
+[2026-05-15 06:19:20] [ERROR] Connection to switzerland-2 failed with exit code: 2
+[2026-05-15 06:19:20] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:19:20] [ERROR] Failed to connect to switzerland-2
+[2026-05-15 06:19:20] [ERROR] Failure recorded for switzerland-2: connection failed
+[2026-05-15 06:19:20] [ERROR] Total failures: 10/15
+[2026-05-15 06:19:20] [ERROR] Region attempts: 1
+[2026-05-15 06:19:20] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:19:30] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:19:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to north-macedonia at 2026-05-15 06:19:30
+[2026-05-15 06:19:30] [INFO] [VPN-MONITOR-INIT] Initiating connection to north-macedonia at 2026-05-15 06:19:30
+[2026-05-15 06:19:30] [INFO] Connecting to region: north-macedonia
+[2026-05-15 06:19:35] [ERROR] Connection to north-macedonia failed with exit code: 2
+[2026-05-15 06:19:35] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:19:35] [ERROR] Failed to connect to north-macedonia
+[2026-05-15 06:19:35] [ERROR] Failure recorded for north-macedonia: connection failed
+[2026-05-15 06:19:35] [ERROR] Total failures: 11/15
+[2026-05-15 06:19:35] [ERROR] Region attempts: 1
+[2026-05-15 06:19:35] [WARN] Region blacklisted: north-macedonia (failures: 3, duration: 3600s)
+[2026-05-15 06:19:35] [WARN] Region blacklisted: north-macedonia (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:19:35] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:19:45] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:19:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-1 at 2026-05-15 06:19:45
+[2026-05-15 06:19:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-1 at 2026-05-15 06:19:45
+[2026-05-15 06:19:45] [INFO] Connecting to region: usa-new-jersey-1
+[2026-05-15 06:19:50] [ERROR] Connection to usa-new-jersey-1 failed with exit code: 2
+[2026-05-15 06:19:50] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:19:50] [ERROR] Failed to connect to usa-new-jersey-1
+[2026-05-15 06:19:50] [ERROR] Failure recorded for usa-new-jersey-1: connection failed
+[2026-05-15 06:19:50] [ERROR] Total failures: 12/15
+[2026-05-15 06:19:50] [ERROR] Region attempts: 1
+[2026-05-15 06:19:50] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:20:00] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:20:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-honolulu at 2026-05-15 06:20:00
+[2026-05-15 06:20:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-honolulu at 2026-05-15 06:20:00
+[2026-05-15 06:20:00] [INFO] Connecting to region: usa-honolulu
+[2026-05-15 06:20:05] [ERROR] Connection to usa-honolulu failed with exit code: 2
+[2026-05-15 06:20:05] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:20:05] [ERROR] Failed to connect to usa-honolulu
+[2026-05-15 06:20:05] [ERROR] Failure recorded for usa-honolulu: connection failed
+[2026-05-15 06:20:05] [ERROR] Total failures: 13/15
+[2026-05-15 06:20:05] [ERROR] Region attempts: 1
+[2026-05-15 06:20:05] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:20:16] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:20:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to nepal at 2026-05-15 06:20:16
+[2026-05-15 06:20:16] [INFO] [VPN-MONITOR-INIT] Initiating connection to nepal at 2026-05-15 06:20:16
+[2026-05-15 06:20:16] [INFO] Connecting to region: nepal
+[2026-05-15 06:20:21] [ERROR] Connection to nepal failed with exit code: 2
+[2026-05-15 06:20:21] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:20:21] [ERROR] Failed to connect to nepal
+[2026-05-15 06:20:21] [ERROR] Failure recorded for nepal: connection failed
+[2026-05-15 06:20:21] [ERROR] Total failures: 14/15
+[2026-05-15 06:20:21] [ERROR] Region attempts: 1
+[2026-05-15 06:20:21] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:20:32] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:20:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-providence at 2026-05-15 06:20:32
+[2026-05-15 06:20:32] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-providence at 2026-05-15 06:20:32
+[2026-05-15 06:20:32] [INFO] Connecting to region: usa-providence
+[2026-05-15 06:20:37] [ERROR] Connection to usa-providence failed with exit code: 2
+[2026-05-15 06:20:37] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:20:37] [ERROR] Failed to connect to usa-providence
+[2026-05-15 06:20:37] [ERROR] Failure recorded for usa-providence: connection failed
+[2026-05-15 06:20:37] [ERROR] Total failures: 15/15
+[2026-05-15 06:20:37] [ERROR] Region attempts: 1
+[2026-05-15 06:20:37] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:20:37] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:20:37] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:20:47] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:20:47] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:20:47] [INFO] Starting max failures recovery...
+[2026-05-15 06:20:47] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:20:47] [INFO] Resetting network adapters...
+[2026-05-15 06:20:47] [INFO] Starting network adapter reset...
+[2026-05-15 06:20:47] [ERROR] Root privileges required for network reset
+[2026-05-15 06:20:47] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:20:47] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:20:47] [INFO] Max failures recovery completed
+[2026-05-15 06:20:47] [INFO] Failures reset after wait at 2026-05-15 06:20:47
+[2026-05-15 06:20:47] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-denver at 2026-05-15 06:20:47
+[2026-05-15 06:20:47] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-denver at 2026-05-15 06:20:47
+[2026-05-15 06:20:47] [INFO] Connecting to region: usa-denver
+[2026-05-15 06:20:52] [ERROR] Connection to usa-denver failed with exit code: 2
+[2026-05-15 06:20:52] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:20:52] [ERROR] Failed to connect to usa-denver
+[2026-05-15 06:20:52] [ERROR] Failure recorded for usa-denver: connection failed
+[2026-05-15 06:20:52] [ERROR] Total failures: 1/15
+[2026-05-15 06:20:52] [ERROR] Region attempts: 1
+[2026-05-15 06:20:52] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:21:02] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:21:02] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-philadelphia at 2026-05-15 06:21:02
+[2026-05-15 06:21:02] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-philadelphia at 2026-05-15 06:21:02
+[2026-05-15 06:21:02] [INFO] Connecting to region: usa-philadelphia
+[2026-05-15 06:21:07] [ERROR] Connection to usa-philadelphia failed with exit code: 2
+[2026-05-15 06:21:07] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:21:07] [ERROR] Failed to connect to usa-philadelphia
+[2026-05-15 06:21:07] [ERROR] Failure recorded for usa-philadelphia: connection failed
+[2026-05-15 06:21:07] [ERROR] Total failures: 2/15
+[2026-05-15 06:21:07] [ERROR] Region attempts: 1
+[2026-05-15 06:21:07] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:21:18] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:21:18] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-tokyo at 2026-05-15 06:21:18
+[2026-05-15 06:21:18] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-tokyo at 2026-05-15 06:21:18
+[2026-05-15 06:21:18] [INFO] Connecting to region: japan-tokyo
+[2026-05-15 06:21:23] [ERROR] Connection to japan-tokyo failed with exit code: 2
+[2026-05-15 06:21:23] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:21:23] [ERROR] Failed to connect to japan-tokyo
+[2026-05-15 06:21:23] [ERROR] Failure recorded for japan-tokyo: connection failed
+[2026-05-15 06:21:23] [ERROR] Total failures: 3/15
+[2026-05-15 06:21:23] [ERROR] Region attempts: 1
+[2026-05-15 06:21:23] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:21:34] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:21:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to poland at 2026-05-15 06:21:34
+[2026-05-15 06:21:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to poland at 2026-05-15 06:21:34
+[2026-05-15 06:21:34] [INFO] Connecting to region: poland
+[2026-05-15 06:21:39] [ERROR] Connection to poland failed with exit code: 2
+[2026-05-15 06:21:39] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:21:39] [ERROR] Failed to connect to poland
+[2026-05-15 06:21:39] [ERROR] Failure recorded for poland: connection failed
+[2026-05-15 06:21:39] [ERROR] Total failures: 4/15
+[2026-05-15 06:21:39] [ERROR] Region attempts: 1
+[2026-05-15 06:21:39] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:21:49] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:21:49] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-frankfurt-1 at 2026-05-15 06:21:49
+[2026-05-15 06:21:49] [INFO] [VPN-MONITOR-INIT] Initiating connection to germany-frankfurt-1 at 2026-05-15 06:21:49
+[2026-05-15 06:21:49] [INFO] Connecting to region: germany-frankfurt-1
+[2026-05-15 06:21:54] [ERROR] Connection to germany-frankfurt-1 failed with exit code: 2
+[2026-05-15 06:21:54] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:21:54] [ERROR] Failed to connect to germany-frankfurt-1
+[2026-05-15 06:21:54] [ERROR] Failure recorded for germany-frankfurt-1: connection failed
+[2026-05-15 06:21:54] [ERROR] Total failures: 5/15
+[2026-05-15 06:21:54] [ERROR] Region attempts: 1
+[2026-05-15 06:21:54] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:22:04] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:22:04] [INFO] [VPN-MONITOR-INIT] Initiating connection to macau at 2026-05-15 06:22:04
+[2026-05-15 06:22:04] [INFO] [VPN-MONITOR-INIT] Initiating connection to macau at 2026-05-15 06:22:04
+[2026-05-15 06:22:04] [INFO] Connecting to region: macau
+[2026-05-15 06:22:09] [ERROR] Connection to macau failed with exit code: 2
+[2026-05-15 06:22:09] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:22:09] [ERROR] Failed to connect to macau
+[2026-05-15 06:22:09] [ERROR] Failure recorded for macau: connection failed
+[2026-05-15 06:22:09] [ERROR] Total failures: 6/15
+[2026-05-15 06:22:09] [ERROR] Region attempts: 1
+[2026-05-15 06:22:09] [WARN] Region blacklisted: macau (failures: 3, duration: 3600s)
+[2026-05-15 06:22:09] [WARN] Region blacklisted: macau (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:22:09] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:22:19] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:22:19] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-1 at 2026-05-15 06:22:19
+[2026-05-15 06:22:19] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-1 at 2026-05-15 06:22:19
+[2026-05-15 06:22:19] [INFO] Connecting to region: hong-kong-1
+[2026-05-15 06:22:24] [ERROR] Connection to hong-kong-1 failed with exit code: 2
+[2026-05-15 06:22:24] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:22:24] [ERROR] Failed to connect to hong-kong-1
+[2026-05-15 06:22:24] [ERROR] Failure recorded for hong-kong-1: connection failed
+[2026-05-15 06:22:24] [ERROR] Total failures: 7/15
+[2026-05-15 06:22:24] [ERROR] Region attempts: 1
+[2026-05-15 06:22:24] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:22:34] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:22:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-adelaide at 2026-05-15 06:22:34
+[2026-05-15 06:22:34] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-adelaide at 2026-05-15 06:22:34
+[2026-05-15 06:22:34] [INFO] Connecting to region: australia-adelaide
+[2026-05-15 06:22:40] [ERROR] Connection to australia-adelaide failed with exit code: 2
+[2026-05-15 06:22:40] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:22:40] [ERROR] Failed to connect to australia-adelaide
+[2026-05-15 06:22:40] [ERROR] Failure recorded for australia-adelaide: connection failed
+[2026-05-15 06:22:40] [ERROR] Total failures: 8/15
+[2026-05-15 06:22:40] [ERROR] Region attempts: 1
+[2026-05-15 06:22:40] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:22:51] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:22:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-manchester at 2026-05-15 06:22:51
+[2026-05-15 06:22:51] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-manchester at 2026-05-15 06:22:51
+[2026-05-15 06:22:51] [INFO] Connecting to region: usa-manchester
+[2026-05-15 06:22:56] [ERROR] Connection to usa-manchester failed with exit code: 2
+[2026-05-15 06:22:56] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:22:56] [ERROR] Failed to connect to usa-manchester
+[2026-05-15 06:22:56] [ERROR] Failure recorded for usa-manchester: connection failed
+[2026-05-15 06:22:56] [ERROR] Total failures: 9/15
+[2026-05-15 06:22:56] [ERROR] Region attempts: 1
+[2026-05-15 06:22:56] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:23:06] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:23:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to hungary at 2026-05-15 06:23:06
+[2026-05-15 06:23:06] [INFO] [VPN-MONITOR-INIT] Initiating connection to hungary at 2026-05-15 06:23:06
+[2026-05-15 06:23:06] [INFO] Connecting to region: hungary
+[2026-05-15 06:23:11] [ERROR] Connection to hungary failed with exit code: 2
+[2026-05-15 06:23:11] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:23:11] [ERROR] Failed to connect to hungary
+[2026-05-15 06:23:11] [ERROR] Failure recorded for hungary: connection failed
+[2026-05-15 06:23:11] [ERROR] Total failures: 10/15
+[2026-05-15 06:23:11] [ERROR] Region attempts: 1
+[2026-05-15 06:23:11] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:23:21] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:23:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to albania at 2026-05-15 06:23:21
+[2026-05-15 06:23:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to albania at 2026-05-15 06:23:21
+[2026-05-15 06:23:21] [INFO] Connecting to region: albania
+[2026-05-15 06:23:26] [ERROR] Connection to albania failed with exit code: 2
+[2026-05-15 06:23:26] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:23:26] [ERROR] Failed to connect to albania
+[2026-05-15 06:23:26] [ERROR] Failure recorded for albania: connection failed
+[2026-05-15 06:23:26] [ERROR] Total failures: 11/15
+[2026-05-15 06:23:26] [ERROR] Region attempts: 1
+[2026-05-15 06:23:26] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:23:36] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:23:36] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-sydney-2 at 2026-05-15 06:23:36
+[2026-05-15 06:23:36] [INFO] [VPN-MONITOR-INIT] Initiating connection to australia-sydney-2 at 2026-05-15 06:23:36
+[2026-05-15 06:23:36] [INFO] Connecting to region: australia-sydney-2
+[2026-05-15 06:23:41] [ERROR] Connection to australia-sydney-2 failed with exit code: 2
+[2026-05-15 06:23:41] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:23:42] [ERROR] Failed to connect to australia-sydney-2
+[2026-05-15 06:23:42] [ERROR] Failure recorded for australia-sydney-2: connection failed
+[2026-05-15 06:23:42] [ERROR] Total failures: 12/15
+[2026-05-15 06:23:42] [ERROR] Region attempts: 1
+[2026-05-15 06:23:42] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:23:52] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:23:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-docklands at 2026-05-15 06:23:52
+[2026-05-15 06:23:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to uk-docklands at 2026-05-15 06:23:52
+[2026-05-15 06:23:52] [INFO] Connecting to region: uk-docklands
+[2026-05-15 06:23:57] [ERROR] Connection to uk-docklands failed with exit code: 2
+[2026-05-15 06:23:57] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:23:57] [ERROR] Failed to connect to uk-docklands
+[2026-05-15 06:23:57] [ERROR] Failure recorded for uk-docklands: connection failed
+[2026-05-15 06:23:57] [ERROR] Total failures: 13/15
+[2026-05-15 06:23:57] [ERROR] Region attempts: 1
+[2026-05-15 06:23:57] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:24:07] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:24:07] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-singapore) at 2026-05-15 06:24:07
+[2026-05-15 06:24:07] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-singapore) at 2026-05-15 06:24:07
+[2026-05-15 06:24:07] [INFO] Connecting to region: india-(via-singapore)
+[2026-05-15 06:24:12] [ERROR] Connection to india-(via-singapore) failed with exit code: 2
+[2026-05-15 06:24:12] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:24:12] [ERROR] Failed to connect to india-(via-singapore)
+[2026-05-15 06:24:12] [ERROR] Failure recorded for india-(via-singapore): connection failed
+[2026-05-15 06:24:12] [ERROR] Total failures: 14/15
+[2026-05-15 06:24:12] [ERROR] Region attempts: 1
+[2026-05-15 06:24:12] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:24:22] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:24:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-2 at 2026-05-15 06:24:22
+[2026-05-15 06:24:22] [INFO] [VPN-MONITOR-INIT] Initiating connection to hong-kong-2 at 2026-05-15 06:24:22
+[2026-05-15 06:24:22] [INFO] Connecting to region: hong-kong-2
+[2026-05-15 06:24:27] [ERROR] Connection to hong-kong-2 failed with exit code: 2
+[2026-05-15 06:24:27] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:24:27] [ERROR] Failed to connect to hong-kong-2
+[2026-05-15 06:24:27] [ERROR] Failure recorded for hong-kong-2: connection failed
+[2026-05-15 06:24:27] [ERROR] Total failures: 15/15
+[2026-05-15 06:24:27] [ERROR] Region attempts: 1
+[2026-05-15 06:24:27] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:24:27] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:24:27] [WARN] Region blacklisted: hong-kong-2 (failures: 3, duration: 3600s)
+[2026-05-15 06:24:27] [WARN] Region blacklisted: hong-kong-2 (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:24:27] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:24:37] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:24:37] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:24:37] [INFO] Starting max failures recovery...
+[2026-05-15 06:24:37] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:24:37] [INFO] Resetting network adapters...
+[2026-05-15 06:24:37] [INFO] Starting network adapter reset...
+[2026-05-15 06:24:37] [ERROR] Root privileges required for network reset
+[2026-05-15 06:24:37] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:24:37] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:24:37] [INFO] Max failures recovery completed
+[2026-05-15 06:24:37] [INFO] Failures reset after wait at 2026-05-15 06:24:37
+[2026-05-15 06:24:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to malta at 2026-05-15 06:24:37
+[2026-05-15 06:24:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to malta at 2026-05-15 06:24:37
+[2026-05-15 06:24:37] [INFO] Connecting to region: malta
+[2026-05-15 06:24:42] [ERROR] Connection to malta failed with exit code: 2
+[2026-05-15 06:24:42] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:24:42] [ERROR] Failed to connect to malta
+[2026-05-15 06:24:43] [ERROR] Failure recorded for malta: connection failed
+[2026-05-15 06:24:43] [ERROR] Total failures: 1/15
+[2026-05-15 06:24:43] [ERROR] Region attempts: 1
+[2026-05-15 06:24:43] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:24:54] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:24:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to netherlands-the-hague at 2026-05-15 06:24:54
+[2026-05-15 06:24:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to netherlands-the-hague at 2026-05-15 06:24:54
+[2026-05-15 06:24:54] [INFO] Connecting to region: netherlands-the-hague
+[2026-05-15 06:24:59] [ERROR] Connection to netherlands-the-hague failed with exit code: 2
+[2026-05-15 06:24:59] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:24:59] [ERROR] Failed to connect to netherlands-the-hague
+[2026-05-15 06:24:59] [ERROR] Failure recorded for netherlands-the-hague: connection failed
+[2026-05-15 06:24:59] [ERROR] Total failures: 2/15
+[2026-05-15 06:24:59] [ERROR] Region attempts: 1
+[2026-05-15 06:24:59] [WARN] Region blacklisted: netherlands-the-hague (failures: 3, duration: 3600s)
+[2026-05-15 06:24:59] [WARN] Region blacklisted: netherlands-the-hague (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:24:59] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:25:10] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:25:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-alsace at 2026-05-15 06:25:10
+[2026-05-15 06:25:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-alsace at 2026-05-15 06:25:10
+[2026-05-15 06:25:10] [INFO] Connecting to region: france-alsace
+[2026-05-15 06:25:15] [ERROR] Connection to france-alsace failed with exit code: 2
+[2026-05-15 06:25:15] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:25:15] [ERROR] Failed to connect to france-alsace
+[2026-05-15 06:25:15] [ERROR] Failure recorded for france-alsace: connection failed
+[2026-05-15 06:25:15] [ERROR] Total failures: 3/15
+[2026-05-15 06:25:15] [ERROR] Region attempts: 1
+[2026-05-15 06:25:15] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:25:25] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:25:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-singapore) at 2026-05-15 06:25:25
+[2026-05-15 06:25:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-singapore) at 2026-05-15 06:25:25
+[2026-05-15 06:25:25] [INFO] Connecting to region: india-(via-singapore)
+[2026-05-15 06:25:30] [ERROR] Connection to india-(via-singapore) failed with exit code: 2
+[2026-05-15 06:25:30] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:25:30] [ERROR] Failed to connect to india-(via-singapore)
+[2026-05-15 06:25:30] [ERROR] Failure recorded for india-(via-singapore): connection failed
+[2026-05-15 06:25:30] [ERROR] Total failures: 4/15
+[2026-05-15 06:25:30] [ERROR] Region attempts: 1
+[2026-05-15 06:25:30] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:25:41] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:25:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil at 2026-05-15 06:25:41
+[2026-05-15 06:25:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to brazil at 2026-05-15 06:25:41
+[2026-05-15 06:25:41] [INFO] Connecting to region: brazil
+[2026-05-15 06:25:46] [ERROR] Connection to brazil failed with exit code: 2
+[2026-05-15 06:25:46] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:25:46] [ERROR] Failed to connect to brazil
+[2026-05-15 06:25:46] [ERROR] Failure recorded for brazil: connection failed
+[2026-05-15 06:25:46] [ERROR] Total failures: 5/15
+[2026-05-15 06:25:46] [ERROR] Region attempts: 1
+[2026-05-15 06:25:47] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:25:57] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:25:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to trinidad-and-tobago at 2026-05-15 06:25:57
+[2026-05-15 06:25:57] [INFO] [VPN-MONITOR-INIT] Initiating connection to trinidad-and-tobago at 2026-05-15 06:25:57
+[2026-05-15 06:25:57] [INFO] Connecting to region: trinidad-and-tobago
+[2026-05-15 06:26:02] [ERROR] Connection to trinidad-and-tobago failed with exit code: 2
+[2026-05-15 06:26:02] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:26:02] [ERROR] Failed to connect to trinidad-and-tobago
+[2026-05-15 06:26:02] [ERROR] Failure recorded for trinidad-and-tobago: connection failed
+[2026-05-15 06:26:02] [ERROR] Total failures: 6/15
+[2026-05-15 06:26:02] [ERROR] Region attempts: 1
+[2026-05-15 06:26:02] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:26:13] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:26:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-tokyo at 2026-05-15 06:26:13
+[2026-05-15 06:26:13] [INFO] [VPN-MONITOR-INIT] Initiating connection to japan-tokyo at 2026-05-15 06:26:13
+[2026-05-15 06:26:13] [INFO] Connecting to region: japan-tokyo
+[2026-05-15 06:26:18] [ERROR] Connection to japan-tokyo failed with exit code: 2
+[2026-05-15 06:26:18] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:26:18] [ERROR] Failed to connect to japan-tokyo
+[2026-05-15 06:26:18] [ERROR] Failure recorded for japan-tokyo: connection failed
+[2026-05-15 06:26:18] [ERROR] Total failures: 7/15
+[2026-05-15 06:26:18] [ERROR] Region attempts: 1
+[2026-05-15 06:26:18] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:26:29] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:26:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-uk) at 2026-05-15 06:26:29
+[2026-05-15 06:26:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to india-(via-uk) at 2026-05-15 06:26:29
+[2026-05-15 06:26:29] [INFO] Connecting to region: india-(via-uk)
+[2026-05-15 06:26:34] [ERROR] Connection to india-(via-uk) failed with exit code: 2
+[2026-05-15 06:26:34] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:26:34] [ERROR] Failed to connect to india-(via-uk)
+[2026-05-15 06:26:34] [ERROR] Failure recorded for india-(via-uk): connection failed
+[2026-05-15 06:26:34] [ERROR] Total failures: 8/15
+[2026-05-15 06:26:34] [ERROR] Region attempts: 1
+[2026-05-15 06:26:34] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:26:44] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:26:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to portugal at 2026-05-15 06:26:44
+[2026-05-15 06:26:44] [INFO] [VPN-MONITOR-INIT] Initiating connection to portugal at 2026-05-15 06:26:44
+[2026-05-15 06:26:44] [INFO] Connecting to region: portugal
+[2026-05-15 06:26:49] [ERROR] Connection to portugal failed with exit code: 2
+[2026-05-15 06:26:49] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:26:49] [ERROR] Failed to connect to portugal
+[2026-05-15 06:26:49] [ERROR] Failure recorded for portugal: connection failed
+[2026-05-15 06:26:49] [ERROR] Total failures: 9/15
+[2026-05-15 06:26:49] [ERROR] Region attempts: 1
+[2026-05-15 06:26:49] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:27:00] [ERROR] Failed to get connection state: Timed out after 5.037 sec
+[2026-05-15 06:27:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-bridgeport at 2026-05-15 06:27:00
+[2026-05-15 06:27:00] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-bridgeport at 2026-05-15 06:27:00
+[2026-05-15 06:27:00] [INFO] Connecting to region: usa-bridgeport
+[2026-05-15 06:27:05] [ERROR] Connection to usa-bridgeport failed with exit code: 2
+[2026-05-15 06:27:05] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:27:05] [ERROR] Failed to connect to usa-bridgeport
+[2026-05-15 06:27:05] [ERROR] Failure recorded for usa-bridgeport: connection failed
+[2026-05-15 06:27:05] [ERROR] Total failures: 10/15
+[2026-05-15 06:27:05] [ERROR] Region attempts: 1
+[2026-05-15 06:27:05] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:27:15] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:27:15] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-phoenix at 2026-05-15 06:27:15
+[2026-05-15 06:27:15] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-phoenix at 2026-05-15 06:27:15
+[2026-05-15 06:27:15] [INFO] Connecting to region: usa-phoenix
+[2026-05-15 06:27:20] [ERROR] Connection to usa-phoenix failed with exit code: 2
+[2026-05-15 06:27:20] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:27:20] [ERROR] Failed to connect to usa-phoenix
+[2026-05-15 06:27:20] [ERROR] Failure recorded for usa-phoenix: connection failed
+[2026-05-15 06:27:20] [ERROR] Total failures: 11/15
+[2026-05-15 06:27:20] [ERROR] Region attempts: 1
+[2026-05-15 06:27:20] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:27:31] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:27:31] [INFO] [VPN-MONITOR-INIT] Initiating connection to iceland at 2026-05-15 06:27:31
+[2026-05-15 06:27:31] [INFO] [VPN-MONITOR-INIT] Initiating connection to iceland at 2026-05-15 06:27:31
+[2026-05-15 06:27:31] [INFO] Connecting to region: iceland
+[2026-05-15 06:27:36] [ERROR] Connection to iceland failed with exit code: 2
+[2026-05-15 06:27:36] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:27:36] [ERROR] Failed to connect to iceland
+[2026-05-15 06:27:36] [ERROR] Failure recorded for iceland: connection failed
+[2026-05-15 06:27:36] [ERROR] Total failures: 12/15
+[2026-05-15 06:27:36] [ERROR] Region attempts: 1
+[2026-05-15 06:27:36] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:27:46] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:27:46] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-15 06:27:46
+[2026-05-15 06:27:46] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-indianapolis at 2026-05-15 06:27:46
+[2026-05-15 06:27:46] [INFO] Connecting to region: usa-indianapolis
+[2026-05-15 06:27:51] [ERROR] Connection to usa-indianapolis failed with exit code: 2
+[2026-05-15 06:27:51] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:27:51] [ERROR] Failed to connect to usa-indianapolis
+[2026-05-15 06:27:51] [ERROR] Failure recorded for usa-indianapolis: connection failed
+[2026-05-15 06:27:51] [ERROR] Total failures: 13/15
+[2026-05-15 06:27:51] [ERROR] Region attempts: 1
+[2026-05-15 06:27:51] [WARN] Region blacklisted: usa-indianapolis (failures: 3, duration: 3600s)
+[2026-05-15 06:27:51] [WARN] Region blacklisted: usa-indianapolis (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:27:51] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:28:01] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:28:02] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-honolulu at 2026-05-15 06:28:02
+[2026-05-15 06:28:02] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-honolulu at 2026-05-15 06:28:02
+[2026-05-15 06:28:02] [INFO] Connecting to region: usa-honolulu
+[2026-05-15 06:28:07] [ERROR] Connection to usa-honolulu failed with exit code: 2
+[2026-05-15 06:28:07] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:28:07] [ERROR] Failed to connect to usa-honolulu
+[2026-05-15 06:28:07] [ERROR] Failure recorded for usa-honolulu: connection failed
+[2026-05-15 06:28:07] [ERROR] Total failures: 14/15
+[2026-05-15 06:28:07] [ERROR] Region attempts: 1
+[2026-05-15 06:28:07] [WARN] Region blacklisted: usa-honolulu (failures: 3, duration: 3600s)
+[2026-05-15 06:28:07] [WARN] Region blacklisted: usa-honolulu (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:28:07] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:28:18] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:28:18] [INFO] [VPN-MONITOR-INIT] Initiating connection to austria at 2026-05-15 06:28:18
+[2026-05-15 06:28:18] [INFO] [VPN-MONITOR-INIT] Initiating connection to austria at 2026-05-15 06:28:18
+[2026-05-15 06:28:18] [INFO] Connecting to region: austria
+[2026-05-15 06:28:23] [ERROR] Connection to austria failed with exit code: 2
+[2026-05-15 06:28:23] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:28:23] [ERROR] Failed to connect to austria
+[2026-05-15 06:28:23] [ERROR] Failure recorded for austria: connection failed
+[2026-05-15 06:28:23] [ERROR] Total failures: 15/15
+[2026-05-15 06:28:23] [ERROR] Region attempts: 1
+[2026-05-15 06:28:23] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:28:23] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:28:23] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:28:33] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:28:33] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:28:33] [INFO] Starting max failures recovery...
+[2026-05-15 06:28:33] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:28:33] [INFO] Resetting network adapters...
+[2026-05-15 06:28:33] [INFO] Starting network adapter reset...
+[2026-05-15 06:28:33] [ERROR] Root privileges required for network reset
+[2026-05-15 06:28:33] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:28:33] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:28:33] [INFO] Max failures recovery completed
+[2026-05-15 06:28:33] [INFO] Failures reset after wait at 2026-05-15 06:28:33
+[2026-05-15 06:28:33] [INFO] [VPN-MONITOR-INIT] Initiating connection to philippines at 2026-05-15 06:28:33
+[2026-05-15 06:28:33] [INFO] [VPN-MONITOR-INIT] Initiating connection to philippines at 2026-05-15 06:28:33
+[2026-05-15 06:28:33] [INFO] Connecting to region: philippines
+[2026-05-15 06:28:38] [ERROR] Connection to philippines failed with exit code: 2
+[2026-05-15 06:28:38] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:28:38] [ERROR] Failed to connect to philippines
+[2026-05-15 06:28:38] [ERROR] Failure recorded for philippines: connection failed
+[2026-05-15 06:28:38] [ERROR] Total failures: 1/15
+[2026-05-15 06:28:38] [ERROR] Region attempts: 1
+[2026-05-15 06:28:38] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:28:48] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:28:48] [INFO] [VPN-MONITOR-INIT] Initiating connection to lithuania at 2026-05-15 06:28:48
+[2026-05-15 06:28:48] [INFO] [VPN-MONITOR-INIT] Initiating connection to lithuania at 2026-05-15 06:28:48
+[2026-05-15 06:28:48] [INFO] Connecting to region: lithuania
+[2026-05-15 06:28:54] [ERROR] Connection to lithuania failed with exit code: 2
+[2026-05-15 06:28:54] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:28:54] [ERROR] Failed to connect to lithuania
+[2026-05-15 06:28:54] [ERROR] Failure recorded for lithuania: connection failed
+[2026-05-15 06:28:54] [ERROR] Total failures: 2/15
+[2026-05-15 06:28:54] [ERROR] Region attempts: 1
+[2026-05-15 06:28:54] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:29:05] [ERROR] Failed to get connection state: Timed out after 5.002 sec
+[2026-05-15 06:29:05] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-charleston-west-virginia at 2026-05-15 06:29:05
+[2026-05-15 06:29:05] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-charleston-west-virginia at 2026-05-15 06:29:05
+[2026-05-15 06:29:05] [INFO] Connecting to region: usa-charleston-west-virginia
+[2026-05-15 06:29:10] [ERROR] Connection to usa-charleston-west-virginia failed with exit code: 2
+[2026-05-15 06:29:10] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:29:10] [ERROR] Failed to connect to usa-charleston-west-virginia
+[2026-05-15 06:29:10] [ERROR] Failure recorded for usa-charleston-west-virginia: connection failed
+[2026-05-15 06:29:10] [ERROR] Total failures: 3/15
+[2026-05-15 06:29:10] [ERROR] Region attempts: 1
+[2026-05-15 06:29:10] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:29:21] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:29:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to jamaica at 2026-05-15 06:29:21
+[2026-05-15 06:29:21] [INFO] [VPN-MONITOR-INIT] Initiating connection to jamaica at 2026-05-15 06:29:21
+[2026-05-15 06:29:21] [INFO] Connecting to region: jamaica
+[2026-05-15 06:29:26] [ERROR] Connection to jamaica failed with exit code: 2
+[2026-05-15 06:29:26] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:29:26] [ERROR] Failed to connect to jamaica
+[2026-05-15 06:29:26] [ERROR] Failure recorded for jamaica: connection failed
+[2026-05-15 06:29:26] [ERROR] Total failures: 4/15
+[2026-05-15 06:29:26] [ERROR] Region attempts: 1
+[2026-05-15 06:29:26] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:29:37] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:29:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to bosnia-and-herzegovina at 2026-05-15 06:29:37
+[2026-05-15 06:29:37] [INFO] [VPN-MONITOR-INIT] Initiating connection to bosnia-and-herzegovina at 2026-05-15 06:29:37
+[2026-05-15 06:29:37] [INFO] Connecting to region: bosnia-and-herzegovina
+[2026-05-15 06:29:42] [ERROR] Connection to bosnia-and-herzegovina failed with exit code: 2
+[2026-05-15 06:29:42] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:29:42] [ERROR] Failed to connect to bosnia-and-herzegovina
+[2026-05-15 06:29:42] [ERROR] Failure recorded for bosnia-and-herzegovina: connection failed
+[2026-05-15 06:29:42] [ERROR] Total failures: 5/15
+[2026-05-15 06:29:42] [ERROR] Region attempts: 1
+[2026-05-15 06:29:42] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:29:52] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:29:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to italy-naples at 2026-05-15 06:29:52
+[2026-05-15 06:29:52] [INFO] [VPN-MONITOR-INIT] Initiating connection to italy-naples at 2026-05-15 06:29:52
+[2026-05-15 06:29:53] [INFO] Connecting to region: italy-naples
+[2026-05-15 06:29:58] [ERROR] Connection to italy-naples failed with exit code: 2
+[2026-05-15 06:29:58] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:29:58] [ERROR] Failed to connect to italy-naples
+[2026-05-15 06:29:58] [ERROR] Failure recorded for italy-naples: connection failed
+[2026-05-15 06:29:58] [ERROR] Total failures: 6/15
+[2026-05-15 06:29:58] [ERROR] Region attempts: 1
+[2026-05-15 06:29:58] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:30:09] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:30:09] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-marseille at 2026-05-15 06:30:09
+[2026-05-15 06:30:09] [INFO] [VPN-MONITOR-INIT] Initiating connection to france-marseille at 2026-05-15 06:30:09
+[2026-05-15 06:30:09] [INFO] Connecting to region: france-marseille
+[2026-05-15 06:30:14] [ERROR] Connection to france-marseille failed with exit code: 2
+[2026-05-15 06:30:14] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:30:14] [ERROR] Failed to connect to france-marseille
+[2026-05-15 06:30:14] [ERROR] Failure recorded for france-marseille: connection failed
+[2026-05-15 06:30:14] [ERROR] Total failures: 7/15
+[2026-05-15 06:30:14] [ERROR] Region attempts: 1
+[2026-05-15 06:30:14] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:30:25] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:30:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-15 06:30:25
+[2026-05-15 06:30:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to new-zealand at 2026-05-15 06:30:25
+[2026-05-15 06:30:25] [INFO] Connecting to region: new-zealand
+[2026-05-15 06:30:30] [ERROR] Connection to new-zealand failed with exit code: 2
+[2026-05-15 06:30:30] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:30:30] [ERROR] Failed to connect to new-zealand
+[2026-05-15 06:30:30] [ERROR] Failure recorded for new-zealand: connection failed
+[2026-05-15 06:30:30] [ERROR] Total failures: 8/15
+[2026-05-15 06:30:30] [ERROR] Region attempts: 1
+[2026-05-15 06:30:30] [WARN] Region blacklisted: new-zealand (failures: 3, duration: 3600s)
+[2026-05-15 06:30:30] [WARN] Region blacklisted: new-zealand (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:30:30] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:30:40] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:30:40] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-louisville at 2026-05-15 06:30:40
+[2026-05-15 06:30:40] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-louisville at 2026-05-15 06:30:40
+[2026-05-15 06:30:40] [INFO] Connecting to region: usa-louisville
+[2026-05-15 06:30:45] [ERROR] Connection to usa-louisville failed with exit code: 2
+[2026-05-15 06:30:45] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:30:45] [ERROR] Failed to connect to usa-louisville
+[2026-05-15 06:30:45] [ERROR] Failure recorded for usa-louisville: connection failed
+[2026-05-15 06:30:45] [ERROR] Total failures: 9/15
+[2026-05-15 06:30:45] [ERROR] Region attempts: 1
+[2026-05-15 06:30:45] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:30:55] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:30:56] [INFO] [VPN-MONITOR-INIT] Initiating connection to liechtenstein at 2026-05-15 06:30:56
+[2026-05-15 06:30:56] [INFO] [VPN-MONITOR-INIT] Initiating connection to liechtenstein at 2026-05-15 06:30:56
+[2026-05-15 06:30:56] [INFO] Connecting to region: liechtenstein
+[2026-05-15 06:31:01] [ERROR] Connection to liechtenstein failed with exit code: 2
+[2026-05-15 06:31:01] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:31:01] [ERROR] Failed to connect to liechtenstein
+[2026-05-15 06:31:01] [ERROR] Failure recorded for liechtenstein: connection failed
+[2026-05-15 06:31:01] [ERROR] Total failures: 10/15
+[2026-05-15 06:31:01] [ERROR] Region attempts: 1
+[2026-05-15 06:31:01] [WARN] Region blacklisted: liechtenstein (failures: 3, duration: 3600s)
+[2026-05-15 06:31:01] [WARN] Region blacklisted: liechtenstein (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:31:01] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:31:11] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:31:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-san-francisco at 2026-05-15 06:31:11
+[2026-05-15 06:31:11] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-san-francisco at 2026-05-15 06:31:11
+[2026-05-15 06:31:11] [INFO] Connecting to region: usa-san-francisco
+[2026-05-15 06:31:16] [ERROR] Connection to usa-san-francisco failed with exit code: 2
+[2026-05-15 06:31:16] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:31:16] [ERROR] Failed to connect to usa-san-francisco
+[2026-05-15 06:31:16] [ERROR] Failure recorded for usa-san-francisco: connection failed
+[2026-05-15 06:31:16] [ERROR] Total failures: 11/15
+[2026-05-15 06:31:16] [ERROR] Region attempts: 1
+[2026-05-15 06:31:16] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:31:26] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:31:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-2 at 2026-05-15 06:31:26
+[2026-05-15 06:31:26] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-2 at 2026-05-15 06:31:26
+[2026-05-15 06:31:26] [INFO] Connecting to region: usa-new-jersey-2
+[2026-05-15 06:31:31] [ERROR] Connection to usa-new-jersey-2 failed with exit code: 2
+[2026-05-15 06:31:31] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:31:31] [ERROR] Failed to connect to usa-new-jersey-2
+[2026-05-15 06:31:31] [ERROR] Failure recorded for usa-new-jersey-2: connection failed
+[2026-05-15 06:31:31] [ERROR] Total failures: 12/15
+[2026-05-15 06:31:31] [ERROR] Region attempts: 1
+[2026-05-15 06:31:31] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:31:41] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:31:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-sioux-falls at 2026-05-15 06:31:41
+[2026-05-15 06:31:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-sioux-falls at 2026-05-15 06:31:41
+[2026-05-15 06:31:41] [INFO] Connecting to region: usa-sioux-falls
+[2026-05-15 06:31:46] [ERROR] Connection to usa-sioux-falls failed with exit code: 2
+[2026-05-15 06:31:46] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:31:46] [ERROR] Failed to connect to usa-sioux-falls
+[2026-05-15 06:31:46] [ERROR] Failure recorded for usa-sioux-falls: connection failed
+[2026-05-15 06:31:46] [ERROR] Total failures: 13/15
+[2026-05-15 06:31:46] [ERROR] Region attempts: 1
+[2026-05-15 06:31:46] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:31:58] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:31:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to cyprus at 2026-05-15 06:31:58
+[2026-05-15 06:31:58] [INFO] [VPN-MONITOR-INIT] Initiating connection to cyprus at 2026-05-15 06:31:58
+[2026-05-15 06:31:58] [INFO] Connecting to region: cyprus
+[2026-05-15 06:32:03] [ERROR] Connection to cyprus failed with exit code: 2
+[2026-05-15 06:32:03] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:32:03] [ERROR] Failed to connect to cyprus
+[2026-05-15 06:32:03] [ERROR] Failure recorded for cyprus: connection failed
+[2026-05-15 06:32:03] [ERROR] Total failures: 14/15
+[2026-05-15 06:32:03] [ERROR] Region attempts: 1
+[2026-05-15 06:32:03] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:32:14] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:32:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-salt-lake-city at 2026-05-15 06:32:14
+[2026-05-15 06:32:14] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-salt-lake-city at 2026-05-15 06:32:14
+[2026-05-15 06:32:14] [INFO] Connecting to region: usa-salt-lake-city
+[2026-05-15 06:32:19] [ERROR] Connection to usa-salt-lake-city failed with exit code: 2
+[2026-05-15 06:32:19] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:32:19] [ERROR] Failed to connect to usa-salt-lake-city
+[2026-05-15 06:32:19] [ERROR] Failure recorded for usa-salt-lake-city: connection failed
+[2026-05-15 06:32:19] [ERROR] Total failures: 15/15
+[2026-05-15 06:32:19] [ERROR] Region attempts: 1
+[2026-05-15 06:32:19] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:32:19] [WARN] Maximum total failures reached (15/15), wait required
+[2026-05-15 06:32:19] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:32:29] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:32:29] [WARN] Wait condition met: 15 total failures
+[2026-05-15 06:32:29] [INFO] Starting max failures recovery...
+[2026-05-15 06:32:29] [INFO] Action: reset, Failures: 15/15
+[2026-05-15 06:32:29] [INFO] Resetting network adapters...
+[2026-05-15 06:32:29] [INFO] Starting network adapter reset...
+[2026-05-15 06:32:29] [ERROR] Root privileges required for network reset
+[2026-05-15 06:32:29] [ERROR] Configure sudoers: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:32:29] [WARN] Network adapter reset failed, continuing anyway
+[2026-05-15 06:32:29] [INFO] Max failures recovery completed
+[2026-05-15 06:32:29] [INFO] Failures reset after wait at 2026-05-15 06:32:29
+[2026-05-15 06:32:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-york at 2026-05-15 06:32:29
+[2026-05-15 06:32:29] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-york at 2026-05-15 06:32:29
+[2026-05-15 06:32:29] [INFO] Connecting to region: usa-new-york
+[2026-05-15 06:32:34] [ERROR] Connection to usa-new-york failed with exit code: 2
+[2026-05-15 06:32:34] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:32:34] [ERROR] Failed to connect to usa-new-york
+[2026-05-15 06:32:34] [ERROR] Failure recorded for usa-new-york: connection failed
+[2026-05-15 06:32:34] [ERROR] Total failures: 1/15
+[2026-05-15 06:32:34] [ERROR] Region attempts: 1
+[2026-05-15 06:32:34] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:32:44] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:32:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to uzbekistan at 2026-05-15 06:32:45
+[2026-05-15 06:32:45] [INFO] [VPN-MONITOR-INIT] Initiating connection to uzbekistan at 2026-05-15 06:32:45
+[2026-05-15 06:32:45] [INFO] Connecting to region: uzbekistan
+[2026-05-15 06:32:50] [ERROR] Connection to uzbekistan failed with exit code: 2
+[2026-05-15 06:32:50] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:32:50] [ERROR] Failed to connect to uzbekistan
+[2026-05-15 06:32:50] [ERROR] Failure recorded for uzbekistan: connection failed
+[2026-05-15 06:32:50] [ERROR] Total failures: 2/15
+[2026-05-15 06:32:50] [ERROR] Region attempts: 1
+[2026-05-15 06:32:50] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:33:01] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:33:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-sioux-falls at 2026-05-15 06:33:01
+[2026-05-15 06:33:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-sioux-falls at 2026-05-15 06:33:01
+[2026-05-15 06:33:01] [INFO] Connecting to region: usa-sioux-falls
+[2026-05-15 06:33:06] [ERROR] Connection to usa-sioux-falls failed with exit code: 2
+[2026-05-15 06:33:06] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:33:06] [ERROR] Failed to connect to usa-sioux-falls
+[2026-05-15 06:33:06] [ERROR] Failure recorded for usa-sioux-falls: connection failed
+[2026-05-15 06:33:06] [ERROR] Total failures: 3/15
+[2026-05-15 06:33:06] [ERROR] Region attempts: 1
+[2026-05-15 06:33:06] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:33:17] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:33:17] [INFO] [VPN-MONITOR-INIT] Initiating connection to uzbekistan at 2026-05-15 06:33:17
+[2026-05-15 06:33:17] [INFO] [VPN-MONITOR-INIT] Initiating connection to uzbekistan at 2026-05-15 06:33:17
+[2026-05-15 06:33:17] [INFO] Connecting to region: uzbekistan
+[2026-05-15 06:33:22] [ERROR] Connection to uzbekistan failed with exit code: 2
+[2026-05-15 06:33:22] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:33:22] [ERROR] Failed to connect to uzbekistan
+[2026-05-15 06:33:22] [ERROR] Failure recorded for uzbekistan: connection failed
+[2026-05-15 06:33:22] [ERROR] Total failures: 4/15
+[2026-05-15 06:33:22] [ERROR] Region attempts: 2
+[2026-05-15 06:33:22] [INFO] Waiting 11s before next reconnection attempt...
+[2026-05-15 06:33:38] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:33:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to andorra at 2026-05-15 06:33:38
+[2026-05-15 06:33:38] [INFO] [VPN-MONITOR-INIT] Initiating connection to andorra at 2026-05-15 06:33:38
+[2026-05-15 06:33:38] [INFO] Connecting to region: andorra
+[2026-05-15 06:33:43] [ERROR] Connection to andorra failed with exit code: 2
+[2026-05-15 06:33:43] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:33:43] [ERROR] Failed to connect to andorra
+[2026-05-15 06:33:43] [ERROR] Failure recorded for andorra: connection failed
+[2026-05-15 06:33:44] [ERROR] Total failures: 5/15
+[2026-05-15 06:33:44] [ERROR] Region attempts: 1
+[2026-05-15 06:33:44] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:33:54] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:33:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to croatia at 2026-05-15 06:33:54
+[2026-05-15 06:33:54] [INFO] [VPN-MONITOR-INIT] Initiating connection to croatia at 2026-05-15 06:33:54
+[2026-05-15 06:33:54] [INFO] Connecting to region: croatia
+[2026-05-15 06:33:59] [ERROR] Connection to croatia failed with exit code: 2
+[2026-05-15 06:33:59] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:33:59] [ERROR] Failed to connect to croatia
+[2026-05-15 06:33:59] [ERROR] Failure recorded for croatia: connection failed
+[2026-05-15 06:33:59] [ERROR] Total failures: 6/15
+[2026-05-15 06:33:59] [ERROR] Region attempts: 1
+[2026-05-15 06:33:59] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:34:10] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:34:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-oklahoma-city at 2026-05-15 06:34:10
+[2026-05-15 06:34:10] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-oklahoma-city at 2026-05-15 06:34:10
+[2026-05-15 06:34:10] [INFO] Connecting to region: usa-oklahoma-city
+[2026-05-15 06:34:15] [ERROR] Connection to usa-oklahoma-city failed with exit code: 2
+[2026-05-15 06:34:15] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:34:15] [ERROR] Failed to connect to usa-oklahoma-city
+[2026-05-15 06:34:15] [ERROR] Failure recorded for usa-oklahoma-city: connection failed
+[2026-05-15 06:34:15] [ERROR] Total failures: 7/15
+[2026-05-15 06:34:15] [ERROR] Region attempts: 1
+[2026-05-15 06:34:15] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:34:25] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:34:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to greenland at 2026-05-15 06:34:25
+[2026-05-15 06:34:25] [INFO] [VPN-MONITOR-INIT] Initiating connection to greenland at 2026-05-15 06:34:25
+[2026-05-15 06:34:25] [INFO] Connecting to region: greenland
+[2026-05-15 06:34:30] [ERROR] Connection to greenland failed with exit code: 2
+[2026-05-15 06:34:30] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:34:30] [ERROR] Failed to connect to greenland
+[2026-05-15 06:34:30] [ERROR] Failure recorded for greenland: connection failed
+[2026-05-15 06:34:30] [ERROR] Total failures: 8/15
+[2026-05-15 06:34:30] [ERROR] Region attempts: 1
+[2026-05-15 06:34:30] [WARN] Region blacklisted: greenland (failures: 3, duration: 3600s)
+[2026-05-15 06:34:30] [WARN] Region blacklisted: greenland (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:34:30] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:34:40] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:34:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-2 at 2026-05-15 06:34:41
+[2026-05-15 06:34:41] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-new-jersey-2 at 2026-05-15 06:34:41
+[2026-05-15 06:34:41] [INFO] Connecting to region: usa-new-jersey-2
+[2026-05-15 06:34:46] [ERROR] Connection to usa-new-jersey-2 failed with exit code: 2
+[2026-05-15 06:34:46] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:34:46] [ERROR] Failed to connect to usa-new-jersey-2
+[2026-05-15 06:34:46] [ERROR] Failure recorded for usa-new-jersey-2: connection failed
+[2026-05-15 06:34:46] [ERROR] Total failures: 9/15
+[2026-05-15 06:34:46] [ERROR] Region attempts: 1
+[2026-05-15 06:34:46] [WARN] Region blacklisted: usa-new-jersey-2 (failures: 3, duration: 3600s)
+[2026-05-15 06:34:46] [WARN] Region blacklisted: usa-new-jersey-2 (reason: Maximum failures reached, failures: 3)
+[2026-05-15 06:34:46] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:34:56] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:34:56] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-santa-monica at 2026-05-15 06:34:56
+[2026-05-15 06:34:56] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-santa-monica at 2026-05-15 06:34:56
+[2026-05-15 06:34:56] [INFO] Connecting to region: usa-santa-monica
+[2026-05-15 06:35:01] [ERROR] Connection to usa-santa-monica failed with exit code: 2
+[2026-05-15 06:35:01] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:35:01] [ERROR] Failed to connect to usa-santa-monica
+[2026-05-15 06:35:01] [ERROR] Failure recorded for usa-santa-monica: connection failed
+[2026-05-15 06:35:01] [ERROR] Total failures: 10/15
+[2026-05-15 06:35:01] [ERROR] Region attempts: 1
+[2026-05-15 06:35:01] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:35:12] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:35:12] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-washington-dc at 2026-05-15 06:35:12
+[2026-05-15 06:35:12] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-washington-dc at 2026-05-15 06:35:12
+[2026-05-15 06:35:12] [INFO] Connecting to region: usa-washington-dc
+[2026-05-15 06:35:17] [ERROR] Connection to usa-washington-dc failed with exit code: 2
+[2026-05-15 06:35:17] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:35:17] [ERROR] Failed to connect to usa-washington-dc
+[2026-05-15 06:35:17] [ERROR] Failure recorded for usa-washington-dc: connection failed
+[2026-05-15 06:35:17] [ERROR] Total failures: 11/15
+[2026-05-15 06:35:17] [ERROR] Region attempts: 1
+[2026-05-15 06:35:17] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:35:27] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:35:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-cheyenne at 2026-05-15 06:35:27
+[2026-05-15 06:35:27] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-cheyenne at 2026-05-15 06:35:27
+[2026-05-15 06:35:27] [INFO] Connecting to region: usa-cheyenne
+[2026-05-15 06:35:32] [ERROR] Connection to usa-cheyenne failed with exit code: 2
+[2026-05-15 06:35:32] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:35:32] [ERROR] Failed to connect to usa-cheyenne
+[2026-05-15 06:35:32] [ERROR] Failure recorded for usa-cheyenne: connection failed
+[2026-05-15 06:35:32] [ERROR] Total failures: 12/15
+[2026-05-15 06:35:32] [ERROR] Region attempts: 1
+[2026-05-15 06:35:32] [INFO] Waiting 5s before next reconnection attempt...
+[2026-05-15 06:35:43] [ERROR] Failed to get connection state: Timed out after 5.001 sec
+[2026-05-15 06:35:43] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-oklahoma-city at 2026-05-15 06:35:43
+[2026-05-15 06:35:43] [INFO] [VPN-MONITOR-INIT] Initiating connection to usa-oklahoma-city at 2026-05-15 06:35:43
+[2026-05-15 06:35:43] [INFO] Connecting to region: usa-oklahoma-city
+[2026-05-15 06:35:48] [ERROR] Connection to usa-oklahoma-city failed with exit code: 2
+[2026-05-15 06:35:48] [ERROR] Output: Timed out after 5.001 sec
+[2026-05-15 06:35:48] [ERROR] Failed to connect to usa-oklahoma-city
+[2026-05-15 06:35:48] [ERROR] Failure recorded for usa-oklahoma-city: connection failed
+[2026-05-15 06:35:48] [ERROR] Total failures: 13/15
+[2026-05-15 06:35:48] [ERROR] Region attempts: 2
+[2026-05-15 06:35:48] [INFO] Waiting 8s before next reconnection attempt...
+[2026-05-15 06:36:01] [ERROR] Failed to get connection state: Timed out after 5 sec
+[2026-05-15 06:36:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-montreal at 2026-05-15 06:36:01
+[2026-05-15 06:36:01] [INFO] [VPN-MONITOR-INIT] Initiating connection to canada-montreal at 2026-05-15 06:36:01
+[2026-05-15 06:36:01] [INFO] Connecting to region: canada-montreal
+[2026-05-15 06:36:06] [ERROR] Connection to canada-montreal failed with exit code: 2
+[2026-05-15 06:36:06] [ERROR] Output: Timed out after 5 sec
+[2026-05-15 06:36:06] [ERROR] Failed to connect to canada-montreal
+[2026-05-15 06:36:06] [ERROR] Failure recorded for canada-montreal: connection failed
+[2026-05-15 06:36:06] [ERROR] Total failures: 14/15
+[2026-05-15 06:36:06] [ERROR] Region attempts: 1
+[2026-05-15 06:36:06] [INFO] Waiting 6s before next reconnection attempt...
+[2026-05-15 06:36:10] [INFO] Monitor loop exiting (signal)
+[2026-05-15 06:36:21] [INFO] === Logging initialized ===
+[2026-05-15 06:36:21] [INFO] Log file: /home/gong/revive/logs/vpn-monitor-2026-05-15.log
+[2026-05-15 06:36:21] [INFO] Log level: INFO
+[2026-05-15 06:36:21] [INFO] Date: 2026-05-15 06:36:21
+[2026-05-15 06:36:21] [INFO] Script: vpn-monitor
+[2026-05-15 06:36:21] [INFO] PID: 27195
+[2026-05-15 06:36:21] [INFO] User: gong
+[2026-05-15 06:36:21] [INFO] Host: gong-MacBookPro
+[2026-05-15 06:36:21] [INFO] 
+[2026-05-15 06:36:21] [INFO] Enabling ExpressVPN background mode...
+[2026-05-15 06:36:21] [INFO] Background mode enabled successfully
+[2026-05-15 06:36:21] [INFO] ExpressVPN connection module initialized
+[2026-05-15 06:36:21] [INFO] Command: expressvpnctl
+[2026-05-15 06:36:21] [INFO] Background mode: true
+[2026-05-15 06:36:21] [INFO] Check timeout: 10s
+[2026-05-15 06:36:21] [INFO] Connection timeout: 30s
+[2026-05-15 06:36:22] [INFO] Loaded 208 regions from /home/gong/revive/etc/regions.list
+[2026-05-15 06:36:22] [INFO] Loaded 0 preferred regions
+[2026-05-15 06:36:22] [INFO] Region management initialized
+[2026-05-15 06:36:22] [INFO] Regions file: /home/gong/revive/etc/regions.list
+[2026-05-15 06:36:22] [INFO] Preferred file: /home/gong/revive/etc/preferred.list
+[2026-05-15 06:36:22] [INFO] Use preferred only: false
+[2026-05-15 06:36:22] [INFO] Randomize regions: true
+[2026-05-15 06:36:22] [INFO] Blacklist duration: 3600s
+[2026-05-15 06:36:22] [INFO] Max failures per region: 3
+[2026-05-15 06:36:22] [INFO] Total regions loaded: 208
+[2026-05-15 06:36:22] [INFO] Preferred regions loaded: 0
+[2026-05-15 06:36:22] [INFO] Retry system initialized
+[2026-05-15 06:36:22] [INFO] Max total failures: 15
+[2026-05-15 06:36:22] [INFO] Max failures wait time: 360s
+[2026-05-15 06:36:22] [INFO] Retry delay base: 5s
+[2026-05-15 06:36:22] [INFO] Retry delay max: 300s
+[2026-05-15 06:36:22] [INFO] Current total failures: 0 (in-memory, resets on daemon restart)
+[2026-05-15 06:36:22] [INFO] Initializing network module...
+[2026-05-15 06:36:22] [WARN] Sudo access not available, network operations may fail
+[2026-05-15 06:36:22] [WARN] Run: sudo visudo -f /etc/sudoers.d/vpn-monitor
+[2026-05-15 06:36:22] [INFO] Detected active network adapter: wlp3s0
+[2026-05-15 06:36:22] [INFO] Network module initialized
+[2026-05-15 06:36:22] [INFO] Reset enabled: true
+[2026-05-15 06:36:22] [INFO] Timeout: 30s
+[2026-05-15 06:36:22] [INFO] Initializing VPN monitoring system...
+[2026-05-15 06:36:22] [INFO] Enabling ExpressVPN background mode...
+[2026-05-15 06:36:23] [INFO] Monitoring initialized
+[2026-05-15 06:36:23] [INFO] VPN Monitoring Daemon initialized successfully
+[2026-05-15 06:36:23] [INFO] Running in foreground mode
+[2026-05-15 06:36:23] [INFO] VPN Monitoring Daemon starting main loop...
+[2026-05-15 06:36:23] [INFO] [EVENT-DAEMON-START] Daemon started
+[2026-05-15 06:36:23] [INFO] Starting VPN monitoring...
+[2026-05-15 06:36:23] [INFO] Monitor state transition: stopped -> running
+[2026-05-15 06:36:23] [INFO] VPN monitoring started (PID: 28287)
+[2026-05-15 06:36:23] [INFO] Starting unified monitor loop...
+[2026-05-15 06:36:23] [INFO] VPN state changed: Unknown -> Disconnected
+[2026-05-15 06:36:23] [INFO] State change: Unknown -> Disconnected at 2026-05-15T06:36:23+08:00
+[2026-05-15 06:36:23] [INFO] [EVENT-VPN-STATE] {"state":"Disconnected","region":"usa-boise","protocol":"N/A","network_lock":"disabled","split_tunnel":"disabled","vpn_ip":"N/A","public_ip":"N/A"}
+[2026-05-15 06:36:23] [INFO] [VPN-MONITOR-INIT] Initiating connection to iceland at 2026-05-15 06:36:23
+[2026-05-15 06:36:23] [INFO] [VPN-MONITOR-INIT] Initiating connection to iceland at 2026-05-15 06:36:23
+[2026-05-15 06:36:23] [INFO] Connecting to region: iceland
+[2026-05-15 06:36:24] [INFO] Connection command executed successfully
+[2026-05-15 06:36:28] [INFO] Connected successfully to region: iceland (took 4s)
+[2026-05-15 06:36:28] [INFO] Successfully connected to iceland
+[2026-05-15 06:36:28] [INFO] Retry state reset
+[2026-05-15 06:37:07] [INFO] Monitor loop exiting (signal)
+[2026-05-15 06:37:07] [INFO] Received TERM signal, shutting down gracefully...
+[2026-05-15 06:37:07] [INFO] [EVENT-SIGNAL] Received TERM signal
+[2026-05-15 06:37:07] [INFO] VPN Monitoring Daemon shutting down...
+[2026-05-15 06:37:07] [INFO] Cleaning up daemon...
+[2026-05-15 06:37:07] [INFO] [EVENT-DAEMON-STOP] Daemon stopped (PID: 27195)
+[2026-05-15 06:37:07] [INFO] Stopping VPN monitoring...
+[2026-05-15 06:37:07] [INFO] Monitor state transition: running -> stopped
+[2026-05-15 06:37:07] [INFO] VPN monitoring stopped
+[2026-05-15 06:37:07] [INFO] Cleaning up logging system...
+[2026-05-15 06:37:07] [INFO] Logging cleanup completed
+[2026-05-15 06:37:07] [INFO] Daemon cleanup completed
